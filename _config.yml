@@ -5,6 +5,11 @@ description: Guard Your Capital, Grow Your Wealth
 url: "https://fortfolio.io"
 baseurl: ""
 
+# Waitlist form endpoint (e.g. https://formspree.io/f/xxxxxxxx). Empty = show the Discord invite instead.
+waitlist_form: ""
+# Discord invite used by the waitlist section
+discord_invite: "https://discord.gg/5A4WzEe9ks"
+
 # Build settings
 markdown: kramdown
 permalink: /blog/:categories/:title/

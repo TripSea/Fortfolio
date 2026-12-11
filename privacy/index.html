@@ -23,7 +23,8 @@
           <a href="/blog/" class="nav-link nav-pill">Blog</a>
           <a href="/market-tools/" class="nav-link nav-pill">Market Tools</a>
           <a href="/contact/" class="nav-link nav-pill">Contact</a>
-        </nav></div>
+        </nav>
+      </div>
     </header>
 
     <main>
@@ -39,7 +40,7 @@
           <div class="legal-text">
             <h2>Fortfolio.io Privacy Policy</h2>
             <p><strong>Effective Date:</strong> November 3, 2025<br/>
-            <strong>Last Updated:</strong> November 3, 2025</p>
+            <strong>Last Updated:</strong> December 11, 2026</p>
             
             <p>At Fortfolio.io ("Fortfolio," "we," "us," or "our"), we are committed to protecting your privacy. This Privacy Policy ("Policy") explains how we collect, use, disclose, and safeguard your information when you use our website (fortfolio.io), services, including our proprietary options screener, investment strategies, educational resources, alerts, and private Discord community (collectively, the "Services"). This Policy applies to all users, including subscribers. By using the Services, you consent to the practices described herein. If you do not agree, please do not use the Services.</p>
             
@@ -49,8 +50,9 @@
             <p>We collect information to provide and improve the Services. This includes:</p>
             <ul>
               <li><strong>Personal Information:</strong> Name, email address, billing address, and contact details provided during account creation, subscription, or inquiries.</li>
-              <li><strong>Payment Information:</strong> For subscriptions, we collect details such as credit card numbers, expiration dates, and CVV via secure third-party processors (e.g., Stripe). We do not store full payment details on our servers; only tokenized references are retained.</li>
-              <li><strong>Usage Data:</strong> IP address, browser type, device information, pages visited, and interaction data (e.g., screener usage) collected via cookies and analytics tools.</li>
+              <li><strong>Payment Information:</strong> Subscriptions are paid through Stripe's secure checkout. Your card details go directly to Stripe; we never see or store your card number, expiration date or security code. We receive only a payment confirmation and limited details such as the card brand and last four digits.</li>
+              <li><strong>Usage Data:</strong> Our hosting provider may record technical information such as IP address and browser type for security and reliability. This website does not use tracking cookies or analytics tools.</li>
+              <li><strong>Waitlist:</strong> If you join our waitlist, we collect your email address and use it only to tell you when the FortFolio app opens and to send occasional launch updates. You can ask us to remove it at any time.</li>
               <li><strong>Financial Data:</strong> Non-sensitive preferences or strategy inputs you provide; we do not collect sensitive financial account details.</li>
               <li><strong>Community Data:</strong> Usernames, posts, and interactions in our Discord community.</li>
             </ul>
@@ -77,7 +79,7 @@
             </ul>
 
             <h3>4. Third-Party Payment Processing</h3>
-            <p>We use secure third-party processors like Stripe for all transactions. Your payment information is transmitted directly to them via encrypted channels (e.g., SSL/TLS). We receive only confirmation and tokenized data, minimizing our exposure. Review the processor's policy for details on their handling. This approach complies with PCI DSS standards, avoiding direct storage pitfalls that led to $100M+ fines in 2025 breaches.</p>
+            <p>We use secure third-party processors like Stripe for all transactions. Your payment information is transmitted directly to them via encrypted channels (e.g., SSL/TLS). We receive only confirmation and tokenized data, minimizing our exposure. Review the processor's policy for details on their handling. Because card details never reach our servers, Stripe handles PCI DSS compliance for card data.</p>
 
             <h3>5. Data Security</h3>
             <p>We employ industry-standard measures:</p>
@@ -90,7 +92,7 @@
             <p>Despite this, no system is infallible; breaches could occur. We notify affected users per CCPA/GDPR timelines.</p>
 
             <h3>6. Cookies and Tracking Technologies</h3>
-            <p>We use cookies for functionality (e.g., session management) and analytics (e.g., Google Analytics). You can manage preferences via browser settings or our consent banner. Third-party tools may track usage; opt-out via their policies.</p>
+            <p>This website does not use tracking or advertising cookies, and it does not use analytics tools. It stores one setting in your browser to remember that you have seen our privacy notice. Some pages embed third-party widgets (for example, TradingView market charts) that may set their own cookies under their own privacy policies. You can block or delete cookies in your browser settings.</p>
 
             <h3>7. Your Rights and Choices</h3>
             <p>Depending on your location:</p>
@@ -166,7 +168,39 @@
           </a>
         </div>
       </div>
-      <div class="container footer-bottom">© 2025 Fortfolio. All rights reserved.</div>
+      <div class="container footer-bottom">© 2026 Fortfolio. All rights reserved.</div>
     </footer>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner" style="display:none;">
+      <div class="cookie-content">
+        <p class="cookie-text">We value your privacy. This site does not use cookies for tracking or analytics. We only use essential browser storage to remember your preferences.</p>
+        <div class="cookie-buttons">
+          <button id="cookie-acknowledge" class="cookie-btn cookie-accept">Acknowledge</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Privacy notice banner logic
+      (function() {
+        const banner = document.getElementById('cookie-banner');
+        const acknowledgeBtn = document.getElementById('cookie-acknowledge');
+        const consentKey = 'fortfolio_privacy_acknowledged';
+
+        // Check if user has already acknowledged
+        if (!localStorage.getItem(consentKey)) {
+          // Show banner after short delay for better UX
+          setTimeout(() => {
+            banner.style.display = 'block';
+          }, 1000);
+        }
+
+        acknowledgeBtn.addEventListener('click', () => {
+          localStorage.setItem(consentKey, 'acknowledged');
+          banner.style.display = 'none';
+        });
+      })();
+    </script>
   </body>
 </html>

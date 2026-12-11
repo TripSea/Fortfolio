@@ -1,0 +1,55 @@
+{%- comment -%}
+  Waitlist sign-up. Set waitlist_form in _config.yml to a form endpoint (for example a free Formspree form,
+  https://formspree.io/f/xxxxxxxx). Until it's set, this shows the Discord invite instead.
+{%- endcomment -%}
+{%- assign wl_id = include.id | default: "main" -%}
+<section class="newsletter-section" id="waitlist">
+  <div class="container">
+    <div class="newsletter-card">
+      <h2>{{ include.title | default: "Get Early Access" }}</h2>
+      {%- if site.waitlist_form and site.waitlist_form != "" %}
+      <p>FortFolio's covered call and cash-secured put tools are in private testing. Join the waitlist and we'll email you when they open. No spam, and you can leave the list any time.</p>
+      <form class="waitlist-form" action="{{ site.waitlist_form }}" method="POST" data-waitlist>
+        <label for="waitlist-email-{{ wl_id }}" class="visually-hidden">Email address</label>
+        <input id="waitlist-email-{{ wl_id }}" class="waitlist-input" type="email" name="email" required placeholder="you@example.com" autocomplete="email" />
+        <input type="hidden" name="source" value="{{ page.url }}" />
+        <input type="text" name="_gotcha" class="waitlist-trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <button type="submit" class="cta-button">Join the Waitlist</button>
+      </form>
+      <p class="waitlist-status" role="status" aria-live="polite"></p>
+      <p class="waitlist-note">By joining, you agree to our <a href="/privacy/" class="inline-link">Privacy Policy</a>.</p>
+      {%- else %}
+      <p>FortFolio's covered call and cash-secured put tools are in private testing. Join our Discord community to hear first when they open.</p>
+      <a href="{{ site.discord_invite }}" target="_blank" rel="noopener noreferrer" class="cta-button">Join Discord Community</a>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+{%- if site.waitlist_form and site.waitlist_form != "" %}
+<script>
+  (function () {
+    document.querySelectorAll('form[data-waitlist]').forEach(function (form) {
+      if (form.dataset.ready) return;
+      form.dataset.ready = '1';
+      var status = form.parentNode.querySelector('.waitlist-status');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var button = form.querySelector('button');
+        button.disabled = true;
+        status.textContent = 'Adding you…';
+        fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+          .then(function (r) {
+            if (!r.ok) throw new Error();
+            form.reset();
+            form.style.display = 'none';
+            status.textContent = "You're on the list. We'll email you when FortFolio opens.";
+          })
+          .catch(function () {
+            button.disabled = false;
+            status.textContent = "That didn't go through. Please try again in a minute.";
+          });
+      });
+    });
+  })();
+</script>
+{%- endif %}

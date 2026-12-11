@@ -577,3 +577,12 @@ body{
   }
 }
 
+
+/* Waitlist */
+.waitlist-form{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:0 auto 12px;max-width:520px}
+.waitlist-input{flex:1 1 260px;min-width:0;padding:14px 16px;border-radius:10px;border:2px solid rgba(212,175,55,0.35);background:rgba(0,0,0,0.35);color:inherit;font-size:16px}
+.waitlist-input:focus{outline:none;border-color:var(--gold)}
+.waitlist-trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.waitlist-status{min-height:1.4em;margin:0 0 8px;color:var(--gold)}
+.newsletter-card .waitlist-note{font-size:13px;margin:0}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
