@@ -43,4 +43,4 @@ A failure to pass H.R.5371 would prolong the current 43-day shutdown, exacerbati
 
 Tune in via the official U.S. House stream: [https://live.house.gov/](https://live.house.gov/).
 
-Stay informed at Fortfolio.io for data-driven insights on market events.
+Stay informed at getfortfolio.com for data-driven insights on market events.

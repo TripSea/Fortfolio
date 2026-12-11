@@ -40,7 +40,7 @@ Historical data from 10 prior shutdowns shows mixed short-term but positive long
 - **Healthcare**: Neutral, with potential positive from subsidy flows per congressional extensions.
 - **Defense**: 1-2% gains over the week from DoD funding restarts, based on 2013/2018-2019 patterns.
 
-Stay informed at Fortfolio.io for ongoing insights.
+Stay informed at getfortfolio.com for ongoing insights.
 
 ---
 
