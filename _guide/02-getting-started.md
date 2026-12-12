@@ -36,7 +36,7 @@ The token is stored encrypted and only used to read quotes, option chains and pr
 
 ## 3. Load your trades
 
-Open the **Trade Tracker** and enter the positions you already hold: shares, open puts and open calls. Or upload a CSV: **Download a CSV template** shows the columns and has example rows to copy. Click **Save Trade Log** when done. The Today, Roll Calculator, Income and Portfolio Risk pages all read from this log.
+Open the **Trade Tracker** and bring in the positions you already hold. The quickest way is **Import trades from your broker**: it reads the transaction-history CSV from Schwab, Fidelity, tastytrade or Interactive Brokers, shows the trades it found, and adds the ones you keep. You can also enter trades by hand, or upload a CSV in FortFolio's own format (**Download a CSV template** shows the columns and has example rows to copy). Click **Save Trade Log** when done. The Today, Roll Calculator, Income and Portfolio Risk pages all read from this log.
 
 ## 4. Your first screen
 

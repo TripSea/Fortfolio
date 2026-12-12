@@ -10,7 +10,7 @@ permalink: /guide/portfolio/
 
 <div class="guide-shot">{% include app-shot.html shot="trade-tracker" alt="Open short options and a position overview in the FortFolio Trade Tracker" %}</div>
 
-Every other page reads this log, so accuracy matters. Enter each option sale and close with its date, strike, expiration, contracts and price. Enter assignments and called-away shares as stock buys and sells. The tracker works out cost basis, realized profit and open positions. Upload or download a CSV at any time; every save is kept in the history, so you can undo.
+Every other page reads this log, so accuracy matters. **Import trades from your broker** (Schwab, Fidelity, tastytrade or Interactive Brokers) turns each transaction into a trade: options sold and bought back, assignments, expirations, share trades and dividends. Prices include commissions and fees, so they count in your cost basis. You review every row before anything is added; cash movements, transfers and long options are listed but left out, and importing the same file twice never adds a trade twice. To enter a trade by hand, give its date, strike, expiration, contracts and price, and record an assignment as PUT_ASSIGNED or CALL_ASSIGNED. The tracker works out cost basis, realized profit and open positions. Upload or download a CSV at any time; every save is kept in the history, so you can undo.
 
 ## Roll Calculator
 
