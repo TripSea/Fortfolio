@@ -586,3 +586,7 @@ body{
 .waitlist-status{min-height:1.4em;margin:0 0 8px;color:var(--gold)}
 .newsletter-card .waitlist-note{font-size:13px;margin:0}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+
+/* App sign-in link in the menu */
+.nav-link.nav-app{background:var(--gold);color:#111;border-color:transparent}
+.nav-link.nav-app:hover{background:#fff;color:#111}
