@@ -16,24 +16,24 @@ permalink: /guide/account/
 
 ### Plan & billing
 
-During the beta every feature is free. After the beta, **Free** covers Today, both screeners, the Trade Tracker, Roll Calculator, Income, Portfolio Risk and the Sector Heatmap; **Pro** adds the Plan Report Card, Automations, the Income Planner and the Strategy Lab.
+During the beta every feature is free. After the beta, **FortFolio Free** covers Today, both screeners, the Trade Tracker, Roll Calculator, Income, Portfolio Risk and the Sector Heatmap; **FortFolio Pro** adds the Plan Report Card, Automations, the Income Planner and the Strategy Lab.
 
-- **Start a free trial** on 💳 Plan & billing. Checkout is handled by Stripe; FortFolio never sees your card number. One trial per account.
+- **Start a free trial** on 💳 Plan & billing. Checkout is handled by Stripe; FortFolio never sees your card number. One free trial per person.
 - Plans renew automatically until you cancel. **Manage billing** opens Stripe's billing portal, where you can change your card, switch between monthly and yearly, download invoices, or cancel. A cancelled plan stays active until the end of the period you paid for.
 - If a payment fails, Pro pages show an upgrade panel until it's fixed in the billing portal. Your data is never deleted because of billing.
 
 ### Terms & policies
 
-📄 **Terms & policies** (also linked from the sign-in page) holds the Terms of Service, Privacy Policy and Risk Disclosure. During the beta they are drafts under legal review.
+📄 **Terms & policies** (also linked from the sign-in page) holds the Terms of Service, Privacy Policy and Risk Disclosure. They are published by Fortfolio LLC and took effect on December 12, 2026.
 
 ## Plan & billing
 
-During the beta every feature is free. After the beta, **Free** covers Today, both screeners, the Trade Tracker, Roll Calculator, Income, Portfolio Risk and the Sector Heatmap; **Pro** adds the Plan Report Card, Automations, the Income Planner and the Strategy Lab.
+During the beta every feature is free. After the beta, **FortFolio Free** covers Today, both screeners, the Trade Tracker, Roll Calculator, Income, Portfolio Risk and the Sector Heatmap; **FortFolio Pro** adds the Plan Report Card, Automations, the Income Planner and the Strategy Lab.
 
-- **Start a free trial** on 💳 Plan & billing. Checkout is handled by Stripe; FortFolio never sees your card number. One trial per account.
+- **Start a free trial** on 💳 Plan & billing. Checkout is handled by Stripe; FortFolio never sees your card number. One free trial per person.
 - Plans renew automatically until you cancel. **Manage billing** opens Stripe's billing portal, where you can change your card, switch between monthly and yearly, download invoices, or cancel. A cancelled plan stays active until the end of the period you paid for.
 - If a payment fails, Pro pages show an upgrade panel until it's fixed in the billing portal. Your data is never deleted because of billing.
 
 ## Terms & policies
 
-📄 **Terms & policies** (also linked from the sign-in page) holds the Terms of Service, Privacy Policy and Risk Disclosure. During the beta they are drafts under legal review.
+📄 **Terms & policies** (also linked from the sign-in page) holds the Terms of Service, Privacy Policy and Risk Disclosure. They are published by Fortfolio LLC and took effect on December 12, 2026.
