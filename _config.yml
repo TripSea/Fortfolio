@@ -9,7 +9,7 @@ baseurl: ""
 waitlist_form: "https://formspree.io/f/myejeljd"
 # Cloudflare Web Analytics (cookie-free). Paste the token from Cloudflare > Analytics & Logs > Web Analytics >
 # getfortfolio.com > the snippet's data-cf-beacon "token" value. Empty = no analytics, and the Privacy page says so.
-cloudflare_analytics_token: ""
+cloudflare_analytics_token: "34be682e3faf4048a4785e122f380e99"
 # Discord invite used by the waitlist section
 discord_invite: "https://discord.gg/5A4WzEe9ks"
 
