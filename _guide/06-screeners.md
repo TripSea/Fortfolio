@@ -8,6 +8,8 @@ permalink: /guide/screeners/
 
 Both screeners pull the option chain for each symbol, keep the contracts that pass your filters, and give each one a score. The default filters keep puts with a delta between 0.05 and 0.35, at least 12% annualized return, at least a 65% chance of profit, and a bid/ask spread under 25% of the mid price. Change any of them.
 
+<div class="guide-shot">{% include app-shot.html shot="put-screener" alt="Put screener results in FortFolio" %}</div>
+
 The score blends four things, each ranked within its own symbol:
 
 - **ROI:** the premium after commission, as a yearly rate on the cash or shares tied up.

@@ -6,7 +6,7 @@ url: "https://getfortfolio.com"
 baseurl: ""
 
 # Waitlist form endpoint (e.g. https://formspree.io/f/xxxxxxxx). Empty = show the Discord invite instead.
-waitlist_form: ""
+waitlist_form: "https://formspree.io/f/myejeljd"
 # Discord invite used by the waitlist section
 discord_invite: "https://discord.gg/5A4WzEe9ks"
 

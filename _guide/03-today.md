@@ -8,6 +8,8 @@ permalink: /guide/today/
 
 The Today page marks your open options to current prices and checks every position against **your alert rules**. Each row states what is happening and which of your rules matched. It does not tell you what to do.
 
+<div class="guide-shot">{% include app-shot.html shot="today" alt="The Today page in FortFolio, showing alerts for the demo portfolio" %}</div>
+
 | Level | Meaning | Examples |
 | --- | --- | --- |
 | 🔴 Urgent | Time-sensitive | An in-the-money option expiring within your "soon" window; an in- or near-the-money call with an ex-dividend date before expiration and time value below the dividend |

@@ -27,7 +27,7 @@ description: "FortFolio screens covered calls and cash-secured puts with your ow
       <p class="fine-print">Just looking? <strong>Try the demo</strong> on the sign-in page: a sample portfolio, no sign-up.</p>
     </div>
     <div class="hero-visual">
-      {% include app-shot.html shot="today" alt="The Today page in FortFolio" %}
+      {% include app-shot.html shot="today" eager=true alt="The FortFolio Today page: open options from the demo portfolio checked against alert rules" %}
     </div>
   </div>
 </section>
@@ -86,6 +86,25 @@ description: "FortFolio screens covered calls and cash-secured puts with your ow
         <a href="/guide/automations/">Set up automations →</a>
       </article>
     </div>
+    <div class="shot-grid">
+      <figure class="shot">
+        {% include app-shot.html shot="put-screener" alt="Put screener results in FortFolio: candidate count, average annualized return and cushion, and a sortable table of contracts" %}
+        <figcaption><strong>Put screener.</strong> Every contract that passes your filters, scored and sortable, with a CSV download.</figcaption>
+      </figure>
+      <figure class="shot">
+        {% include app-shot.html shot="trade-tracker" alt="FortFolio Trade Tracker: open short options marked to market and a single-position overview with cost basis" %}
+        <figcaption><strong>Trade Tracker.</strong> Open options marked to market, cash reserved for puts, and cost basis per position.</figcaption>
+      </figure>
+      <figure class="shot">
+        {% include app-shot.html shot="plan-builder" alt="FortFolio Plan Builder step one: cash set aside, monthly income goal, and how to run the plan" %}
+        <figcaption><strong>Plan Builder.</strong> Start from the cash you have and how you want to run it; the next steps find symbols that fit.</figcaption>
+      </figure>
+      <figure class="shot">
+        {% include app-shot.html shot="income-planner" alt="FortFolio Income Planner: monthly income goal progress and what the goal takes based on your own trade history" %}
+        <figcaption><strong>Income Planner.</strong> What a monthly income goal takes, worked out from your own trade history.</figcaption>
+      </figure>
+    </div>
+    <p class="fine-print center">Screenshots from the demo portfolio with delayed data. Examples of the tools, not recommendations.</p>
   </div>
 </section>
 

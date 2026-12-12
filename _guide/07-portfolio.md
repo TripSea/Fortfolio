@@ -8,6 +8,8 @@ permalink: /guide/portfolio/
 
 ## Trade Tracker
 
+<div class="guide-shot">{% include app-shot.html shot="trade-tracker" alt="Open short options and a position overview in the FortFolio Trade Tracker" %}</div>
+
 Every other page reads this log, so accuracy matters. Enter each option sale and close with its date, strike, expiration, contracts and price. Enter assignments and called-away shares as stock buys and sells. The tracker works out cost basis, realized profit and open positions. Upload or download a CSV at any time; every save is kept in the history, so you can undo.
 
 ## Roll Calculator

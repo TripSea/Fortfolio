@@ -8,11 +8,11 @@
 <figure class="app-window{% if include.class %} {{ include.class }}{% endif %}">
   <div class="app-window-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.getfortfolio.com</span></div>
   {%- if shot_file %}
-  <img src="{{ shot_path }}" alt="{{ include.alt }}" loading="lazy" />
+  <img src="{{ shot_path }}" alt="{{ include.alt }}" width="800" height="500"{% unless include.eager %} loading="lazy"{% endunless %} />
   {%- else %}
   <div class="mock" role="img" aria-label="Illustration of {{ include.alt | default: 'the FortFolio app' }}">
     <div class="mock-side">
-      <div class="mock-logo"><img src="/assets/brand/icon.png" alt="" width="18" height="18" /> FortFolio <em>Lite</em></div>
+      <div class="mock-logo"><img src="/assets/brand/icon.png" alt="" width="18" height="18" /> FortFolio</div>
       <p class="mock-group">Today</p>
       <span class="mock-item on">📋 Today</span>
       <span class="mock-item">🧭 Plan Builder</span>

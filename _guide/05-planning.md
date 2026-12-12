@@ -8,6 +8,8 @@ permalink: /guide/planning/
 
 ## Plan Builder
 
+<div class="guide-shot">{% include app-shot.html shot="plan-builder" alt="Step one of the Plan Builder in FortFolio" %}</div>
+
 **🧭 Plan Builder** (right under Today) is the quickest way from "how much do I have?" to today's put candidates:
 
 1. **Your starting point:** the cash you'd set aside, an optional monthly income goal, a *steadier ride* or *more return*, and the classic wheel (cash for 100 shares) or the flywheel (cash for at least 200 shares). Tick **Build shares** to have premium and dividends buy more shares instead of sitting in cash (covered in the full guide in the app (**Help** in the sidebar)); step 3 then shows how many shares that bought. **Reset in-the-money calls** (flywheel only, on by default) replaces an in-the-money call at expiration with a new one near the target delta; untick it for the old rule of rolling it for a credit (covered in the full guide in the app (**Help** in the sidebar)).
