@@ -7,6 +7,9 @@ baseurl: ""
 
 # Waitlist form endpoint (e.g. https://formspree.io/f/xxxxxxxx). Empty = show the Discord invite instead.
 waitlist_form: "https://formspree.io/f/myejeljd"
+# Cloudflare Web Analytics (cookie-free). Paste the token from Cloudflare > Analytics & Logs > Web Analytics >
+# getfortfolio.com > the snippet's data-cf-beacon "token" value. Empty = no analytics, and the Privacy page says so.
+cloudflare_analytics_token: ""
 # Discord invite used by the waitlist section
 discord_invite: "https://discord.gg/5A4WzEe9ks"
 
