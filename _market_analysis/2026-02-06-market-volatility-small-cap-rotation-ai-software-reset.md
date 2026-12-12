@@ -3,7 +3,7 @@ layout: post
 title: "Market Volatility, Small-Cap Rotation, and AI Software Reset"
 date: 2026-02-06
 category: market_analysis
-author: Fortfolio Team
+author: FortFolio Team
 tags: [AI, Small-Cap, Volatility]
 excerpt: "Stocks chopped as volatility stayed elevated. Small caps tried to rotate higher, software names sold off on AI questions, and global headlines from Iran, the EU, and China kept risk appetite uneven."
 ---
@@ -150,4 +150,4 @@ Below are example tickers tied to this week's themes. The live widget updates pr
 
 This week was a battle between hope and caution. Small caps tried to lead, software sold off on AI questions, and global macro risks kept investors careful. The market is still tradable, but leadership is fragile. We will keep tracking volatility, rotation, and the AI reset for clearer signals.
 
-Stay connected with the Fortfolio community for daily updates. [Join Now](https://discord.gg/5A4WzEe9ks)
+Stay connected with the FortFolio community for daily updates. [Join Now](https://discord.gg/5A4WzEe9ks)

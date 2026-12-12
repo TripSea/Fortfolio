@@ -1,170 +1,201 @@
 ---
 layout: default
+title: Covered calls and cash-secured puts, screened, tracked and tested
 ---
-
-
-      <section class="hero">
-        <div class="container hero-inner">
-            <div class="hero-content">
-            <!-- Removed large hero title to let the hero image speak for the brand -->
-            </div>
-          <div class="hero-right">
-            <div class="hero-visual">
-              <!-- decorative hero image placed by user at site/assets/Main Logo.jpg -->
-              <img src="/assets/Main Logo.jpg" alt="Hero visual" class="hero-img" />
-            </div>
-            <p class="hero-tagline">Learn advanced market strategies through our educational resources and explore AI concepts to deepen your understanding.</p>
-          </div>
-        </div>
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Private beta · free during the beta</p>
+      <h1>The workspace for covered calls and cash-secured puts</h1>
+      <p class="lead">Screen option chains with your own filters and scoring, track every trade with true cost basis through rolls and assignments, and test your plan on years of history before you put money behind it.</p>
+      <div class="cta-actions">
+        <a href="#waitlist" class="btn btn-primary">Get early access</a>
+        <a href="{{ site.app_url }}" class="btn btn-ghost">Beta sign-in</a>
       </div>
-          <!-- CTA -->
-      <section class="hero-cta">
-        <div class="container">
-          <h2 class="cta-heading">Build your knowledge base today!</h2>
-          <a href="https://discord.gg/5A4WzEe9ks" target="_blank" rel="noopener noreferrer" class="cta-button">Join Now</a>
-        </div>
-      </section>
-    </section>
+      <p class="fine-print">Just looking? <strong>Try the demo</strong> on the sign-in page: a sample portfolio, no sign-up.</p>
+    </div>
+    <div class="hero-visual">
+      {% include app-shot.html shot="today" alt="The Today page in FortFolio Lite" %}
+    </div>
+  </div>
+</section>
 
-    <!-- Services -->
-    <section class="services">
-        <h2 class="section-title">Services Overview</h2>
-          <div class="container">
-          <div class="services-grid">
-            <div class="service-card">
-              <img src="/assets/Gold flag.png" alt="Service icon" class="service-icon" />
-              <h3>Market Guides</h3>
-              <p>We offer detailed guides designed to educate you on essential market information. From understanding market structures to identifying key trends, our guides provide actionable insights you can apply immediately.</p>
-              <ul class="service-features">
-                <li>Beginner to advanced content</li>
-                <li>Real-world examples and case studies</li>
-                <li>Regularly updated with market changes</li>
-              </ul>
-            </div>
+<section class="trust-strip" aria-label="Ground rules">
+  <div class="container trust-grid">
+    <div><strong>Never places trades</strong><span>Your Tradier connection only reads market data</span></div>
+    <div><strong>Cash or shares behind every trade</strong><span>Only cash-secured puts and covered calls</span></div>
+    <div><strong>Your data stays yours</strong><span>Download it or delete your account any time</span></div>
+    <div><strong>No hype</strong><span>Every backtest is labeled hypothetical, with its limits spelled out</span></div>
+  </div>
+</section>
 
-            <div class="service-card">
-              <img src="/assets/Gold flag.png" alt="Service icon" class="service-icon" />
-              <h3>Learn about options</h3>
-              <p>Discover the fundamentals of trading like how to read and interpret option quotes. Our educational modules break down complex concepts into digestible lessons that build your confidence.</p>
-              <ul class="service-features">
-                <li>Learning the greeks</li>
-                <li>Options terminology and mechanics</li>
-                <li>Risk management strategies</li>
-              </ul>
-            </div>
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Features</p>
+      <h2>Everything an options-income plan needs, in one place</h2>
+      <p>FortFolio Lite replaces the spreadsheet, the screener tab and the sticky notes. It calculates and reports from the filters, settings and rules you choose. What to trade, and when, is always your call.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">📋</span>
+        <h3>Today</h3>
+        <p>Your open options marked to current prices and checked against your own alert rules: in the money near expiration, an ex-dividend date ahead, earnings before expiration, premium captured.</p>
+        <a href="/guide/today/">How alerts work →</a>
+      </article>
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">🔎</span>
+        <h3>Put and call screeners</h3>
+        <p>Pull option chains, keep the contracts that pass your filters and score them on return, cushion, liquidity and probability of profit. Edge columns compare each price with the stock's own history.</p>
+        <a href="/guide/screeners/">How scoring works →</a>
+      </article>
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">🧭</span>
+        <h3>Plan Builder</h3>
+        <p>Four guided steps from "how much do I have?" to a tested plan: symbols your cash can cover, how the plan held up over ten years of history, and today's put candidates.</p>
+        <a href="/guide/planning/">Build a plan →</a>
+      </article>
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">📊</span>
+        <h3>Plan Report Card</h3>
+        <p>One report on how your plan would have behaved next to buying and holding: worst drop, time spent below a high, stress periods, and a fair comparison at equal risk.</p>
+        <a href="/guide/planning/#plan-report-card">Read a report card →</a>
+      </article>
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">📒</span>
+        <h3>Trade Tracker and Roll Calculator</h3>
+        <p>A trade log that keeps true cost basis through rolls and assignments, and a calculator that prices every roll for an open option, at the mid and at the worst likely fill.</p>
+        <a href="/guide/portfolio/">Track your trades →</a>
+      </article>
+      <article class="feature">
+        <span class="feature-icon" aria-hidden="true">⏰</span>
+        <h3>Income Planner and Automations</h3>
+        <p>See the next 30 to 90 days of expirations and the cash each put could require. Get a short report by email or Discord on market days, and run a paper account on autopilot.</p>
+        <a href="/guide/automations/">Set up automations →</a>
+      </article>
+    </div>
+  </div>
+</section>
 
-            <div class="service-card">
-              <img src="/assets/Gold flag.png" alt="Service icon" class="service-icon" />
-              <h3>Explore Strategies</h3>
-              <p>Dive into educational content on complex market concepts to expand your knowledge. Explore how spreads are constructed, multi-leg positions are analyzed, and sophisticated plans are theorized.</p>
-              <ul class="service-features">
-                <li>Spread concepts and combinations</li>
-                <li>Volatility analysis approaches</li>
-                <li>Income generation techniques</li>
-              </ul>
-            </div>
+<section class="section section-alt">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Built like a fort</p>
+      <h2>Protect the capital first. Earn the premium second.</h2>
+      <p>Selling options swaps the chance of big gains for steadier, smaller ones, and you still own the stock's losses in a crash. FortFolio is built around that trade-off instead of hiding it.</p>
+      <a href="/guide/reading-results/" class="btn btn-ghost">Reading results honestly</a>
+    </div>
+    <ul class="check-list">
+      <li><strong>Losses count more than gains.</strong> A 33% drop needs a 50% gain to recover, so reports measure the depth and length of drops, not just the return.</li>
+      <li><strong>A fair test.</strong> A calmer plan is compared with the stock mixed with T-bills to the same worst drop, so you can see whether the options earned their keep.</li>
+      <li><strong>Real prices over time.</strong> Save real quotes, calibrate the model to them, and track how the screener's top picks actually turned out.</li>
+      <li><strong>Hypothetical means hypothetical.</strong> Backtests model option prices; past and simulated results don't predict future results.</li>
+    </ul>
+  </div>
+</section>
 
-            <div class="service-card">
-              <img src="/assets/Gold flag.png" alt="Service icon" class="service-icon" />
-              <h3>Market Calendar</h3>
-              <p>Never miss critical market events with our comprehensive market calendar. Track earnings reports, economic releases, dividend dates, and key announcements that can impact your trading decisions and portfolio performance.</p>
-              <ul class="service-features">
-                <li>Earnings dates and forecasts</li>
-                <li>Economic indicators and releases</li>
-                <li>Dividend announcements and ex-dates</li>
-              </ul>
-            </div>
+<section class="section" id="how-it-works">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">How it works</p>
+      <h2>From invite to your first screen in a few minutes</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Get an invite</h3><p>Join the waitlist, then create your account at app.getfortfolio.com with your invite code.</p></li>
+      <li><h3>Connect market data</h3><p>Paste a token from your own Tradier account. A free sandbox token works; the beta also runs on delayed data without one.</p></li>
+      <li><h3>Load your trades</h3><p>Enter the shares and options you hold in the Trade Tracker, or upload a CSV from the template.</p></li>
+      <li><h3>Screen and plan</h3><p>Run the put screener, build a plan, and turn on market-day reports when you're ready.</p></li>
+    </ol>
+    <p class="center"><a href="/guide/getting-started/">Read the getting-started guide →</a></p>
+  </div>
+</section>
 
-            <div class="service-card">
-              <img src="/assets/Gold flag.png" alt="Service icon" class="service-icon" />
-              <h3>Fortfolio Screener</h3>
-              <p>Our proprietary screener uses advanced metrics to scan the market and identify stocks with the highest probability trade setups. Filter by volatility, technical patterns, fundamental strength, and more.</p>
-              <ul class="service-features">
-                <li>Customizable screening criteria</li>
-                <li>Technical and fundamental filters</li>
-                <li>Daily watchlists and alerts</li>
-              </ul>
-            </div>
+<section class="section section-alt" id="plans">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Plans</p>
+      <h2>Every feature is free during the beta</h2>
+      <p>After the beta, the core tools stay free. Pro adds the research and automation tools.</p>
+    </div>
+    <div class="plan-grid">
+      <div class="plan">
+        <h3>Free</h3>
+        <ul>
+          <li>Today alerts</li>
+          <li>Put and call screeners</li>
+          <li>Trade Tracker and Roll Calculator</li>
+          <li>Income and Portfolio Risk</li>
+          <li>Sector Heatmap</li>
+        </ul>
+      </div>
+      <div class="plan plan-pro">
+        <h3>Pro</h3>
+        <ul>
+          <li>Everything in Free</li>
+          <li>Plan Report Card</li>
+          <li>Automations and the paper autopilot</li>
+          <li>Income Planner</li>
+          <li>Strategy Lab: Flywheel lab, Optimizer, Monte Carlo</li>
+        </ul>
+        <p class="fine-print">Checkout is handled by Stripe. FortFolio never sees your card number.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-            <div class="service-card">
-              <img src="/assets/Gold flag.png" alt="Service icon" class="service-icon" />
-              <h3>Community Discord</h3>
-              <p>Gain access to our exclusive Discord community where members share ideas, discuss trades, and grow together. Connect with experienced traders, ask questions, and stay engaged with the markets 24/7.</p>
-              <ul class="service-features">
-                <li>Active discussion channels</li>
-                <li>Live market commentary</li>
-                <li>Member-exclusive events and Q&A sessions</li>
-              </ul>
-            </div>
-          </div>
-      </section>
-    
-      <!-- Full-size screener example images stacked below CTA -->
-      <section class="examples-full-section">
-        <h2 class="section-title">Fortfolio Screener</h2>
-        <div class="example-full" id="scatter-plot">
-          <img src="/assets/scatter-plot.png" alt="Scatter Plot example" class="example-full-img" />
-        </div>
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head-row">
+      <div>
+        <p class="eyebrow">Learn</p>
+        <h2>The user guide</h2>
+      </div>
+      <a href="/guide/">All guide sections →</a>
+    </div>
+    <div class="card-grid">
+      {%- assign picks = "options-basics,getting-started,screeners,reading-results" | split: "," -%}
+      {%- for slug in picks %}
+        {%- assign url = "/guide/" | append: slug | append: "/" -%}
+        {%- assign g = site.guide | where: "url", url | first -%}
+        {%- if g %}
+        <a class="guide-card" href="{{ g.url }}"><span class="guide-card-title">{{ g.title }}</span><span class="guide-card-text">{{ g.description }}</span></a>
+        {%- endif %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
 
-        <div class="example-full" id="full-scatter-plot">
-          <img src="/assets/full-scatter-plot.png" alt="Full Scatter Plot example" class="example-full-img" />
-        </div>
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head section-head-row">
+      <div>
+        <p class="eyebrow">Blog</p>
+        <h2>Latest posts</h2>
+      </div>
+      <a href="/blog/">All posts →</a>
+    </div>
+    <div class="card-grid card-grid-3">
+      {%- assign all_posts = site.market_analysis | concat: site.strategies | concat: site.education | sort: 'date' | reverse -%}
+      {%- for post in all_posts limit: 3 %}
+        {% include post-card.html post=post %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
 
-        <div class="example-full" id="screener">
-          <img src="/assets/screener.png" alt="Screener interface example" class="example-full-img" />
-        </div>
-      </section>
+<section class="section">
+  <div class="container narrow">
+    <div class="section-head">
+      <p class="eyebrow">Questions</p>
+      <h2>Frequently asked</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Does FortFolio place trades?</summary><p>No. It never places, changes or cancels orders, and never reads your brokerage account. Your Tradier token is only used to read quotes, option chains and price history.</p></details>
+      <details><summary>Is it investment advice?</summary><p>No. It's a research, calculation and record-keeping tool. Screeners, calculators and backtests show the results of the filters and settings you choose, and alerts report facts about your positions against rules you set.</p></details>
+      <details><summary>Do I need a Tradier account?</summary><p>Not during the beta: without one, delayed data is used. A free Tradier account gives better data, and a brokerage token gives real-time quotes.</p></details>
+      <details><summary>Can I get my data out?</summary><p>Yes, any time: Account → Download all my data gives you your trade log, settings and saved screens. Deleting your account removes all of it.</p></details>
+    </div>
+  </div>
+</section>
 
-      <!-- Calendar example images -->
-      <section class="examples-full-section">
-        <h2 class="section-title">Market Calendar</h2>
-        <div class="example-full" id="calendar-overview">
-          <img src="/assets/calendar overview.png" alt="Market Calendar Overview example" class="example-full-img" />
-        </div>
-
-        <div class="example-full" id="calendar-example">
-          <img src="/assets/calendar example.png" alt="Market Calendar Detail example" class="example-full-img" />
-        </div>
-      </section>
-
-      <!-- Content Teasers -->
-      <section class="content-teasers">
-        <div class="container">
-          <div class="teasers-grid">
-            <div class="teaser-card">
-              <img src="/assets/Gold flag.png" alt="Blog icon" class="teaser-icon" />
-              <h3>Insights & Strategies</h3>
-              <p>Dive into our blog for in-depth market analysis, trading strategies, and educational content designed to sharpen your edge. From beginner guides to advanced techniques.</p>
-              <a href="/blog/" class="teaser-cta">Explore Our Blog</a>
-            </div>
-
-            <div class="teaser-card">
-              <img src="/assets/Gold flag.png" alt="Calendar icon" class="teaser-icon" />
-              <h3>Market Events</h3>
-              <p>Stay in the know with our curated calendar of earnings reports, economic releases, and key market events. Easily remember those important date that could impact the market</p>
-              <a href="/market-tools/" class="teaser-cta">View Market Tools</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {% include waitlist.html id="home" title="Get Early Access" %}
-
-      <!-- Latest Posts -->
-      <section class="content-teasers">
-        <div class="container">
-          <h2 class="section-title">Latest from the Blog</h2>
-          <div class="teasers-grid">
-            {% assign all_posts = site.market_analysis | concat: site.strategies | concat: site.education | sort: 'date' | reverse %}
-            {% for post in all_posts limit: 3 %}
-            <div class="teaser-card">
-              <p style="font-size:12px;color:var(--gold);text-transform:uppercase;letter-spacing:1px;margin-bottom:0.5rem;">{{ post.category }}</p>
-              <h3 style="margin-bottom:0.75rem;"><a href="{{ post.url }}" style="color:inherit;text-decoration:none;">{{ post.title }}</a></h3>
-              <p style="font-size:14px;color:var(--muted);margin-bottom:1rem;">{{ post.excerpt | strip_html | truncate: 110 }}</p>
-              <p style="font-size:12px;color:var(--muted);margin-bottom:1rem;">{{ post.date | date: "%B %d, %Y" }}</p>
-              <a href="{{ post.url }}" class="teaser-cta">Read More</a>
-            </div>
-            {% endfor %}
-          </div>
-        </div>
-      </section>
+{% include waitlist.html id="home" title="Get early access" %}

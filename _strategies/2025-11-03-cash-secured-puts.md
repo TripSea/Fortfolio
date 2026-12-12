@@ -3,7 +3,7 @@ title: "Cash Secured Puts"
 subtitle: "Get paid to buy stocks at your desired price while generating consistent premiums"
 date: 2025-11-03
 read_time: "14 min read"
-author: Fortfolio Team
+author: FortFolio Team
 tags: [strategy, options, cash-secured-puts, passive-income, intermediate]
 ---
 

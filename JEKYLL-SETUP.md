@@ -68,7 +68,7 @@ fortfolio/
    subtitle: "Optional subtitle"
    date: 2025-12-20
    read_time: "10 min read"
-   author: Fortfolio Team
+   author: FortFolio Team
    tags: [tag1, tag2, tag3]
    ---
    ```

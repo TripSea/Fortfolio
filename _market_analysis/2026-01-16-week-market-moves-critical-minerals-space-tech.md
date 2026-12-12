@@ -3,7 +3,7 @@ layout: post
 title: "Market Moves This Week: Critical Minerals, Nuclear Energy, and the Space Boom"
 date: 2026-01-16
 category: market_analysis
-author: Fortfolio Team
+author: FortFolio Team
 tags: [UUUU, RKLB, RYCEY, SMR, TSLA, Nuclear, Critical-Minerals]
 excerpt: "White House proclamation on critical minerals, Jensen Huang's nuclear reactor comments fuel SMR demand, and RKLB surges on space expansion. This week reveals a tech-driven market reshaping geopolitical supply chains."
 ---
@@ -64,7 +64,7 @@ The week's geopolitical backdrop includes China's supply chain interference atte
 
 3. **Supply Chain Nationalization**: Expect government incentives for processing critical minerals, semiconductor fabrication, and defense manufacturing. Another strong sign for U.S. industrials.
 
-**Fortfolio Take**: Geopolitical fragmentation typically drives volatility while favoring defense and energy sectors as well as companies with resilient supply chains. The proclamation's 180 day negotiation window may see tariff threats as leverage, which could be a catalyst for short term volatility.
+**FortFolio Take**: Geopolitical fragmentation typically drives volatility while favoring defense and energy sectors as well as companies with resilient supply chains. The proclamation's 180 day negotiation window may see tariff threats as leverage, which could be a catalyst for short term volatility.
 
 ---
 
@@ -111,4 +111,4 @@ This week crystallized a growing thesis: **U.S. technological dominance requires
 
 Investors positioning for 2026 should ask: Which companies will win the reshoring wave? Who captures SMR driven power demand? Can RKLB maintain momentum in commercial space? The market is providing answers through price action.
 
-Stay informed and discuss these topics with our Fortfolio community any time. [Join Now](https://discord.gg/5A4WzEe9ks)
+Stay informed and discuss these topics with our FortFolio community any time. [Join Now](https://discord.gg/5A4WzEe9ks)

@@ -1,0 +1,43 @@
+{%- comment -%}
+  A screenshot of the app in a window frame. Drop a PNG at assets/app/<shot>.png (about 1600 px wide) and it
+  replaces the drawn illustration automatically.
+  Use: {% include app-shot.html shot="today" alt="The Today page" %}
+{%- endcomment -%}
+{%- assign shot_path = "/assets/app/" | append: include.shot | append: ".png" -%}
+{%- assign shot_file = site.static_files | where: "path", shot_path | first -%}
+<figure class="app-window{% if include.class %} {{ include.class }}{% endif %}">
+  <div class="app-window-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.getfortfolio.com</span></div>
+  {%- if shot_file %}
+  <img src="{{ shot_path }}" alt="{{ include.alt }}" loading="lazy" />
+  {%- else %}
+  <div class="mock" role="img" aria-label="Illustration of {{ include.alt | default: 'the FortFolio app' }}">
+    <div class="mock-side">
+      <div class="mock-logo"><img src="/assets/brand/icon.png" alt="" width="18" height="18" /> FortFolio <em>Lite</em></div>
+      <p class="mock-group">Today</p>
+      <span class="mock-item on">📋 Today</span>
+      <span class="mock-item">🧭 Plan Builder</span>
+      <p class="mock-group">Research</p>
+      <span class="mock-item">Plan Report Card</span>
+      <span class="mock-item">Put Screener</span>
+      <span class="mock-item">Call Screener</span>
+      <p class="mock-group">Portfolio</p>
+      <span class="mock-item">Trade Tracker</span>
+      <span class="mock-item">Roll Calculator</span>
+      <span class="mock-item">Income Planner</span>
+      <p class="mock-group">You</p>
+      <span class="mock-item">⏰ Automations</span>
+    </div>
+    <div class="mock-main">
+      <p class="mock-title">Today</p>
+      <p class="mock-sub">Your open positions, checked against your alert rules</p>
+      <div class="mock-row"><b class="dot red"></b><strong>KO call</strong><span>In the money, expires in 2 days</span></div>
+      <div class="mock-row"><b class="dot yellow"></b><strong>VZ put</strong><span>Earnings report before expiration</span></div>
+      <div class="mock-row"><b class="dot yellow"></b><strong>MSFT put</strong><span>Stock within 3% of the strike</span></div>
+      <div class="mock-row"><b class="dot blue"></b><strong>XLP shares</strong><span>100 shares without a covered call</span></div>
+      <div class="mock-row"><b class="dot blue"></b><strong>KO call</strong><span>80% of the premium captured</span></div>
+      <div class="mock-bars" aria-hidden="true"><i style="height:38%"></i><i style="height:55%"></i><i style="height:46%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:81%"></i><i style="height:66%"></i><i style="height:88%"></i></div>
+      <p class="mock-caption">Illustration with sample positions from the demo portfolio</p>
+    </div>
+  </div>
+  {%- endif %}
+</figure>

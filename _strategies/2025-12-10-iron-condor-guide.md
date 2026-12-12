@@ -3,7 +3,7 @@ title: "The Iron Condor"
 subtitle: "Master this popular options strategy with our step-by-step walkthrough"
 date: 2025-12-10
 read_time: "15 min read"
-author: Fortfolio Team
+author: FortFolio Team
 tags: [options, strategy, iron-condor, intermediate]
 ---
 

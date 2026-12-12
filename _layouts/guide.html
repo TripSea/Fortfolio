@@ -1,0 +1,57 @@
+---
+layout: default
+---
+{%- assign guide_pages = site.guide | sort: "order" -%}
+<section class="page-hero page-hero-compact">
+  <div class="container">
+    {% if page.order != 0 %}<p class="eyebrow"><a href="/guide/">User guide</a></p>{% else %}<p class="eyebrow">FortFolio Lite</p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+  </div>
+</section>
+<section class="section section-tight">
+  <div class="container guide-layout">
+    <aside class="guide-nav" aria-label="Guide sections">
+      <details open id="guide-toc">
+        <summary>In this guide</summary>
+        <ol>
+          {%- for g in guide_pages %}
+          <li><a href="{{ g.url }}"{% if g.url == page.url %} aria-current="page"{% endif %}>{% if g.order == 0 %}Overview{% else %}{{ g.title }}{% endif %}</a></li>
+          {%- endfor %}
+        </ol>
+      </details>
+      <a class="btn btn-small btn-primary guide-app" href="{{ site.app_url }}">Open the app</a>
+    </aside>
+    <article class="prose guide-body">
+      {{ content }}
+
+      {%- if page.order == 0 %}
+      <h2>Sections</h2>
+      <div class="guide-cards">
+        {%- for g in guide_pages offset: 1 %}
+        <a class="guide-card" href="{{ g.url }}">
+          <span class="guide-card-title">{{ g.title }}</span>
+          <span class="guide-card-text">{{ g.description }}</span>
+        </a>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+
+      <p class="guide-source">Adapted from the guide built into FortFolio Lite (beta). The full version, including the research sections on the Flywheel lab, Optimizer and Monte Carlo, is under <strong>Help</strong> in the app.</p>
+
+      <nav class="guide-pager" aria-label="Previous and next">
+        {%- for g in guide_pages %}
+          {%- if g.url == page.url %}
+            {%- assign prev_i = forloop.index0 | minus: 1 -%}
+            {%- assign next_i = forloop.index0 | plus: 1 -%}
+            {%- if prev_i >= 0 %}{% assign p = guide_pages[prev_i] %}<a class="pager-prev" href="{{ p.url }}"><span>Previous</span>{% if p.order == 0 %}Overview{% else %}{{ p.title }}{% endif %}</a>{% else %}<span></span>{% endif %}
+            {%- if next_i < guide_pages.size %}{% assign n = guide_pages[next_i] %}<a class="pager-next" href="{{ n.url }}"><span>Next</span>{{ n.title }}</a>{% endif %}
+          {%- endif %}
+        {%- endfor %}
+      </nav>
+    </article>
+  </div>
+</section>
+<script>
+  (function () { var d = document.getElementById("guide-toc"); if (d && window.matchMedia("(max-width: 1000px)").matches) d.open = false; })();
+</script>

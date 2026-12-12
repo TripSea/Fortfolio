@@ -6,7 +6,7 @@
   immediately productive.
 -->
 
-# Copilot / AI agent instructions — Fortfolio
+# Copilot / AI agent instructions — FortFolio
 
 Purpose
 -------

@@ -3,7 +3,7 @@ title: "Covered Calls"
 subtitle: "Generate consistent income from your stock portfolio while maintaining ownership"
 date: 2025-11-02
 read_time: "15 min read"
-author: Fortfolio Team
+author: FortFolio Team
 tags: [education, options, covered-calls, passive-income, strategy]
 ---
 

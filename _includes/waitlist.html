@@ -3,24 +3,28 @@
   https://formspree.io/f/xxxxxxxx). Until it's set, this shows the Discord invite instead.
 {%- endcomment -%}
 {%- assign wl_id = include.id | default: "main" -%}
-<section class="newsletter-section" id="waitlist">
-  <div class="container">
-    <div class="newsletter-card">
-      <h2>{{ include.title | default: "Get Early Access" }}</h2>
+<section class="section section-cta" id="waitlist">
+  <div class="container narrow">
+    <div class="cta-panel">
+      <p class="eyebrow">Private beta</p>
+      <h2>{{ include.title | default: "Get early access" }}</h2>
       {%- if site.waitlist_form and site.waitlist_form != "" %}
-      <p>FortFolio's covered call and cash-secured put tools are in private testing. Join the waitlist and we'll email you when they open. No spam, and you can leave the list any time.</p>
+      <p>FortFolio Lite is in a small, invite-only beta. Join the waitlist and we'll email you an invite as places open. No spam, and you can leave the list any time.</p>
       <form class="waitlist-form" action="{{ site.waitlist_form }}" method="POST" data-waitlist>
         <label for="waitlist-email-{{ wl_id }}" class="visually-hidden">Email address</label>
-        <input id="waitlist-email-{{ wl_id }}" class="waitlist-input" type="email" name="email" required placeholder="you@example.com" autocomplete="email" />
+        <input id="waitlist-email-{{ wl_id }}" class="input" type="email" name="email" required placeholder="you@example.com" autocomplete="email" />
         <input type="hidden" name="source" value="{{ page.url }}" />
         <input type="text" name="_gotcha" class="waitlist-trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
-        <button type="submit" class="cta-button">Join the Waitlist</button>
+        <button type="submit" class="btn btn-primary">Join the waitlist</button>
       </form>
       <p class="waitlist-status" role="status" aria-live="polite"></p>
-      <p class="waitlist-note">By joining, you agree to our <a href="/privacy/" class="inline-link">Privacy Policy</a>.</p>
+      <p class="fine-print">By joining, you agree to our <a href="/privacy/">Privacy Policy</a>. Prefer chat? <a href="{{ site.discord_invite }}" target="_blank" rel="noopener noreferrer">Join our Discord</a>.</p>
       {%- else %}
-      <p>FortFolio's covered call and cash-secured put tools are in private testing. Join our Discord community to hear first when they open.</p>
-      <a href="{{ site.discord_invite }}" target="_blank" rel="noopener noreferrer" class="cta-button">Join Discord Community</a>
+      <p>FortFolio Lite is in a small, invite-only beta. Join our Discord to ask for an invite and hear first when places open.</p>
+      <div class="cta-actions">
+        <a href="{{ site.discord_invite }}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Join the Discord</a>
+        <a href="{{ site.app_url }}" class="btn btn-ghost">I have an invite</a>
+      </div>
       {%- endif %}
     </div>
   </div>
@@ -41,8 +45,8 @@
           .then(function (r) {
             if (!r.ok) throw new Error();
             form.reset();
-            form.style.display = 'none';
-            status.textContent = "You're on the list. We'll email you when FortFolio opens.";
+            form.hidden = true;
+            status.textContent = "You're on the list. We'll email you when your invite is ready.";
           })
           .catch(function () {
             button.disabled = false;

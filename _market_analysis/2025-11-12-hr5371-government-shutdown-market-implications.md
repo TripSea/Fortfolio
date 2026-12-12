@@ -3,12 +3,12 @@ layout: post
 title: "H.R.5371: Ending the Government Shutdown and Its Market Implications"
 date: 2025-11-12
 category: market_analysis
-author: Fortfolio Team
+author: FortFolio Team
 tags: [Policy, Government, Fiscal]
 excerpt: "H.R.5371 extends federal funding through January 30, 2026, ending the longest government shutdown on record. Learn how this resolution impacts market stability and investment strategies."
 ---
 
-As a data-backed investment platform at Fortfolio, we prioritize informing our community on fiscal events that influence market stability. H.R.5371, the Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026, extends federal funding at 2025 levels through January 30, 2026. This continuing resolution addresses the ongoing shutdown that began October 1, 2025, marking a 43-day disruption—the longest on record—affecting all federal agencies, employee pay, and public services.
+As a data-backed investment platform at FortFolio, we prioritize informing our community on fiscal events that influence market stability. H.R.5371, the Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026, extends federal funding at 2025 levels through January 30, 2026. This continuing resolution addresses the ongoing shutdown that began October 1, 2025, marking a 43-day disruption—the longest on record—affecting all federal agencies, employee pay, and public services.
 
 ## Why This Bill Matters
 

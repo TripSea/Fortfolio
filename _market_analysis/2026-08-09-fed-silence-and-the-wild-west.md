@@ -3,7 +3,7 @@ layout: post
 title: "Wild West Markets, the CPI Watch, and Where I'm Putting My Attention"
 date: 2026-08-09
 category: market_analysis
-author: Fortfolio Team
+author: FortFolio Team
 tags: [UUUU, RKLB, NVDA, Fed, CPI]
 excerpt: "With Kevin Warsh's Fed staying quiet on rates, markets are left to figure it out on their own. Here's what I'm watching this week. The CPI print, Rocket Lab earnings, and a few longer term positions I still like."
 ---

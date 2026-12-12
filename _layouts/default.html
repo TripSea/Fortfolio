@@ -3,106 +3,111 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
-    <link rel="icon" type="image/png" href="/assets/favicon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/styles.css" />
+    <meta name="theme-color" content="#1C2128" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/assets/brand/icon.png" />
+    <link rel="apple-touch-icon" href="/assets/brand/icon.png" />
+    <link rel="stylesheet" href="/styles.css?v={{ site.time | date: '%s' }}" />
     {% seo %}
     {% feed_meta %}
   </head>
   <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="container header-inner">
-        <a href="/" class="brand" style="text-decoration:none;color:inherit;display:flex;align-items:center;gap:12px">
-          <img src="/assets/favicon.png" alt="Fortfolio logo" class="crest-img" />
+        <a href="/" class="brand" aria-label="FortFolio home">
+          <img src="/assets/brand/icon.png" alt="" width="32" height="32" />
+          <span>FortFolio</span>
         </a>
-
-        <nav class="main-nav">
-          <a href="/" class="nav-link nav-pill{% if page.url == '/' %} active{% endif %}">Home</a>
-          <a href="/about/" class="nav-link nav-pill{% if page.url contains '/about/' %} active{% endif %}">About</a>
-          <a href="/blog/" class="nav-link nav-pill{% if page.url contains '/blog/' %} active{% endif %}">Blog</a>
-          <a href="/market-tools/" class="nav-link nav-pill{% if page.url contains '/market-tools/' %} active{% endif %}">Market Tools</a>
-          <a href="/contact/" class="nav-link nav-pill{% if page.url contains '/contact/' %} active{% endif %}">Contact</a>
-          <a href="https://app.getfortfolio.com" class="nav-link nav-pill nav-app">Beta Sign-in</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="site-nav">
+          <a href="/#features" class="nav-link">Features</a>
+          <a href="/guide/" class="nav-link{% if page.url contains '/guide/' %} active{% endif %}">Guide</a>
+          <a href="/blog/" class="nav-link{% if page.url contains '/blog/' %} active{% endif %}">Blog</a>
+          <a href="/about/" class="nav-link{% if page.url contains '/about/' %} active{% endif %}">About</a>
+          <a href="/contact/" class="nav-link{% if page.url contains '/contact/' %} active{% endif %}">Contact</a>
+          <a href="{{ site.app_url }}" class="btn btn-small btn-primary nav-app">Beta sign-in</a>
         </nav>
       </div>
     </header>
 
-    <main>
+    <main id="main">
       {{ content }}
     </main>
 
-    <a href="#top" class="back-to-top" aria-label="Back to top">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-1.4 1.4L13 9.8V19h-2V9.8L6.4 13.4 5 12z"/></svg>
-      Top
-    </a>
-
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-brand">Fortfolio</div>
-        <div class="footer-text">Guard Your Capital, Grow Your Wealth</div>
-        
-        <div class="footer-disclaimer">
-          <p><strong>Disclaimer:</strong> The information provided on Fortfolio, including but not limited to options screeners, earnings calendars, investment strategies, educational resources, and community discussions, is for informational and educational purposes only. It does not constitute financial, investment, legal, tax, or accounting advice. Fortfolio is not a registered investment advisor, broker-dealer, or financial institution, and we do not provide personalized recommendations.</p>
-          <p>All data, including real-time scans, earnings reports, and regulatory updates, is sourced from third-party providers and may contain errors, delays, or inaccuracies. Past performance is not indicative of future results, and there are no guarantees of profitability or protection against losses. Trading options involves significant risks, including the potential for total capital loss.</p>
-          <p>Users should conduct their own due diligence and consult with qualified professionals (e.g., licensed financial advisors) before making any investment decisions. Fortfolio, its affiliates, and team members disclaim all liability for any direct, indirect, incidental, or consequential damages arising from the use of this site or its content.</p>
-          <p>By accessing getfortfolio.com, you agree to these terms. For full details, review our Terms of Service and Privacy Policy. Last updated: November 3, 2025.</p>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="/" class="brand" aria-label="FortFolio home">
+              <img src="/assets/brand/icon.png" alt="" width="28" height="28" />
+              <span>FortFolio</span>
+            </a>
+            <p>The workspace for covered calls and cash-secured puts.</p>
+            <div class="social-links">
+              <a class="social-link" href="https://x.com/fortfolioff" target="_blank" rel="noopener noreferrer" aria-label="FortFolio on X">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 3H21l-6.59 7.523L22 21h-5.805l-4.54-5.51L6.35 21H3.59l7.06-8.06L2 3h5.91l4.103 5.02L18.244 3zm-2.03 16h1.35L7.85 5H6.46l9.755 14z"/></svg>
+              </a>
+              <a class="social-link" href="{{ site.discord_invite }}" target="_blank" rel="noopener noreferrer" aria-label="FortFolio on Discord">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.3 15.3 0 0 0-5.4 0l-.5-1a16.6 16.6 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.7 16.7a16.7 16.7 0 0 0 5 2.6l1.1-1.7a10.8 10.8 0 0 1-1.7-.8l.4-.3a11.9 11.9 0 0 0 11 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a16.6 16.6 0 0 0 5-2.6c.4-4.3-.7-8-2.9-11.4zM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+              </a>
+              <a class="social-link" href="https://instagram.com/fortfolioff" target="_blank" rel="noopener noreferrer" aria-label="FortFolio on Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm10 2H7a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3zm-5 3a5 5 0 110 10 5 5 0 010-10zm0 2.2a2.8 2.8 0 100 5.6 2.8 2.8 0 000-5.6zM18 6.5a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/></svg>
+              </a>
+              <a class="social-link" href="https://tiktok.com/@fortfolioff" target="_blank" rel="noopener noreferrer" aria-label="FortFolio on TikTok">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 2c1.1 1.8 2.7 3.2 4.7 3.7v3.2c-1.9-.1-3.6-.7-4.7-1.5v7.2c0 3.6-2.9 6.5-6.5 6.5S3 18.2 3 14.6 5.9 8.1 9.5 8.1c.5 0 1 .1 1.5.2v3.2c-.5-.2-1-.3-1.5-.3-1.8 0-3.2 1.5-3.2 3.4s1.4 3.4 3.2 3.4 3.2-1.5 3.2-3.4V2h3.3z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h2>Product</h2>
+            <a href="/#features">Features</a>
+            <a href="/#how-it-works">How it works</a>
+            <a href="/#waitlist">Join the waitlist</a>
+            <a href="{{ site.app_url }}">Beta sign-in</a>
+          </div>
+          <div class="footer-col">
+            <h2>Learn</h2>
+            <a href="/guide/">User guide</a>
+            <a href="/guide/options-basics/">Options basics</a>
+            <a href="/blog/">Blog</a>
+            <a href="/guide/glossary/">Glossary</a>
+          </div>
+          <div class="footer-col">
+            <h2>Company</h2>
+            <a href="/about/">About</a>
+            <a href="/contact/">Contact</a>
+            <a href="/legal/">Terms</a>
+            <a href="/privacy/">Privacy</a>
+          </div>
         </div>
-        
-        <div class="footer-links">
-          <a href="/about/" class="footer-link">About</a>
-          <a href="/contact/" class="footer-link">Contact</a>
-          <a href="/blog/" class="footer-link">Blog</a>
-          <a href="/market-tools/" class="footer-link">Market Tools</a>
-          <a href="/legal/" class="footer-link">Legal</a>
-          <a href="/privacy/" class="footer-link">Privacy</a>
-        </div>
-        <div class="social-links">
-          <a class="social-link" href="https://x.com/fortfolioff" target="_blank" rel="noreferrer noopener" aria-label="Fortfolio on X">
-            <svg viewBox="0 0 24 24"><path d="M18.244 3H21l-6.59 7.523L22 21h-5.805l-4.54-5.51L6.35 21H3.59l7.06-8.06L2 3h5.91l4.103 5.02L18.244 3zm-2.03 16h1.35L7.85 5H6.46l9.755 14z"/></svg>
-          </a>
-          <a class="social-link" href="https://instagram.com/fortfolioff" target="_blank" rel="noreferrer noopener" aria-label="Fortfolio on Instagram">
-            <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm10 2H7a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3zm-5 3a5 5 0 110 10 5 5 0 010-10zm0 2.2a2.8 2.8 0 100 5.6 2.8 2.8 0 000-5.6zM18 6.5a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/></svg>
-          </a>
-          <a class="social-link" href="https://tiktok.com/@fortfolioff" target="_blank" rel="noreferrer noopener" aria-label="Fortfolio on TikTok">
-            <svg viewBox="0 0 24 24"><path d="M16 2c1.1 1.8 2.7 3.2 4.7 3.7v3.2c-1.9-.1-3.6-.7-4.7-1.5v7.2c0 3.6-2.9 6.5-6.5 6.5S3 18.2 3 14.6 5.9 8.1 9.5 8.1c.5 0 1 .1 1.5.2v3.2c-.5-.2-1-.3-1.5-.3-1.8 0-3.2 1.5-3.2 3.4s1.4 3.4 3.2 3.4 3.2-1.5 3.2-3.4V2h3.3z"/></svg>
-          </a>
-        </div>
+        <p class="footer-disclaimer">FortFolio is a research, calculation and record-keeping tool, not investment advice, and FortFolio is not a registered investment advisor or broker-dealer. It never places trades. Backtests and simulations are hypothetical, and past or simulated results do not predict future results. Options involve risk and are not suitable for every investor; read <a href="https://www.theocc.com/company-information/documents-and-archives/options-disclosure-document" target="_blank" rel="noopener noreferrer">Characteristics and Risks of Standardized Options</a> before trading them.</p>
+        <p class="footer-bottom">© {{ site.time | date: '%Y' }} FortFolio. All rights reserved.</p>
       </div>
-      <div class="container footer-bottom">© 2026 Fortfolio. All rights reserved.</div>
     </footer>
 
-    <!-- Cookie Consent Banner -->
-    <div id="cookie-banner" class="cookie-banner" style="display:none;">
-      <div class="cookie-content">
-        <p class="cookie-text">We value your privacy. This site does not use cookies for tracking or analytics. We only use essential browser storage to remember your preferences.</p>
-        <div class="cookie-buttons">
-          <button id="cookie-acknowledge" class="cookie-btn cookie-accept">Acknowledge</button>
-        </div>
-      </div>
+    <div id="privacy-banner" class="privacy-banner" hidden>
+      <p>This site doesn't use tracking cookies or analytics. It only remembers that you've seen this notice. <a href="/privacy/">Privacy policy</a></p>
+      <button type="button" class="btn btn-small btn-primary" id="privacy-ok">OK</button>
     </div>
 
     <script>
-      // Privacy notice banner logic
-      (function() {
-        const banner = document.getElementById('cookie-banner');
-        const acknowledgeBtn = document.getElementById('cookie-acknowledge');
-        const consentKey = 'fortfolio_privacy_acknowledged';
-
-        // Check if user has already acknowledged
-        if (!localStorage.getItem(consentKey)) {
-          // Show banner after short delay for better UX
-          setTimeout(() => {
-            banner.style.display = 'block';
-          }, 1000);
-        }
-
-        acknowledgeBtn.addEventListener('click', () => {
-          localStorage.setItem(consentKey, 'acknowledged');
-          banner.style.display = 'none';
+      (function () {
+        var toggle = document.querySelector('.nav-toggle'), nav = document.getElementById('site-nav');
+        if (toggle) toggle.addEventListener('click', function () {
+          var open = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
+        var key = 'fortfolio_privacy_acknowledged', banner = document.getElementById('privacy-banner');
+        try {
+          if (!localStorage.getItem(key)) banner.hidden = false;
+          document.getElementById('privacy-ok').addEventListener('click', function () {
+            try { localStorage.setItem(key, 'acknowledged'); } catch (e) {}
+            banner.hidden = true;
+          });
+        } catch (e) {}
       })();
     </script>
   </body>

@@ -1,0 +1,5 @@
+<a class="post-card" href="{{ include.post.url }}">
+  <span class="post-card-meta">{{ site.section_names[include.post.collection] | default: include.post.category }} · {{ include.post.date | date: "%b %-d, %Y" }}</span>
+  <span class="post-card-title">{{ include.post.title }}</span>
+  <span class="post-card-text">{{ include.post.subtitle | default: include.post.excerpt | strip_html | truncate: 140 }}</span>
+</a>

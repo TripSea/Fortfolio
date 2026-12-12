@@ -1,7 +1,7 @@
-# Jekyll configuration for Fortfolio blog section
+# Jekyll configuration for FortFolio blog section
 
-title: Fortfolio
-description: Guard Your Capital, Grow Your Wealth
+title: FortFolio
+description: The workspace for covered calls and cash-secured puts. Screen, track and test your options income plan.
 url: "https://getfortfolio.com"
 baseurl: ""
 
@@ -15,7 +15,7 @@ markdown: kramdown
 permalink: /blog/:categories/:title/
 future: true  # Show posts with future dates
 
-# Collections for blog categories
+# Collections: blog categories and the user guide
 collections:
   market_analysis:
     output: true
@@ -26,45 +26,30 @@ collections:
   education:
     output: true
     permalink: /blog/education/:title/
-  community:
+  guide:
     output: true
-    permalink: /blog/community/:title/
-  updates:
-    output: true
-    permalink: /blog/updates/:title/
+    permalink: /guide/:title/
 
 # Default front matter
 defaults:
-  - scope:
-      path: ""
-      type: "market_analysis"
-    values:
-      layout: "post"
-      category: "Market Analysis"
-  - scope:
-      path: ""
-      type: "strategies"
-    values:
-      layout: "post"
-      category: "Strategy Guides"
-  - scope:
-      path: ""
-      type: "education"
-    values:
-      layout: "post"
-      category: "Educational Resources"
-  - scope:
-      path: ""
-      type: "community"
-    values:
-      layout: "post"
-      category: "Community Highlights"
-  - scope:
-      path: ""
-      type: "updates"
-    values:
-      layout: "post"
-      category: "Feature Updates"
+  - scope: {path: "", type: "market_analysis"}
+    values: {layout: "post", category: "Market Analysis"}
+  - scope: {path: "", type: "strategies"}
+    values: {layout: "post", category: "Strategy Guides"}
+  - scope: {path: "", type: "education"}
+    values: {layout: "post", category: "Education"}
+  - scope: {path: "", type: "guide"}
+    values: {layout: "guide"}
+
+# Blog section names, by collection
+section_names:
+  market_analysis: Market analysis
+  strategies: Strategy guides
+  education: Education
+
+# The app
+app_url: "https://app.getfortfolio.com"
+support_email: "support@getfortfolio.com"
 
 # Exclude from processing
 exclude:
@@ -77,10 +62,8 @@ exclude:
   - vendor/ruby/
   - .git/
   - .github/
-
-# Include in processing (keep existing HTML files)
-include:
-  - _pages
+  - JEKYLL-SETUP.md
+  - README.md
 
 # Plugins
 plugins:
@@ -89,11 +72,11 @@ plugins:
   - jekyll-sitemap
 
 # SEO
-author: Fortfolio
+author: FortFolio
 twitter:
   username: fortfolioff
 social:
-  name: Fortfolio
+  name: FortFolio
   links:
     - https://x.com/fortfolioff
     - https://instagram.com/fortfolioff
