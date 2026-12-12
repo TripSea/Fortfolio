@@ -1,4 +1,5 @@
 ---
+published: false  # taken down Dec 12, 2026: mentions positions the author likes (no-stock-picks rule)
 layout: post
 title: "Wild West Markets, the CPI Watch, and Where I'm Putting My Attention"
 date: 2026-08-09
