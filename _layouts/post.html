@@ -14,6 +14,7 @@ layout: default
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
       <span>{% if page.read_time %}{{ page.read_time }}{% else %}{{ read_minutes }} min read{% endif %}</span>
+      {%- if page.brief %}<span>Published before the US market open</span>{% endif %}
     </p>
   </div>
 </section>
@@ -21,6 +22,14 @@ layout: default
   <div class="container narrow">
     <article class="prose">
       {{ content }}
+      {%- if page.sources.size > 0 %}
+      <h2 id="sources">Sources</h2>
+      <ul class="sources">
+        {%- for s in page.sources %}
+        <li><a href="{{ s.url }}" rel="noopener nofollow" target="_blank">{{ s.title }}</a>{% if s.publisher %} ({{ s.publisher }}){% endif %}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
     </article>
     {%- if page.tags.size > 0 %}
     <p class="tag-row">{% for tag in page.tags %}<a class="tag" href="/blog/tags/#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}</p>

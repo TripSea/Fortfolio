@@ -69,6 +69,7 @@ exclude:
   - .github/
   - JEKYLL-SETUP.md
   - README.md
+  - scripts/
 
 # Plugins
 plugins:
