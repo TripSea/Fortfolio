@@ -1,0 +1,78 @@
+---
+layout: page
+title: Cash-Secured Put Calculator
+heading: Cash-secured put calculator
+subtitle: "See the premium, the cash you set aside, your return and annualized return, and your breakeven before you sell the put. Free, no sign-up."
+description: "Free cash-secured put calculator: premium income, cash required, return on cash, annualized return, breakeven and effective price if assigned."
+eyebrow: Free tool
+width: medium
+calculator: true
+faq:
+  - q: "How do you calculate the return on a cash-secured put?"
+    a: "Divide the premium you receive (after commission) by the cash you set aside, which is the strike × 100 for each contract. Selling a $45 put for $1.00 sets aside $4,500 and earns $100: 2.2% for the trade."
+  - q: "How do you annualize a cash-secured put return?"
+    a: "Multiply the trade's return by 365 and divide by the days to expiration. 2.2% over 30 days is about 27% a year. That's a simple, not compounded, rate, and it assumes you could repeat the same trade all year, which real markets rarely allow."
+  - q: "What is the breakeven on a cash-secured put?"
+    a: "The strike minus the premium per share. Below that price at expiration, the trade loses money. It's also your effective purchase price per share if you're assigned."
+  - q: "How much cash do I need to sell a cash-secured put?"
+    a: "The strike × 100 shares per contract. A $40 strike needs $4,000 per contract, held in cash until the put expires, is closed or is assigned."
+  - q: "What happens if my cash-secured put is assigned?"
+    a: "You buy 100 shares per contract at the strike, using the cash you set aside. You keep the premium, so your cost per share is the strike minus the premium. Many sellers then sell covered calls on those shares: the wheel strategy."
+---
+<div class="calc">
+  <form class="calc-form" data-calc="csp" data-results="csp-results" novalidate>
+    <h2>Your put</h2>
+    <div class="field"><label for="csp-stock">Stock price</label><div class="input-wrap"><span>$</span><input class="input" id="csp-stock" name="stock" type="number" step="0.01" min="0" value="50" inputmode="decimal"></div></div>
+    <div class="field"><label for="csp-strike">Strike</label><div class="input-wrap"><span>$</span><input class="input" id="csp-strike" name="strike" type="number" step="0.5" min="0" value="45" inputmode="decimal"></div></div>
+    <div class="field"><label for="csp-premium">Premium per share</label><div class="input-wrap"><span>$</span><input class="input" id="csp-premium" name="premium" type="number" step="0.01" min="0" value="1.00" inputmode="decimal"></div><span class="hint">The option price, e.g. 1.00 = $100 per contract</span></div>
+    <div class="field"><label for="csp-dte">Days to expiration</label><div class="input-wrap no-prefix"><input class="input" id="csp-dte" name="dte" type="number" step="1" min="1" value="30" inputmode="numeric"></div></div>
+    <div class="field"><label for="csp-contracts">Contracts</label><div class="input-wrap no-prefix"><input class="input" id="csp-contracts" name="contracts" type="number" step="1" min="1" value="1" inputmode="numeric"></div></div>
+    <div class="field"><label for="csp-fee">Commission per contract</label><div class="input-wrap"><span>$</span><input class="input" id="csp-fee" name="fee" type="number" step="0.01" min="0" value="0.65" inputmode="decimal"></div></div>
+  </form>
+  <div class="calc-results" id="csp-results" aria-live="polite">
+    <h2>Results</h2>
+    <div class="result-grid">
+      <div class="result result-hero"><span>Annualized return on cash</span><strong data-out="annual">–</strong></div>
+      <div class="result"><span>Premium received (net)</span><strong data-out="premium">–</strong></div>
+      <div class="result"><span>Cash set aside</span><strong data-out="cash">–</strong></div>
+      <div class="result"><span>Return for the trade</span><strong data-out="return">–</strong></div>
+      <div class="result"><span>Breakeven</span><strong data-out="breakeven">–</strong></div>
+      <div class="result"><span>Cushion to breakeven</span><strong data-out="cushion">–</strong></div>
+      <div class="result"><span>Strike below the stock</span><strong data-out="otm">–</strong></div>
+      <div class="result result-hero"><span>Your price if assigned</span><strong data-out="assigned">–</strong></div>
+    </div>
+    <p class="calc-note" data-note hidden></p>
+    <p class="calc-fine">Simple (not compounded) annualization. Results are arithmetic on the numbers you enter, not a forecast or a recommendation.</p>
+    <p class="calc-cta">Want to screen hundreds of puts this way, scored on return, cushion and liquidity? <a href="/#waitlist">Get early access to FortFolio Lite</a>.</p>
+  </div>
+</div>
+
+<div class="prose">
+<h2>How the cash-secured put math works</h2>
+<p>When you sell a cash-secured put, you're paid now for agreeing to buy 100 shares per contract at the strike price, and you keep enough cash to pay for them. Everything the calculator shows comes from four numbers: the strike, the premium, the days to expiration and the stock price.</p>
+<code class="formula">Net premium = premium × 100 × contracts − commissions</code>
+<code class="formula">Cash set aside = strike × 100 × contracts</code>
+<code class="formula">Return on cash = net premium ÷ cash set aside</code>
+<code class="formula">Annualized return = return on cash × 365 ÷ days to expiration</code>
+<code class="formula">Breakeven = strike − net premium per share</code>
+<code class="formula">Cushion = (stock price − breakeven) ÷ stock price</code>
+
+<h2>A worked example</h2>
+<p>A stock trades at $50 and you'd be happy to own it at $45. You sell one $45 put that expires in 30 days for $1.00 and pay $0.65 in commission.</p>
+<ul>
+<li>You receive $99.35 and set aside $4,500.</li>
+<li>That's 2.21% on the cash for the month, about 26.9% a year at the same pace.</li>
+<li>Your breakeven is about $44.01, a cushion of about 12% below today's price.</li>
+<li>If the stock is above $45 at expiration, the put expires and you keep the premium. If it's below, you buy the shares at an effective $44.01.</li>
+</ul>
+
+<h2>What the numbers don't tell you</h2>
+<p>A high annualized return usually means the market expects a big move. Premiums jump before earnings reports and in volatile stocks, and the cushion that looks comfortable today can disappear in one gap down. Below your breakeven you carry the full loss of owning the stock, offset only by the premium. Sell puts only on companies you'd be comfortable owning through a bad year, and size each trade so one assignment doesn't take over your account.</p>
+<p>The annualized figure also assumes you could repeat the same trade, at the same price, all year. In practice premiums change, some trades get assigned and some cash sits idle between trades, so a year of real results is usually lower than the annualized number on any single trade.</p>
+
+<h2>From one trade to a plan</h2>
+<p>Most put sellers check this math dozens of times a week. <a href="/guide/screeners/">FortFolio Lite's put screener</a> does it for every contract on your list, filters by delta, return, chance of profit and spread, flags trades that span an earnings report, and scores what's left with weights you choose. If a put is assigned, the <a href="/tools/wheel-strategy-calculator/">wheel strategy calculator</a> shows the next step, and the <a href="/tools/covered-call-calculator/">covered call calculator</a> prices the call you'd sell on the shares.</p>
+<p>New to puts? Start with <a href="/guide/options-basics/">Options basics</a> or the <a href="/blog/strategies/cash-secured-puts/">cash-secured put guide</a>, and read <a href="/blog/strategies/rolling-cash-secured-puts/">rolling cash-secured puts</a> before your first put goes in the money.</p>
+<h2>Frequently asked questions</h2>
+</div>
+{% include faq.html %}

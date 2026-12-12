@@ -1,6 +1,7 @@
 ---
-title: "Every page at a glance"
-description: "What each page in the app does."
+title: "Every page in FortFolio Lite at a glance"
+nav_title: "Every page at a glance"
+description: "What each page in FortFolio Lite does, from the Today page and screeners to the Trade Tracker and Strategy Lab."
 order: 4
 permalink: /guide/pages/
 ---

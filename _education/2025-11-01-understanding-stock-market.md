@@ -5,6 +5,7 @@ date: 2025-11-01
 read_time: "12 min read"
 author: FortFolio Team
 tags: [education, stocks, beginner, market-basics]
+description: "A plain-English introduction to how the stock market works: shares, exchanges, indexes and what moves prices."
 ---
 
 Starting your journey in the stock market can feel overwhelming, but understanding the fundamentals is the first step to becoming a confident investor. This comprehensive guide breaks down everything you need to know.

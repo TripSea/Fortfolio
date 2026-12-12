@@ -1,5 +1,6 @@
 ---
-title: "Reading results honestly"
+title: "How to read an options backtest honestly"
+nav_title: "Reading results honestly"
 description: "What the model gets right, where it can be wrong, and habits of a careful user."
 order: 10
 permalink: /guide/reading-results/

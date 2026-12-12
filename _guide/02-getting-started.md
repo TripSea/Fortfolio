@@ -1,5 +1,6 @@
 ---
-title: "Getting started"
+title: "Getting started with FortFolio Lite"
+nav_title: "Getting started"
 description: "Try the demo, create your account, connect market data and run your first screen."
 order: 2
 permalink: /guide/getting-started/

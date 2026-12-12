@@ -1,10 +1,11 @@
 ---
-title: "Cash Secured Puts"
+title: "Cash-Secured Puts Explained: How to Sell Puts for Income"
 subtitle: "Get paid to buy stocks at your desired price while generating consistent premiums"
 date: 2025-11-03
 read_time: "14 min read"
 author: FortFolio Team
 tags: [strategy, options, cash-secured-puts, passive-income, intermediate]
+description: "How cash-secured puts work: getting paid to buy a stock at a lower price, choosing a strike, the outcomes at expiration, risks, and the wheel strategy."
 ---
 
 Cash secured puts (CSPs) are one of the most powerful yet underutilized strategies for generating passive income while positioning yourself to buy stocks at a discount. This comprehensive guide will teach you everything you need to master this strategy.
@@ -662,3 +663,8 @@ Success requires:
 6. Track the entire lifecycle and learn
 
 Welcome to the world of cash secured puts—get paid to buy stocks you love!
+
+
+## Run the numbers
+
+Check any put in the free [cash-secured put calculator](/tools/cash-secured-put-calculator/), see what happens after assignment with the [wheel strategy calculator](/tools/wheel-strategy-calculator/), and read [rolling cash-secured puts](/blog/strategies/rolling-cash-secured-puts/) for what to do when a put goes in the money.

@@ -1,5 +1,6 @@
 ---
 title: "Your account, data and billing"
+nav_title: "Account and billing"
 description: "What's stored, how to download or delete it, and how plans and billing work."
 order: 9
 permalink: /guide/account/

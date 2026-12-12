@@ -1,5 +1,6 @@
 ---
-title: "The Today page"
+title: "The Today page: alerts for your open options"
+nav_title: "The Today page"
 description: "Your positions checked against your own alert rules, and a routine that works for many traders."
 order: 3
 permalink: /guide/today/

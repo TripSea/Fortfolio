@@ -1,6 +1,7 @@
 ---
-title: "Glossary"
-description: "Every term the app uses."
+title: "Options glossary: covered calls, cash-secured puts and the wheel"
+nav_title: "Glossary"
+description: "Plain-English definitions of the options terms used with covered calls, cash-secured puts and the wheel: delta, DTE, assignment, cost basis and more."
 order: 11
 permalink: /guide/glossary/
 ---

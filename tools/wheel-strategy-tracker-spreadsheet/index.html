@@ -1,0 +1,56 @@
+---
+layout: page
+title: "Free Wheel Strategy Tracker Spreadsheet"
+heading: Free wheel strategy tracker spreadsheet
+subtitle: "Log every cash-secured put, covered call, assignment and dividend, and see your net premium and effective cost basis per symbol. Works in Excel and Google Sheets."
+description: "Download a free wheel strategy tracker spreadsheet for Excel and Google Sheets: track cash-secured puts, covered calls, assignments, dividends and cost basis."
+eyebrow: Free download
+width: medium
+faq:
+  - q: "Does the spreadsheet work in Google Sheets?"
+    a: "Yes. In Google Sheets choose File → Import → Upload and pick the .xlsx file; the formulas carry over. The .csv file imports anywhere, but holds only the trade log, without the summary formulas."
+  - q: "What is effective cost basis in the wheel?"
+    a: "What your shares really cost after the premium you've collected: what you paid for the shares, minus everything you've kept from puts and calls and any dividends, divided by the shares you hold. It's useful for choosing call strikes, but it isn't your tax basis."
+  - q: "How do I record a roll?"
+    a: "As two rows: a BUY_TO_CLOSE row for the option you bought back, and a new SELL row for the option you sold. The net premium column then reflects the roll's credit or debit."
+  - q: "Can I move my trades into FortFolio Lite later?"
+    a: "Yes. The Trade log tab uses the same columns as FortFolio Lite's Trade Tracker. Save it as a CSV and upload it in the app."
+---
+<div class="download-row">
+  <a class="btn btn-primary" href="/assets/downloads/fortfolio-wheel-tracker.xlsx" download>Download for Excel or Google Sheets (.xlsx)</a>
+  <a class="btn btn-ghost" href="/assets/downloads/fortfolio-wheel-tracker.csv" download>Trade log only (.csv)</a>
+</div>
+<p class="note">Free, no email needed. The example rows show one full wheel on VZ and a covered call on KO; they're illustrative, not recommendations. Delete them before adding your own trades.</p>
+
+<div class="prose">
+<h2>What's inside</h2>
+<ul>
+<li><strong>Trade log tab:</strong> one row per trade, with a drop-down for the trade type: STOCK_BUY, STOCK_SELL, SELL_CASH_SECURED_PUT, SELL_COVERED_CALL, BUY_TO_CLOSE_PUT, BUY_TO_CLOSE_CALL, PUT_ASSIGNED, CALL_ASSIGNED, OPTION_EXPIRED and DIVIDEND.</li>
+<li><strong>Summary tab:</strong> for each symbol, the option premium you took in, what you paid to buy options back, net premium, dividends, shares held, share cost and sales, your effective cost per share, and the cycle's total profit once the shares are sold.</li>
+</ul>
+
+<h2>How to fill it in</h2>
+<table>
+<thead><tr><th>Column</th><th>What to enter</th></tr></thead>
+<tbody>
+<tr><td>trade_id</td><td>Any unique number, for example 1, 2, 3…</td></tr>
+<tr><td>date</td><td>The trade date, as YYYY-MM-DD</td></tr>
+<tr><td>symbol</td><td>The ticker, for example VZ</td></tr>
+<tr><td>trade_type</td><td>Pick from the list</td></tr>
+<tr><td>shares</td><td>Shares involved: 100 per contract for options, the share count for stock trades and dividends</td></tr>
+<tr><td>contracts</td><td>Number of option contracts (0 for stock trades and dividends)</td></tr>
+<tr><td>price</td><td>Per share: the option premium (1.00 = $100 a contract), the share price, the strike for assignments, or the dividend per share</td></tr>
+<tr><td>strike, expiration</td><td>For option rows</td></tr>
+<tr><td>notes</td><td>Anything you want to remember</td></tr>
+</tbody>
+</table>
+
+<h2>A wheel, row by row</h2>
+<p>Sell a put (SELL_CASH_SECURED_PUT). If it expires, add an OPTION_EXPIRED row with the same strike and expiration. If it's assigned, add PUT_ASSIGNED with the strike as the price. Then sell a call (SELL_COVERED_CALL); when it's assigned, add CALL_ASSIGNED. The Summary tab updates your net premium and effective cost per share after every row.</p>
+
+<h2>When a spreadsheet stops being enough</h2>
+<p>Spreadsheets are fine for a few positions. They get hard when you're running several wheels, rolling options, and trying to remember which call is in the money before an ex-dividend date. <a href="/guide/portfolio/">FortFolio Lite's Trade Tracker</a> reads the same columns, keeps true cost basis through rolls and assignments, and its <a href="/guide/today/">Today page</a> checks every open option against your own alert rules each day.</p>
+<p>Planning a trade first? Try the <a href="/tools/wheel-strategy-calculator/">wheel strategy calculator</a>, the <a href="/tools/cash-secured-put-calculator/">cash-secured put calculator</a> or the <a href="/tools/covered-call-calculator/">covered call calculator</a>.</p>
+<h2>Frequently asked questions</h2>
+</div>
+{% include faq.html %}

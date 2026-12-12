@@ -1,13 +1,25 @@
 ---
 layout: default
-title: Covered calls and cash-secured puts, screened, tracked and tested
+faq:
+  - q: "Does FortFolio place trades?"
+    a: "No. It never places, changes or cancels orders, and never reads your brokerage account. Your Tradier token is only used to read quotes, option chains and price history."
+  - q: "Is it investment advice?"
+    a: "No. It's a research, calculation and record-keeping tool. Screeners, calculators and backtests show the results of the filters and settings you choose, and alerts report facts about your positions against rules you set."
+  - q: "Do I need a Tradier account?"
+    a: "Not during the beta: without one, delayed data is used. A free Tradier account gives better data, and a brokerage token gives real-time quotes."
+  - q: "Is there a free covered call or cash-secured put calculator?"
+    a: "Yes. The [free tools](/tools/) include a cash-secured put calculator, a covered call calculator, a wheel strategy calculator and a wheel tracker spreadsheet, with no sign-up."
+  - q: "Can I get my data out?"
+    a: "Yes, any time: Account → Download all my data gives you your trade log, settings and saved screens. Deleting your account removes all of it."
+title: "Covered Call & Cash-Secured Put Screener"
+description: "FortFolio Lite screens covered calls and cash-secured puts with your own scoring, tracks wheel trades with true cost basis, and backtests your plan. Free during the beta."
 ---
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="eyebrow">Private beta · free during the beta</p>
       <h1>The workspace for covered calls and cash-secured puts</h1>
-      <p class="lead">Screen option chains with your own filters and scoring, track every trade with true cost basis through rolls and assignments, and test your plan on years of history before you put money behind it.</p>
+      <p class="lead">A covered call and cash-secured put screener, wheel strategy tracker and backtester in one place. Screen option chains with your own scoring, keep true cost basis through rolls and assignments, and test your plan on years of history before you put money behind it.</p>
       <div class="cta-actions">
         <a href="#waitlist" class="btn btn-primary">Get early access</a>
         <a href="{{ site.app_url }}" class="btn btn-ghost">Beta sign-in</a>
@@ -147,6 +159,24 @@ title: Covered calls and cash-secured puts, screened, tracked and tested
   <div class="container">
     <div class="section-head section-head-row">
       <div>
+        <p class="eyebrow">Free tools</p>
+        <h2>Calculators for option sellers</h2>
+      </div>
+      <a href="/tools/">All free tools →</a>
+    </div>
+    <div class="card-grid">
+      <a class="guide-card" href="/tools/cash-secured-put-calculator/"><span class="guide-card-title">Cash-secured put calculator</span><span class="guide-card-text">Return, annualized return, breakeven and your price if assigned.</span></a>
+      <a class="guide-card" href="/tools/covered-call-calculator/"><span class="guide-card-title">Covered call calculator</span><span class="guide-card-text">Static and if-called returns, with a check against your cost basis.</span></a>
+      <a class="guide-card" href="/tools/wheel-strategy-calculator/"><span class="guide-card-title">Wheel strategy calculator</span><span class="guide-card-text">One full turn: put, assignment, covered call and called away.</span></a>
+      <a class="guide-card" href="/tools/wheel-strategy-tracker-spreadsheet/"><span class="guide-card-title">Wheel tracker spreadsheet</span><span class="guide-card-text">Free for Excel and Google Sheets, with effective cost basis.</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head section-head-row">
+      <div>
         <p class="eyebrow">Learn</p>
         <h2>The user guide</h2>
       </div>
@@ -165,7 +195,7 @@ title: Covered calls and cash-secured puts, screened, tracked and tested
   </div>
 </section>
 
-<section class="section section-alt">
+<section class="section">
   <div class="container">
     <div class="section-head section-head-row">
       <div>
@@ -183,18 +213,13 @@ title: Covered calls and cash-secured puts, screened, tracked and tested
   </div>
 </section>
 
-<section class="section">
+<section class="section section-alt">
   <div class="container narrow">
     <div class="section-head">
       <p class="eyebrow">Questions</p>
       <h2>Frequently asked</h2>
     </div>
-    <div class="faq">
-      <details><summary>Does FortFolio place trades?</summary><p>No. It never places, changes or cancels orders, and never reads your brokerage account. Your Tradier token is only used to read quotes, option chains and price history.</p></details>
-      <details><summary>Is it investment advice?</summary><p>No. It's a research, calculation and record-keeping tool. Screeners, calculators and backtests show the results of the filters and settings you choose, and alerts report facts about your positions against rules you set.</p></details>
-      <details><summary>Do I need a Tradier account?</summary><p>Not during the beta: without one, delayed data is used. A free Tradier account gives better data, and a brokerage token gives real-time quotes.</p></details>
-      <details><summary>Can I get my data out?</summary><p>Yes, any time: Account → Download all my data gives you your trade log, settings and saved screens. Deleting your account removes all of it.</p></details>
-    </div>
+    {% include faq.html %}
   </div>
 </section>
 

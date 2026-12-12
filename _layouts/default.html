@@ -9,7 +9,10 @@
     <link rel="apple-touch-icon" href="/assets/brand/icon.png" />
     <link rel="stylesheet" href="/styles.css?v={{ site.time | date: '%s' }}" />
     {% seo %}
+    {%- if site.google_site_verification != "" %}<meta name="google-site-verification" content="{{ site.google_site_verification }}" />{% endif %}
+    {%- if site.bing_site_verification != "" %}<meta name="msvalidate.01" content="{{ site.bing_site_verification }}" />{% endif %}
     {% feed_meta %}
+    {% include schema.html %}
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -24,6 +27,7 @@
         </button>
         <nav class="site-nav" id="site-nav">
           <a href="/#features" class="nav-link">Features</a>
+          <a href="/tools/" class="nav-link{% if page.url contains '/tools/' %} active{% endif %}">Free tools</a>
           <a href="/guide/" class="nav-link{% if page.url contains '/guide/' %} active{% endif %}">Guide</a>
           <a href="/blog/" class="nav-link{% if page.url contains '/blog/' %} active{% endif %}">Blog</a>
           <a href="/about/" class="nav-link{% if page.url contains '/about/' %} active{% endif %}">About</a>
@@ -76,6 +80,13 @@
             <a href="/guide/glossary/">Glossary</a>
           </div>
           <div class="footer-col">
+            <h2>Free tools</h2>
+            <a href="/tools/cash-secured-put-calculator/">Cash-secured put calculator</a>
+            <a href="/tools/covered-call-calculator/">Covered call calculator</a>
+            <a href="/tools/wheel-strategy-calculator/">Wheel strategy calculator</a>
+            <a href="/tools/wheel-strategy-tracker-spreadsheet/">Wheel tracker spreadsheet</a>
+          </div>
+          <div class="footer-col">
             <h2>Company</h2>
             <a href="/about/">About</a>
             <a href="/contact/">Contact</a>
@@ -110,5 +121,6 @@
         } catch (e) {}
       })();
     </script>
+    {%- if page.calculator %}<script src="/assets/js/calculators.js" defer></script>{% endif %}
   </body>
 </html>

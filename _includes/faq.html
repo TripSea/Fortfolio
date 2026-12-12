@@ -1,0 +1,8 @@
+{%- comment -%} Renders page.faq (a list of {q, a}) as an accordion. The FAQPage JSON-LD comes from schema.html. {%- endcomment -%}
+{%- if page.faq %}
+<section class="faq" aria-label="Frequently asked questions">
+  {%- for item in page.faq %}
+  <details><summary>{{ item.q }}</summary>{{ item.a | markdownify }}</details>
+  {%- endfor %}
+</section>
+{%- endif %}

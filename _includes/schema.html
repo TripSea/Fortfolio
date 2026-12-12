@@ -1,0 +1,66 @@
+{%- comment -%}
+  Structured data that jekyll-seo-tag doesn't produce: the app, calculators, FAQs and breadcrumbs.
+{%- endcomment -%}
+{%- assign base = site.url -%}
+{%- if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "FortFolio Lite",
+  "url": "{{ site.app_url }}",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web browser",
+  "description": "A web app for selling covered calls and cash-secured puts: option screeners with your own scoring, a trade tracker with true cost basis, alerts, automations and backtests.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free during the private beta" },
+  "publisher": { "@type": "Organization", "name": "FortFolio", "url": "{{ base }}/", "logo": "{{ base }}/assets/brand/icon.png", "sameAs": ["https://x.com/fortfolioff", "https://instagram.com/fortfolioff", "https://tiktok.com/@fortfolioff"] }
+}
+</script>
+{%- endif %}
+{%- if page.calculator %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": {{ page.title | jsonify }},
+  "url": "{{ base }}{{ page.url }}",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web browser",
+  "isAccessibleForFree": true,
+  "description": {{ page.description | jsonify }},
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": { "@type": "Organization", "name": "FortFolio", "url": "{{ base }}/" }
+}
+</script>
+{%- endif %}
+{%- if page.faq %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for item in page.faq %}
+    { "@type": "Question", "name": {{ item.q | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | markdownify | strip_html | strip_newlines | strip | jsonify }} } }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ]
+}
+</script>
+{%- endif %}
+{%- assign crumb_name = nil -%}
+{%- if page.collection == "guide" and page.order != 0 %}{% assign crumb_name = "User guide" %}{% assign crumb_url = "/guide/" %}
+{%- elsif page.layout == "post" %}{% assign crumb_name = "Blog" %}{% assign crumb_url = "/blog/" %}
+{%- elsif page.url contains "/tools/" and page.url != "/tools/" %}{% assign crumb_name = "Free tools" %}{% assign crumb_url = "/tools/" %}
+{%- endif %}
+{%- if crumb_name %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ base }}/" },
+    { "@type": "ListItem", "position": 2, "name": {{ crumb_name | jsonify }}, "item": "{{ base }}{{ crumb_url }}" },
+    { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ base }}{{ page.url }}" }
+  ]
+}
+</script>
+{%- endif %}

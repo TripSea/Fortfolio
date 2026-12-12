@@ -1,5 +1,6 @@
 ---
-title: "The screeners"
+title: "Covered call and cash-secured put screeners: how scoring works"
+nav_title: "The screeners"
 description: "How the put and call screeners filter and score contracts, and what the edge columns add."
 order: 6
 permalink: /guide/screeners/

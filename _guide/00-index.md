@@ -1,5 +1,6 @@
 ---
-title: "User guide"
+title: "FortFolio Lite user guide"
+nav_title: "Overview"
 description: "How to use FortFolio Lite, from your first screen to automations."
 order: 0
 permalink: /guide/

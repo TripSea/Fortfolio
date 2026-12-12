@@ -1,5 +1,6 @@
 ---
-title: "Options basics"
+title: "Options basics: cash-secured puts and covered calls explained"
+nav_title: "Options basics"
 description: "The five words you need, and how cash-secured puts and covered calls work."
 order: 1
 permalink: /guide/options-basics/

@@ -40,6 +40,8 @@ defaults:
     values: {layout: "post", category: "Education"}
   - scope: {path: "", type: "guide"}
     values: {layout: "guide"}
+  - scope: {path: ""}
+    values: {image: /assets/brand/social-card.png}
 
 # Blog section names, by collection
 section_names:
@@ -71,10 +73,16 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
-# SEO
+# SEO (jekyll-seo-tag)
+lang: en_US
+logo: /assets/brand/icon.png
 author: FortFolio
 twitter:
   username: fortfolioff
+  card: summary_large_image
+# Search engine verification: paste the code each tool gives you (the content="..." part only)
+google_site_verification: ""
+bing_site_verification: ""
 social:
   name: FortFolio
   links:

@@ -1,10 +1,11 @@
 ---
-title: "Covered Calls"
+title: "Covered Calls Explained: How to Sell Covered Calls for Income"
 subtitle: "Generate consistent income from your stock portfolio while maintaining ownership"
 date: 2025-11-02
 read_time: "15 min read"
 author: FortFolio Team
 tags: [education, options, covered-calls, passive-income, strategy]
+description: "How covered calls work, with a worked example: picking a strike and expiration, the three possible outcomes, the risks, and how to manage the trade."
 ---
 
 Covered calls are one of the most popular options strategies for generating passive income from stocks you already own. This comprehensive guide will teach you everything you need to know to start earning premium income today.
@@ -524,3 +525,8 @@ Remember: The goal isn't to get rich quick—it's to generate sustainable, consi
 5. Track the results and learn from the experience
 
 Welcome to the world of income investing through covered calls!
+
+
+## Run the numbers
+
+Try any covered call in the free [covered call calculator](/tools/covered-call-calculator/), model a full cycle with the [wheel strategy calculator](/tools/wheel-strategy-calculator/), and read [selling covered calls below your cost basis](/blog/strategies/covered-calls-below-cost-basis/) before you sell a call on shares that have dropped.

@@ -4,7 +4,7 @@ layout: default
 {%- assign guide_pages = site.guide | sort: "order" -%}
 <section class="page-hero page-hero-compact">
   <div class="container">
-    {% if page.order != 0 %}<p class="eyebrow"><a href="/guide/">User guide</a></p>{% else %}<p class="eyebrow">FortFolio Lite</p>{% endif %}
+    {% if page.order != 0 %}<p class="eyebrow"><a href="/guide/">User guide</a></p>{% else %}<p class="eyebrow">Help</p>{% endif %}
     <h1>{{ page.title }}</h1>
     {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
   </div>
@@ -16,7 +16,7 @@ layout: default
         <summary>In this guide</summary>
         <ol>
           {%- for g in guide_pages %}
-          <li><a href="{{ g.url }}"{% if g.url == page.url %} aria-current="page"{% endif %}>{% if g.order == 0 %}Overview{% else %}{{ g.title }}{% endif %}</a></li>
+          <li><a href="{{ g.url }}"{% if g.url == page.url %} aria-current="page"{% endif %}>{{ g.nav_title | default: g.title }}</a></li>
           {%- endfor %}
         </ol>
       </details>
@@ -44,8 +44,8 @@ layout: default
           {%- if g.url == page.url %}
             {%- assign prev_i = forloop.index0 | minus: 1 -%}
             {%- assign next_i = forloop.index0 | plus: 1 -%}
-            {%- if prev_i >= 0 %}{% assign p = guide_pages[prev_i] %}<a class="pager-prev" href="{{ p.url }}"><span>Previous</span>{% if p.order == 0 %}Overview{% else %}{{ p.title }}{% endif %}</a>{% else %}<span></span>{% endif %}
-            {%- if next_i < guide_pages.size %}{% assign n = guide_pages[next_i] %}<a class="pager-next" href="{{ n.url }}"><span>Next</span>{{ n.title }}</a>{% endif %}
+            {%- if prev_i >= 0 %}{% assign p = guide_pages[prev_i] %}<a class="pager-prev" href="{{ p.url }}"><span>Previous</span>{{ p.nav_title | default: p.title }}</a>{% else %}<span></span>{% endif %}
+            {%- if next_i < guide_pages.size %}{% assign n = guide_pages[next_i] %}<a class="pager-next" href="{{ n.url }}"><span>Next</span>{{ n.nav_title | default: n.title }}</a>{% endif %}
           {%- endif %}
         {%- endfor %}
       </nav>

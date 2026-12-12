@@ -1,0 +1,76 @@
+---
+layout: page
+title: Covered Call Calculator
+heading: Covered call calculator
+subtitle: "Work out your premium, return if the stock stays put, return if your shares are called away, breakeven, and whether the strike is above your cost basis. Free, no sign-up."
+description: "Free covered call calculator: premium income, static and if-called returns, annualized return, breakeven and a check against your cost basis."
+eyebrow: Free tool
+width: medium
+calculator: true
+faq:
+  - q: "How do you calculate covered call return?"
+    a: "There are two returns. The static return, if the stock doesn't move, is the premium divided by the stock price. The if-called return adds the gain up to the strike: (strike − stock price + premium) ÷ stock price. Annualize either one by multiplying by 365 and dividing by the days to expiration."
+  - q: "What is the breakeven on a covered call?"
+    a: "The stock price you paid (or today's price, if you're judging a new trade) minus the premium per share. Below it, the shares have lost more than the premium earned."
+  - q: "Can I sell a covered call below my cost basis?"
+    a: "You can, but if the shares are called away at a strike below your cost basis, even after counting the premium, you lock in a loss. The calculator flags it when you enter your cost basis. See [covered calls below cost basis](/blog/strategies/covered-calls-below-cost-basis/)."
+  - q: "What delta should I use for covered calls?"
+    a: "Delta is a rough chance the call ends in the money. A lower delta (say 0.15 to 0.25) is a strike further away: less premium, fewer shares called away. A higher delta pays more and caps the shares more often. There's no single right number; it depends on how much upside you're willing to give up."
+  - q: "Do covered calls reduce my tax cost basis?"
+    a: "Generally no. In the US, a call premium isn't subtracted from your shares' tax basis while the call is open; it's taxed when the call expires or is closed, or added to your sale proceeds if the shares are called away. Ask a tax professional about your situation."
+---
+<div class="calc">
+  <form class="calc-form" data-calc="cc" data-results="cc-results" novalidate>
+    <h2>Your call</h2>
+    <div class="field"><label for="cc-stock">Stock price</label><div class="input-wrap"><span>$</span><input class="input" id="cc-stock" name="stock" type="number" step="0.01" min="0" value="50" inputmode="decimal"></div></div>
+    <div class="field"><label for="cc-basis">Your cost basis per share</label><div class="input-wrap"><span>$</span><input class="input" id="cc-basis" name="basis" type="number" step="0.01" min="0" value="48" inputmode="decimal"></div><span class="hint">Optional: what you paid per share</span></div>
+    <div class="field"><label for="cc-strike">Call strike</label><div class="input-wrap"><span>$</span><input class="input" id="cc-strike" name="strike" type="number" step="0.5" min="0" value="55" inputmode="decimal"></div></div>
+    <div class="field"><label for="cc-premium">Premium per share</label><div class="input-wrap"><span>$</span><input class="input" id="cc-premium" name="premium" type="number" step="0.01" min="0" value="0.80" inputmode="decimal"></div></div>
+    <div class="field"><label for="cc-dte">Days to expiration</label><div class="input-wrap no-prefix"><input class="input" id="cc-dte" name="dte" type="number" step="1" min="1" value="30" inputmode="numeric"></div></div>
+    <div class="field"><label for="cc-contracts">Contracts</label><div class="input-wrap no-prefix"><input class="input" id="cc-contracts" name="contracts" type="number" step="1" min="1" value="1" inputmode="numeric"></div><span class="hint">One per 100 shares</span></div>
+    <div class="field"><label for="cc-fee">Commission per contract</label><div class="input-wrap"><span>$</span><input class="input" id="cc-fee" name="fee" type="number" step="0.01" min="0" value="0.65" inputmode="decimal"></div></div>
+  </form>
+  <div class="calc-results" id="cc-results" aria-live="polite">
+    <h2>Results</h2>
+    <div class="result-grid">
+      <div class="result result-hero"><span>Annualized return if not called</span><strong data-out="flatAnnual">–</strong></div>
+      <div class="result"><span>Premium received (net)</span><strong data-out="premium">–</strong></div>
+      <div class="result"><span>Return if not called</span><strong data-out="flat">–</strong></div>
+      <div class="result"><span>Return if called away</span><strong data-out="called">–</strong></div>
+      <div class="result"><span>Annualized if called away</span><strong data-out="calledAnnual">–</strong></div>
+      <div class="result"><span>Breakeven</span><strong data-out="breakeven">–</strong></div>
+      <div class="result"><span>Upside to the strike</span><strong data-out="upside">–</strong></div>
+      <div class="result result-hero"><span>Result vs your cost basis if called</span><strong data-out="vsBasis">–</strong></div>
+    </div>
+    <p class="calc-note" data-note hidden></p>
+    <p class="calc-fine">Returns use today's stock price as the capital at work. Simple annualization. Arithmetic on your numbers, not a forecast or a recommendation.</p>
+    <p class="calc-cta">FortFolio Lite's call screener runs this for every strike on your shares, using your real cost basis. <a href="/#waitlist">Get early access</a>.</p>
+  </div>
+</div>
+
+<div class="prose">
+<h2>How the covered call math works</h2>
+<p>A covered call pays you now for agreeing to sell 100 shares you own at the strike. You keep the premium whatever happens. If the stock ends below the strike, you keep the shares and can sell another call; if it ends above, your shares are sold at the strike and you miss any rise beyond it.</p>
+<code class="formula">Net premium = premium × 100 × contracts − commissions</code>
+<code class="formula">Return if not called = net premium ÷ (stock price × 100 × contracts)</code>
+<code class="formula">Return if called = ((strike − stock price) × 100 × contracts + net premium) ÷ (stock price × 100 × contracts)</code>
+<code class="formula">Breakeven = stock price − net premium per share</code>
+<code class="formula">Versus cost basis = (strike + net premium per share − cost basis) × 100 × contracts</code>
+
+<h2>A worked example</h2>
+<p>You own 100 shares bought at $48, now trading at $50. You sell one $55 call expiring in 30 days for $0.80, with $0.65 commission.</p>
+<ul>
+<li>You receive $79.35: 1.59% on the shares' value for the month, about 19% a year if nothing changes.</li>
+<li>If the stock ends above $55, your shares are sold for a 11.6% gain in the month (the $5 rise plus the premium).</li>
+<li>Your breakeven against today's price is about $49.21.</li>
+<li>Against your $48 cost basis, being called away at $55 would mean about $779 of profit.</li>
+</ul>
+
+<h2>The real cost of a covered call</h2>
+<p>The premium isn't free money. It's what someone paid you for the stock's upside above the strike. In a strong rally, covered calls keep giving that upside away, and the risk of owning the stock is still yours on the way down. That's why the most common mistakes are selling calls too close to the money on stocks you don't want to sell, and selling below your cost basis after a drop. If a call goes in the money before an ex-dividend date, early assignment becomes likely; FortFolio's <a href="/guide/today/">Today page</a> warns about exactly that.</p>
+
+<h2>Next steps</h2>
+<p>Use the <a href="/tools/cash-secured-put-calculator/">cash-secured put calculator</a> for the other half of the trade, or the <a href="/tools/wheel-strategy-calculator/">wheel strategy calculator</a> to model a full put-to-call cycle. When a call goes against you, read <a href="/blog/strategies/covered-calls-below-cost-basis/">selling covered calls below cost basis</a>, and see the <a href="/blog/strategies/covered-calls/">covered call guide</a> for the basics.</p>
+<h2>Frequently asked questions</h2>
+</div>
+{% include faq.html %}

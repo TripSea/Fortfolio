@@ -1,5 +1,6 @@
 ---
-title: "Plan Builder, Report Card and Strategy Finder"
+title: "Plan Builder, Plan Report Card and Strategy Finder"
+nav_title: "Plan Builder and Report Card"
 description: "Turn your cash into a tested plan, read its report card, and compare strategies."
 order: 5
 permalink: /guide/planning/

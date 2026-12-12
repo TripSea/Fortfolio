@@ -5,6 +5,7 @@ heading: Browse by ticker and topic
 subtitle: "Pick a tag to filter the posts."
 eyebrow: Blog
 width: medium
+description: "Browse FortFolio blog posts by ticker and topic."
 ---
 {%- assign all_posts = site.market_analysis | concat: site.strategies | concat: site.education | sort: 'date' | reverse -%}
 {%- assign all_tags = "" | split: "" -%}

@@ -1,5 +1,6 @@
 ---
-title: "Trade Tracker, rolls and income"
+title: "Trade Tracker, Roll Calculator and Income Planner"
+nav_title: "Trade Tracker, rolls and income"
 description: "Your trade log, pricing a roll, planning income, and where market data comes from."
 order: 7
 permalink: /guide/portfolio/

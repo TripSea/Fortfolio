@@ -1,5 +1,6 @@
 ---
-title: "Automations and the paper autopilot"
+title: "Options alerts by email or Discord, and the paper autopilot"
+nav_title: "Automations"
 description: "Market-day reports by email or Discord, saved screens, and paper trading on autopilot."
 order: 8
 permalink: /guide/automations/

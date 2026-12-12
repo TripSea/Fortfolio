@@ -1,0 +1,86 @@
+---
+layout: page
+title: Wheel Strategy Calculator
+heading: Wheel strategy calculator
+subtitle: "Model one full turn of the wheel: the cash-secured put, assignment, the covered call and the shares called away. See the income, cost basis and return at every step. Free, no sign-up."
+description: "Free wheel strategy calculator: model a cash-secured put, assignment and covered call to see premium income, cost basis after premiums, cycle profit and annualized return."
+eyebrow: Free tool
+width: medium
+calculator: true
+faq:
+  - q: "What is the wheel strategy?"
+    a: "A repeating cycle of two trades: sell cash-secured puts until you're assigned shares, then sell covered calls on those shares until they're called away, then start again with puts. You collect premium at each step."
+  - q: "How do you calculate wheel strategy returns?"
+    a: "Add up everything one cycle earns (both premiums, any dividends, and the gain or loss from buying at the put strike and selling at the call strike), divide by the cash the put tied up, then annualize by the total days. The calculator does this for one full turn."
+  - q: "What is my cost basis after assignment?"
+    a: "Your effective price per share is the put strike minus the put premium. Every covered call premium you collect afterwards lowers it further, which is why wheel traders track an effective cost basis. Your tax basis can differ; ask a tax professional."
+  - q: "How much money do I need to start the wheel?"
+    a: "Enough to buy 100 shares at the put strike for each contract: a $30 strike needs $3,000. Leaving extra cash so one assignment doesn't take over the account is common practice."
+  - q: "Is the wheel strategy profitable?"
+    a: "It can earn steady premium, but it isn't a free lunch. Covered calls cap your gains in rallies and you still own the stock's losses in a crash. Judge it against simply holding the stock, and against holding less stock and more cash. See [wheel strategy vs buy and hold](/blog/strategies/wheel-strategy-vs-buy-and-hold/)."
+---
+<div class="calc">
+  <form class="calc-form" data-calc="wheel" data-results="wheel-results" novalidate>
+    <h2>Your wheel</h2>
+    <div class="field"><label for="w-stock">Stock price today</label><div class="input-wrap"><span>$</span><input class="input" id="w-stock" name="stock" type="number" step="0.01" min="0" value="42" inputmode="decimal"></div></div>
+    <div class="field"><label for="w-contracts">Contracts</label><div class="input-wrap no-prefix"><input class="input" id="w-contracts" name="contracts" type="number" step="1" min="1" value="1" inputmode="numeric"></div></div>
+    <h3>Step 1: the cash-secured put</h3>
+    <div class="field"><label for="w-ps">Put strike</label><div class="input-wrap"><span>$</span><input class="input" id="w-ps" name="putStrike" type="number" step="0.5" min="0" value="40" inputmode="decimal"></div></div>
+    <div class="field"><label for="w-pp">Put premium per share</label><div class="input-wrap"><span>$</span><input class="input" id="w-pp" name="putPremium" type="number" step="0.01" min="0" value="0.90" inputmode="decimal"></div></div>
+    <div class="field"><label for="w-pd">Put days to expiration</label><div class="input-wrap no-prefix"><input class="input" id="w-pd" name="putDte" type="number" step="1" min="1" value="30" inputmode="numeric"></div></div>
+    <div class="field"><label for="w-fee">Commission per contract</label><div class="input-wrap"><span>$</span><input class="input" id="w-fee" name="fee" type="number" step="0.01" min="0" value="0.65" inputmode="decimal"></div></div>
+    <h3>Step 2: if assigned, the covered call</h3>
+    <div class="field"><label for="w-cs">Call strike</label><div class="input-wrap"><span>$</span><input class="input" id="w-cs" name="callStrike" type="number" step="0.5" min="0" value="42" inputmode="decimal"></div></div>
+    <div class="field"><label for="w-cp">Call premium per share</label><div class="input-wrap"><span>$</span><input class="input" id="w-cp" name="callPremium" type="number" step="0.01" min="0" value="0.70" inputmode="decimal"></div></div>
+    <div class="field"><label for="w-cd">Call days to expiration</label><div class="input-wrap no-prefix"><input class="input" id="w-cd" name="callDte" type="number" step="1" min="1" value="30" inputmode="numeric"></div></div>
+    <div class="field"><label for="w-div">Dividends per share while held</label><div class="input-wrap"><span>$</span><input class="input" id="w-div" name="dividend" type="number" step="0.01" min="0" value="0" inputmode="decimal"></div></div>
+  </form>
+  <div class="calc-results" id="wheel-results" aria-live="polite">
+    <h2>If the put expires</h2>
+    <div class="result-grid">
+      <div class="result"><span>Put income (net)</span><strong data-out="putIncome">–</strong></div>
+      <div class="result"><span>Return on cash</span><strong data-out="putReturn">–</strong></div>
+      <div class="result result-hero"><span>Annualized</span><strong data-out="putAnnual">–</strong></div>
+    </div>
+    <h2>If assigned, then called away</h2>
+    <div class="result-grid">
+      <div class="result"><span>Cost basis after the put</span><strong data-out="basis">–</strong></div>
+      <div class="result"><span>Cost basis after the call</span><strong data-out="basisAfterCall">–</strong></div>
+      <div class="result"><span>Cycle profit</span><strong data-out="cycleProfit">–</strong></div>
+      <div class="result"><span>Cycle return on cash</span><strong data-out="cycleReturn">–</strong></div>
+      <div class="result"><span>Cycle length</span><strong data-out="days">–</strong></div>
+      <div class="result result-hero"><span>Cycle annualized</span><strong data-out="cycleAnnual">–</strong></div>
+    </div>
+    <p class="calc-note" data-note hidden></p>
+    <p class="calc-fine">One turn of the wheel, assuming each option runs to expiration. Simple annualization. Not a forecast or a recommendation.</p>
+    <p class="calc-cta">FortFolio Lite tests a whole wheel plan on years of history, next to buying and holding. <a href="/#waitlist">Get early access</a>.</p>
+  </div>
+</div>
+
+<div class="prose">
+<h2>How one turn of the wheel works</h2>
+<ol>
+<li><strong>Sell a cash-secured put</strong> on a stock you'd be glad to own, and keep cash for 100 shares per contract at the strike.</li>
+<li><strong>If it expires,</strong> keep the premium and sell another put. If it's assigned, you buy the shares at the strike, and your effective cost is the strike minus the premium.</li>
+<li><strong>Sell a covered call</strong> on the shares, usually at or above your cost basis.</li>
+<li><strong>If the call is assigned,</strong> your shares are sold at the strike and you're back to cash. If it expires, keep the premium and sell another call.</li>
+</ol>
+<code class="formula">Cost basis after the put = put strike − put premium per share</code>
+<code class="formula">Cycle profit = (call strike − put strike) × shares + put premium + call premium + dividends</code>
+<code class="formula">Cycle return = cycle profit ÷ (put strike × shares); annualized × 365 ÷ total days</code>
+
+<h2>A worked example</h2>
+<p>The stock is at $42. You sell a 30-day $40 put for $0.90 and are assigned, then sell a 30-day $42 call for $0.70 and the shares are called away. With $0.65 commission per trade:</p>
+<ul>
+<li>The put alone earns $89.35 on $4,000 of cash: 2.23% in 30 days.</li>
+<li>After assignment your cost basis is about $39.11, and the call lowers it to about $38.41.</li>
+<li>Selling at $42 completes the cycle with $358.70 of profit: 8.97% on the cash in 60 days.</li>
+</ul>
+<p>That's the best case for one cycle. The hard case is the one the calculator can't show: the stock falls well below your cost basis after assignment, calls at your basis pay almost nothing, and the cash stays tied up for months.</p>
+
+<h2>What decides whether the wheel works</h2>
+<p>The stocks you run it on matter more than the exact delta or expiration. A wheel on a stock that falls 40% is a losing trade with some premium attached. And a fair comparison isn't the wheel against nothing: it's the wheel against holding the same stock, or against holding less of the stock and more cash for the same worst drop. <a href="/blog/strategies/wheel-strategy-vs-buy-and-hold/">Wheel strategy vs buy and hold</a> explains how to make that comparison, and the <a href="/guide/planning/">Plan Report Card</a> in FortFolio Lite runs it on years of history for your symbols.</p>
+<p>To track your real wheels, download the free <a href="/tools/wheel-strategy-tracker-spreadsheet/">wheel strategy tracker spreadsheet</a>. It uses the same columns as FortFolio Lite's Trade Tracker, so you can import it later.</p>
+<h2>Frequently asked questions</h2>
+</div>
+{% include faq.html %}

@@ -1,10 +1,11 @@
 ---
-title: "The Iron Condor"
+title: "The Iron Condor: A Step-by-Step Guide"
 subtitle: "Master this popular options strategy with our step-by-step walkthrough"
 date: 2025-12-10
 read_time: "15 min read"
 author: FortFolio Team
 tags: [options, strategy, iron-condor, intermediate]
+description: "How an iron condor works: the four legs, max profit and loss, breakevens, choosing strikes, and managing the trade."
 ---
 
 The iron condor is one of the most popular options strategies for generating income in range-bound markets. When executed properly, it offers defined risk, high probability setups, and consistent returns. Let's break down everything you need to know.

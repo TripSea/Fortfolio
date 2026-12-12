@@ -1,6 +1,7 @@
 ---
 title: "Troubleshooting and FAQ"
-description: "Fixes for common problems, and answers to common questions."
+nav_title: "Troubleshooting and FAQ"
+description: "Fixes for common FortFolio Lite problems, and answers to questions about trades, market data, Tradier and backtests."
 order: 12
 permalink: /guide/troubleshooting/
 ---
