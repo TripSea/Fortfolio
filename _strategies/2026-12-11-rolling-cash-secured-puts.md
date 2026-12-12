@@ -67,7 +67,7 @@ For each possible roll, look at:
 | Chance the new put expires out of the money | How likely you are to face this again |
 | Earnings before the new expiration | A known risk you can avoid |
 
-[FortFolio Lite's Roll Calculator](/guide/portfolio/) prices every available roll for an open option this way, at the mid and at the worst likely fill, and flags earnings before each new date.
+[FortFolio's Roll Calculator](/guide/portfolio/) prices every available roll for an open option this way, at the mid and at the worst likely fill, and flags earnings before each new date.
 
 ## The bottom line
 

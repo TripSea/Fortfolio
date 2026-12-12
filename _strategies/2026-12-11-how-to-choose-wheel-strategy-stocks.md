@@ -54,4 +54,4 @@ For each stock, decide in advance:
 
 ## Let software do the first pass
 
-FortFolio Lite's [screeners](/guide/screeners/) filter on liquidity, delta, cushion and upcoming events, and its [Plan Builder](/guide/planning/) checks which symbols your cash can actually cover. Before you commit, run the full cycle in the free [wheel strategy calculator](/tools/wheel-strategy-calculator/) and track each position in the free [wheel tracker spreadsheet](/tools/wheel-strategy-tracker-spreadsheet/).
+FortFolio's [screeners](/guide/screeners/) filter on liquidity, delta, cushion and upcoming events, and its [Plan Builder](/guide/planning/) checks which symbols your cash can actually cover. Before you commit, run the full cycle in the free [wheel strategy calculator](/tools/wheel-strategy-calculator/) and track each position in the free [wheel tracker spreadsheet](/tools/wheel-strategy-tracker-spreadsheet/).

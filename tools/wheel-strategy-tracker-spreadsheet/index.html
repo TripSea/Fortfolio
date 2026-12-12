@@ -13,8 +13,8 @@ faq:
     a: "What your shares really cost after the premium you've collected: what you paid for the shares, minus everything you've kept from puts and calls and any dividends, divided by the shares you hold. It's useful for choosing call strikes, but it isn't your tax basis."
   - q: "How do I record a roll?"
     a: "As two rows: a BUY_TO_CLOSE row for the option you bought back, and a new SELL row for the option you sold. The net premium column then reflects the roll's credit or debit."
-  - q: "Can I move my trades into FortFolio Lite later?"
-    a: "Yes. The Trade log tab uses the same columns as FortFolio Lite's Trade Tracker. Save it as a CSV and upload it in the app."
+  - q: "Can I move my trades into FortFolio later?"
+    a: "Yes. The Trade log tab uses the same columns as FortFolio's Trade Tracker. Save it as a CSV and upload it in the app."
 ---
 <div class="download-row">
   <a class="btn btn-primary" href="/assets/downloads/fortfolio-wheel-tracker.xlsx" download>Download for Excel or Google Sheets (.xlsx)</a>
@@ -49,7 +49,7 @@ faq:
 <p>Sell a put (SELL_CASH_SECURED_PUT). If it expires, add an OPTION_EXPIRED row with the same strike and expiration. If it's assigned, add PUT_ASSIGNED with the strike as the price. Then sell a call (SELL_COVERED_CALL); when it's assigned, add CALL_ASSIGNED. The Summary tab updates your net premium and effective cost per share after every row.</p>
 
 <h2>When a spreadsheet stops being enough</h2>
-<p>Spreadsheets are fine for a few positions. They get hard when you're running several wheels, rolling options, and trying to remember which call is in the money before an ex-dividend date. <a href="/guide/portfolio/">FortFolio Lite's Trade Tracker</a> reads the same columns, keeps true cost basis through rolls and assignments, and its <a href="/guide/today/">Today page</a> checks every open option against your own alert rules each day.</p>
+<p>Spreadsheets are fine for a few positions. They get hard when you're running several wheels, rolling options, and trying to remember which call is in the money before an ex-dividend date. <a href="/guide/portfolio/">FortFolio's Trade Tracker</a> reads the same columns, keeps true cost basis through rolls and assignments, and its <a href="/guide/today/">Today page</a> checks every open option against your own alert rules each day.</p>
 <p>Planning a trade first? Try the <a href="/tools/wheel-strategy-calculator/">wheel strategy calculator</a>, the <a href="/tools/cash-secured-put-calculator/">cash-secured put calculator</a> or the <a href="/tools/covered-call-calculator/">covered call calculator</a>.</p>
 <h2>Frequently asked questions</h2>
 </div>

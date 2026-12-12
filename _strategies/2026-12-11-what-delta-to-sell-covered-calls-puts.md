@@ -49,4 +49,4 @@ Higher delta means more income per trade, but also more assignments, and for cov
 
 ## Making it a habit
 
-Pick a delta range you're comfortable with, write it down, and stick to it for a while so you can judge the results fairly. FortFolio Lite's [screeners](/guide/screeners/) let you set a delta range and show chance of profit, cushion and annualized return for every strike in it. To test a single trade, use the [covered call calculator](/tools/covered-call-calculator/) or the [cash-secured put calculator](/tools/cash-secured-put-calculator/).
+Pick a delta range you're comfortable with, write it down, and stick to it for a while so you can judge the results fairly. FortFolio's [screeners](/guide/screeners/) let you set a delta range and show chance of profit, cushion and annualized return for every strike in it. To test a single trade, use the [covered call calculator](/tools/covered-call-calculator/) or the [cash-secured put calculator](/tools/cash-secured-put-calculator/).

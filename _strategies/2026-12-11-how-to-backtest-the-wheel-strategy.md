@@ -55,4 +55,4 @@ A wheel backtest should be compared with simply buying and holding the same stoc
 
 ## Testing it yourself
 
-FortFolio Lite's [Plan Builder](/guide/planning/) replays a plan on historical data and reports the cash it would have needed, the worst drawdown and how it compared with holding the shares, with results labeled hypothetical. You can also run a [paper account](/guide/automations/) forward in time, which avoids most of these problems because it uses prices as they actually happen.
+FortFolio's [Plan Builder](/guide/planning/) replays a plan on historical data and reports the cash it would have needed, the worst drawdown and how it compared with holding the shares, with results labeled hypothetical. You can also run a [paper account](/guide/automations/) forward in time, which avoids most of these problems because it uses prices as they actually happen.

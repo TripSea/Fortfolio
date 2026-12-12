@@ -29,6 +29,6 @@ Dividends and ex-dates are estimates from each company's recent history.
 
 The sidebar shows your source. With a Tradier token connected (👤 Account), quotes, chains and Greeks come from your Tradier account: real-time with a brokerage token, 15 minutes delayed with a sandbox token. Without one, the beta uses delayed Yahoo Finance data. If one Tradier request fails, that request falls back to Yahoo so a screen doesn't stop.
 
-If an option comes back without Greeks, FortFolio Lite works out implied volatility from its mid price; that estimate reads a little lower (2 or 3 points) than a broker's figure, which moves delta by about 0.02.
+If an option comes back without Greeks, FortFolio works out implied volatility from its mid price; that estimate reads a little lower (2 or 3 points) than a broker's figure, which moves delta by about 0.02.
 
-Daily price history comes from Yahoo first, because it is adjusted for stock splits and goes back decades, and from your Tradier account when Yahoo fails. Tradier's history isn't split-adjusted, so FortFolio Lite detects splits and adjusts earlier prices. Dividends and earnings dates come from Yahoo.
+Daily price history comes from Yahoo first, because it is adjusted for stock splits and goes back decades, and from your Tradier account when Yahoo fails. Tradier's history isn't split-adjusted, so FortFolio detects splits and adjusts earlier prices. Dividends and earnings dates come from Yahoo.

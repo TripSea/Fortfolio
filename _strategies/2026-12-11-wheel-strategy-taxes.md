@@ -47,4 +47,4 @@ In an IRA or other tax-advantaged account, trades aren't taxed as they happen. M
 
 ## Keep records that make tax time easy
 
-Your broker's 1099-B reports option trades and adjusts basis for assignments, but checking it is easier when you've tracked every trade yourself. The free [wheel tracker spreadsheet](/tools/wheel-strategy-tracker-spreadsheet/) records premiums, assignments and adjusted cost basis per position, and FortFolio Lite's [Portfolio page](/guide/portfolio/) keeps the same history inside the app.
+Your broker's 1099-B reports option trades and adjusts basis for assignments, but checking it is easier when you've tracked every trade yourself. The free [wheel tracker spreadsheet](/tools/wheel-strategy-tracker-spreadsheet/) records premiums, assignments and adjusted cost basis per position, and FortFolio's [Portfolio page](/guide/portfolio/) keeps the same history inside the app.

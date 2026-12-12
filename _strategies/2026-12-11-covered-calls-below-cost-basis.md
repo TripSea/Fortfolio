@@ -50,7 +50,7 @@ Your **tax basis** can be different. In the US, a put premium generally reduces 
 
 ## Do the math before you sell
 
-The free [covered call calculator](/tools/covered-call-calculator/) flags any strike that would lock in a loss against your cost basis, and the [wheel strategy calculator](/tools/wheel-strategy-calculator/) shows how each premium moves your effective basis. In [FortFolio Lite](/), the Trade Tracker keeps that basis through every roll and assignment, and the call screener uses it when it scores strikes.
+The free [covered call calculator](/tools/covered-call-calculator/) flags any strike that would lock in a loss against your cost basis, and the [wheel strategy calculator](/tools/wheel-strategy-calculator/) shows how each premium moves your effective basis. In [FortFolio](/), the Trade Tracker keeps that basis through every roll and assignment, and the call screener uses it when it scores strikes.
 
 ## The bottom line
 

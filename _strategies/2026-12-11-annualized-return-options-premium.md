@@ -56,4 +56,4 @@ Look at annualized return alongside:
 - **Liquidity:** a wide bid-ask spread eats the premium.
 - **Events:** earnings and ex-dividend dates before expiration.
 
-FortFolio Lite's [screeners](/guide/screeners/) show all of these together, and the free [cash-secured put calculator](/tools/cash-secured-put-calculator/) and [covered call calculator](/tools/covered-call-calculator/) do the math above for any trade.
+FortFolio's [screeners](/guide/screeners/) show all of these together, and the free [cash-secured put calculator](/tools/cash-secured-put-calculator/) and [covered call calculator](/tools/covered-call-calculator/) do the math above for any trade.

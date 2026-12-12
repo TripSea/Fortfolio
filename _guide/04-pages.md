@@ -1,7 +1,7 @@
 ---
-title: "Every page in FortFolio Lite at a glance"
+title: "Every page in FortFolio at a glance"
 nav_title: "Every page at a glance"
-description: "What each page in FortFolio Lite does, from the Today page and screeners to the Trade Tracker and Strategy Lab."
+description: "What each page in FortFolio does, from the Today page and screeners to the Trade Tracker and Strategy Lab."
 order: 4
 permalink: /guide/pages/
 ---

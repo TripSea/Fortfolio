@@ -52,4 +52,4 @@ Puts behave the other way: the drop on the ex-dividend date makes a put more val
 
 ## Let the software watch the dates
 
-Most early assignments surprise people because they forgot the ex-date. FortFolio Lite's [Today page](/guide/today/) flags any in- or near-the-money call with an ex-dividend date before expiration whose time value is below the dividend, which is exactly the test above. Before you sell, check the trade in the free [covered call calculator](/tools/covered-call-calculator/), and see [the covered call guide](/blog/strategies/covered-calls/) for the basics.
+Most early assignments surprise people because they forgot the ex-date. FortFolio's [Today page](/guide/today/) flags any in- or near-the-money call with an ex-dividend date before expiration whose time value is below the dividend, which is exactly the test above. Before you sell, check the trade in the free [covered call calculator](/tools/covered-call-calculator/), and see [the covered call guide](/blog/strategies/covered-calls/) for the basics.

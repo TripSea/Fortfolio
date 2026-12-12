@@ -45,4 +45,4 @@ Owning 100 shares and selling a call gives you: limited upside (capped at the st
 
 ## Compare them on your own numbers
 
-Run the same stock, strike and expiration through the free [covered call calculator](/tools/covered-call-calculator/) and [cash-secured put calculator](/tools/cash-secured-put-calculator/). FortFolio Lite's [screeners](/guide/screeners/) score both sides on return, cushion, liquidity and chance of profit, so you can compare them across every strike at once.
+Run the same stock, strike and expiration through the free [covered call calculator](/tools/covered-call-calculator/) and [cash-secured put calculator](/tools/cash-secured-put-calculator/). FortFolio's [screeners](/guide/screeners/) score both sides on return, cushion, liquidity and chance of profit, so you can compare them across every strike at once.

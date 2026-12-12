@@ -1,4 +1,4 @@
-/* FortFolio website. Colours and type match the FortFolio Lite app (.streamlit/config.toml). */
+/* FortFolio website. Colours and type match the FortFolio app (.streamlit/config.toml). */
 :root {
   --bg: #1C2128;          /* app background */
   --bg-deep: #15171B;     /* app sidebar, cards and inputs */

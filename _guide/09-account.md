@@ -18,7 +18,7 @@ permalink: /guide/account/
 
 During the beta every feature is free. After the beta, **Free** covers Today, both screeners, the Trade Tracker, Roll Calculator, Income, Portfolio Risk and the Sector Heatmap; **Pro** adds the Plan Report Card, Automations, the Income Planner and the Strategy Lab.
 
-- **Start a free trial** on 💳 Plan & billing. Checkout is handled by Stripe; FortFolio Lite never sees your card number. One trial per account.
+- **Start a free trial** on 💳 Plan & billing. Checkout is handled by Stripe; FortFolio never sees your card number. One trial per account.
 - Plans renew automatically until you cancel. **Manage billing** opens Stripe's billing portal, where you can change your card, switch between monthly and yearly, download invoices, or cancel. A cancelled plan stays active until the end of the period you paid for.
 - If a payment fails, Pro pages show an upgrade panel until it's fixed in the billing portal. Your data is never deleted because of billing.
 
@@ -30,7 +30,7 @@ During the beta every feature is free. After the beta, **Free** covers Today, bo
 
 During the beta every feature is free. After the beta, **Free** covers Today, both screeners, the Trade Tracker, Roll Calculator, Income, Portfolio Risk and the Sector Heatmap; **Pro** adds the Plan Report Card, Automations, the Income Planner and the Strategy Lab.
 
-- **Start a free trial** on 💳 Plan & billing. Checkout is handled by Stripe; FortFolio Lite never sees your card number. One trial per account.
+- **Start a free trial** on 💳 Plan & billing. Checkout is handled by Stripe; FortFolio never sees your card number. One trial per account.
 - Plans renew automatically until you cancel. **Manage billing** opens Stripe's billing portal, where you can change your card, switch between monthly and yearly, download invoices, or cancel. A cancelled plan stays active until the end of the period you paid for.
 - If a payment fails, Pro pages show an upgrade panel until it's fixed in the billing portal. Your data is never deleted because of billing.
 

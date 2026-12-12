@@ -46,8 +46,8 @@ The wheel works best when no single assignment dominates. A common guide among w
 
 - **Begin with shares you already own.** If you have 100 shares of something, a covered call needs no extra cash.
 - **Use a lower-priced ETF** instead of a single stock, for built-in diversification.
-- **Paper trade first.** Run the wheel on paper for a few months to learn how assignments, rolls and cost basis feel before using real money. FortFolio Lite's [paper autopilot](/guide/automations/) can run a paper account for you.
+- **Paper trade first.** Run the wheel on paper for a few months to learn how assignments, rolls and cost basis feel before using real money. FortFolio's [paper autopilot](/guide/automations/) can run a paper account for you.
 
 ## Check the numbers before you commit
 
-The free [cash-secured put calculator](/tools/cash-secured-put-calculator/) shows the cash each put ties up and its return, and the [wheel strategy calculator](/tools/wheel-strategy-calculator/) models a full cycle. In FortFolio Lite, the [Plan Builder](/guide/planning/) starts from the cash you have and shows which symbols it can cover, how many lots, and the most money a plan would have needed on history.
+The free [cash-secured put calculator](/tools/cash-secured-put-calculator/) shows the cash each put ties up and its return, and the [wheel strategy calculator](/tools/wheel-strategy-calculator/) models a full cycle. In FortFolio, the [Plan Builder](/guide/planning/) starts from the cash you have and shows which symbols it can cover, how many lots, and the most money a plan would have needed on history.

@@ -55,7 +55,7 @@ That's not a reason to avoid the wheel. It's a reason to run it for the right go
 5. **Check the stress periods** individually: 2020's crash and 2022's bear market tell you more than an average does.
 6. **Repeat on a stock that did badly.** Testing only stocks you like today flatters every backtest.
 
-The [Plan Report Card in FortFolio Lite](/guide/planning/#plan-report-card) does steps 2 through 5 in one report, with the equal-risk line on the chart. For a single cycle, the [wheel strategy calculator](/tools/wheel-strategy-calculator/) shows the income and cost basis at each step.
+The [Plan Report Card in FortFolio](/guide/planning/#plan-report-card) does steps 2 through 5 in one report, with the equal-risk line on the chart. For a single cycle, the [wheel strategy calculator](/tools/wheel-strategy-calculator/) shows the income and cost basis at each step.
 
 ## When the wheel makes sense
 

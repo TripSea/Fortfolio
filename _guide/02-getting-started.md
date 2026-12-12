@@ -1,5 +1,5 @@
 ---
-title: "Getting started with FortFolio Lite"
+title: "Getting started with FortFolio"
 nav_title: "Getting started"
 description: "Try the demo, create your account, connect market data and run your first screen."
 order: 2
@@ -26,11 +26,11 @@ A **Getting started** checklist on the Today page walks through the four first s
 
 ## 2. Connect your market data (recommended)
 
-FortFolio Lite uses **your own** Tradier account for market data, so the data is licensed to you. Tradier market data is free with a Tradier account.
+FortFolio uses **your own** Tradier account for market data, so the data is licensed to you. Tradier market data is free with a Tradier account.
 
 1. Sign in at **web.tradier.com** and open **Settings → API Access**.
 2. Copy a token. The **brokerage** token gives real-time data; the **sandbox** token gives 15-minute delayed data and works without a funded account.
-3. In FortFolio Lite, open **👤 Account → Connect or change Tradier**, pick the token type, paste it and click **Save and test**.
+3. In FortFolio, open **👤 Account → Connect or change Tradier**, pick the token type, paste it and click **Save and test**.
 
 The token is stored encrypted and only used to read quotes, option chains and price history. Without a token, the beta uses delayed Yahoo Finance data.
 

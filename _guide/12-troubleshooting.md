@@ -1,7 +1,7 @@
 ---
 title: "Troubleshooting and FAQ"
 nav_title: "Troubleshooting and FAQ"
-description: "Fixes for common FortFolio Lite problems, and answers to questions about trades, market data, Tradier and backtests."
+description: "Fixes for common FortFolio problems, and answers to questions about trades, market data, Tradier and backtests."
 order: 12
 permalink: /guide/troubleshooting/
 ---
@@ -20,7 +20,7 @@ permalink: /guide/troubleshooting/
 
 ## FAQ
 
-**Does FortFolio Lite place trades?** No. It never places, changes or cancels orders, and never reads your brokerage account.
+**Does FortFolio place trades?** No. It never places, changes or cancels orders, and never reads your brokerage account.
 
 **Is it investment advice?** No. It is a tool: it calculates and reports from the filters, settings and rules you choose.
 
