@@ -12,7 +12,7 @@ On the sign-in page, **Try the demo** opens a sample portfolio (covered calls on
 
 ## 1. Create your account
 
-Open **[app.getfortfolio.com](https://app.getfortfolio.com)**. During the beta you need an invite code to create an account; [join the waitlist](/#waitlist) to get one. Then either:
+Open **[app.getfortfolio.com](https://app.getfortfolio.com)**. During the beta you need an invite code to create an account; [ask for one](https://app.getfortfolio.com/?join=1) and it arrives by email in minutes. Then either:
 
 - click **Continue with Google** (or your site's sign-in provider). The first time, accept the beta terms to create your account. You stay signed in until you sign out, even if you close the browser; or
 - choose **Create account**, enter your email and a password of at least 10 characters, and accept the beta terms. Five wrong passwords in a row lock the account for 15 minutes; if you forget your password, use **Forgot your password?** on the sign-in page.

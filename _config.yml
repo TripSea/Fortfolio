@@ -6,7 +6,9 @@ url: "https://getfortfolio.com"
 baseurl: ""
 
 # Waitlist form endpoint (e.g. https://formspree.io/f/xxxxxxxx). Empty = show the Discord invite instead.
-waitlist_form: "https://formspree.io/f/myejeljd"
+waitlist_form: ""
+# "Get your invite" button: the app emails a personal invite code (FortFolio_Lite fortfolio/waitlist.py)
+invite_url: "https://app.getfortfolio.com/?join=1"
 # Cloudflare Web Analytics (cookie-free). Paste the token from Cloudflare > Analytics & Logs > Web Analytics >
 # getfortfolio.com > the snippet's data-cf-beacon "token" value. Empty = no analytics, and the Privacy page says so.
 cloudflare_analytics_token: "34be682e3faf4048a4785e122f380e99"

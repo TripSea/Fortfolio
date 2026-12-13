@@ -29,8 +29,8 @@ BANNED = [
     (r"\b(buy|sell|short) (it|them|the stock|shares) (now|today)\b", "a buy/sell instruction"),
     (r"\bpassive income\b", "'passive income' (sounds like an income promise)"),
 ]
-TRADE_IDEA = re.compile(r"\b(sell|selling|sold|buy|buying|write|writing)\s+(a\s+|the\s+|some\s+)?(covered\s+)?"
-                        r"(puts?|calls?|shares|options)\s+(on|of|in)\s+\$?[A-Z]{1,5}\b")
+TRADE_IDEA = re.compile(r"\b(?i:sell|selling|sold|buy|buying|write|writing)\s+(?i:a\s+|the\s+|some\s+)?(?i:covered\s+)?"
+                        r"(?i:puts?|calls?|shares|options)\s+(?i:on|of|in)\s+\$?[A-Z]{1,5}\b")
 LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 QUOTE = re.compile(r"[“\"]([^”\"\n]{2,})[”\"]")
 

@@ -8,7 +8,14 @@
     <div class="cta-panel">
       <p class="eyebrow">Private beta</p>
       <h2>{{ include.title | default: "Get early access" }}</h2>
-      {%- if site.waitlist_form and site.waitlist_form != "" %}
+      {%- if site.invite_url and site.invite_url != "" %}
+      <p>FortFolio is in a free, invite-only beta. Enter your email and your personal invite code arrives in minutes.</p>
+      <div class="cta-actions">
+        <a href="{{ site.invite_url }}" class="btn btn-primary">Get your invite</a>
+        <a href="{{ site.app_url }}" class="btn btn-ghost">I have an invite</a>
+      </div>
+      <p class="fine-print">We use your email only for your invite and occasional beta updates. See our <a href="/privacy/">Privacy Policy</a>.</p>
+      {%- elsif site.waitlist_form and site.waitlist_form != "" %}
       <p>FortFolio is in a small, invite-only beta. Join the waitlist and we'll email you an invite as places open. No spam, and you can leave the list any time.</p>
       <form class="waitlist-form" action="{{ site.waitlist_form }}" method="POST" data-waitlist>
         <label for="waitlist-email-{{ wl_id }}" class="visually-hidden">Email address</label>
@@ -29,7 +36,7 @@
     </div>
   </div>
 </section>
-{%- if site.waitlist_form and site.waitlist_form != "" %}
+{%- if site.waitlist_form and site.waitlist_form != "" and site.invite_url == nil %}
 <script>
   (function () {
     document.querySelectorAll('form[data-waitlist]').forEach(function (form) {
