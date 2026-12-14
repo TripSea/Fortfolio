@@ -529,4 +529,4 @@ Welcome to the world of income investing through covered calls!
 
 ## Run the numbers
 
-Try any covered call in the free [covered call calculator](/tools/covered-call-calculator/), model a full cycle with the [wheel strategy calculator](/tools/wheel-strategy-calculator/), and read [selling covered calls below your cost basis](/blog/strategies/covered-calls-below-cost-basis/) before you sell a call on shares that have dropped.
+Try any covered call in the free [covered call calculator](/tools/covered-call-calculator/), model a full cycle with the [wheel strategy calculator](/tools/wheel-strategy-calculator/), and read [selling covered calls below your cost basis](/blog/strategies/covered-calls-below-cost-basis/) before you sell a call on shares that have dropped. Wondering whether a fund could do this for you? See [covered call ETFs vs. selling your own covered calls](/blog/strategies/covered-call-etf-vs-selling-covered-calls/).

@@ -51,4 +51,4 @@ An in-the-money call with little time value can be assigned early right before a
 
 ## Tools that help
 
-FortFolio's [Today page](/guide/today/) flags in-the-money calls approaching expiration and shows the credit available for nearby rolls. Model the new call with the free [covered call calculator](/tools/covered-call-calculator/), and for the put side see [rolling cash-secured puts](/blog/strategies/rolling-cash-secured-puts/).
+FortFolio's [Today page](/guide/today/) flags in-the-money calls approaching expiration and shows the credit available for nearby rolls. Compare a roll with letting the shares go in the free [covered call roll calculator](/tools/covered-call-roll-calculator/), model the new call on its own with the [covered call calculator](/tools/covered-call-calculator/), and for the put side see [rolling cash-secured puts](/blog/strategies/rolling-cash-secured-puts/).

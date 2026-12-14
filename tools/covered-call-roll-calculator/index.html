@@ -1,0 +1,83 @@
+---
+layout: page
+title: Covered Call Roll Calculator
+heading: Covered call roll calculator
+subtitle: "Should you roll your covered call or let the shares go? Compare the net credit, the return if the new call is assigned, your new breakeven and the result against your cost basis. Free, no sign-up."
+description: "Free covered call roll calculator: net credit or debit, return if the new call is assigned, new breakeven and the result vs your cost basis, compared with letting the shares go."
+eyebrow: Free tool
+width: medium
+calculator: true
+faq:
+  - q: "When should you roll a covered call?"
+    a: "Roll when you'd rather keep the shares and the roll pays you something for the extra time: a net credit, a higher strike, or both. If the only way to keep the shares is to pay a debit, compare that cost with what the higher strike could add, and remember the stock can fall while you wait. See [how to roll a covered call](/blog/strategies/rolling-covered-calls/)."
+  - q: "Is it better to roll or let a covered call get assigned?"
+    a: "Neither is better in general. Letting it go locks in the sale at your strike, keeps all the premium, and frees the cash for a new trade. Rolling keeps the shares and more time in the trade. The calculator shows both side by side, including the result against your cost basis."
+  - q: "What is a credit roll?"
+    a: "A roll where the new call you sell brings in more than it costs to buy back the old one. A debit roll is the opposite: you pay to move the strike or the date. Commissions count on both legs."
+  - q: "Does rolling avoid early assignment before an ex-dividend date?"
+    a: "It can, when the new call has more time value than the dividend. An in-the-money call with little time value left just before the ex-dividend date is the most likely to be exercised early. See [covered calls and early assignment](/blog/strategies/covered-calls-ex-dividend-early-assignment/)."
+  - q: "How is the new breakeven worked out?"
+    a: "Your cost basis per share, minus the premium you received for the original call, minus the roll's net credit (or plus its net debit). It's the price below which the whole position, shares and calls together, is losing money."
+---
+<div class="calc">
+  <form class="calc-form" data-calc="roll" data-results="roll-results" novalidate>
+    <h2>Your shares</h2>
+    <div class="field"><label for="rl-stock">Stock price now</label><div class="input-wrap"><span>$</span><input class="input" id="rl-stock" name="stock" type="number" step="0.01" min="0" value="57" inputmode="decimal"></div></div>
+    <div class="field"><label for="rl-basis">Your cost basis per share</label><div class="input-wrap"><span>$</span><input class="input" id="rl-basis" name="basis" type="number" step="0.01" min="0" value="48" inputmode="decimal"></div><span class="hint">Optional: what you paid per share</span></div>
+    <h2>The call you have</h2>
+    <div class="field"><label for="rl-oldk">Strike</label><div class="input-wrap"><span>$</span><input class="input" id="rl-oldk" name="oldStrike" type="number" step="0.5" min="0" value="55" inputmode="decimal"></div></div>
+    <div class="field"><label for="rl-orig">Premium you received for it</label><div class="input-wrap"><span>$</span><input class="input" id="rl-orig" name="orig" type="number" step="0.01" min="0" value="0.80" inputmode="decimal"></div><span class="hint">Optional, per share</span></div>
+    <div class="field"><label for="rl-buy">Cost to buy it back now</label><div class="input-wrap"><span>$</span><input class="input" id="rl-buy" name="buyback" type="number" step="0.01" min="0" value="2.30" inputmode="decimal"></div><span class="hint">The ask, per share</span></div>
+    <h2>The call you'd roll to</h2>
+    <div class="field"><label for="rl-newk">New strike</label><div class="input-wrap"><span>$</span><input class="input" id="rl-newk" name="newStrike" type="number" step="0.5" min="0" value="57.50" inputmode="decimal"></div></div>
+    <div class="field"><label for="rl-newp">New premium</label><div class="input-wrap"><span>$</span><input class="input" id="rl-newp" name="newPremium" type="number" step="0.01" min="0" value="2.60" inputmode="decimal"></div><span class="hint">The bid, per share</span></div>
+    <div class="field"><label for="rl-dte">Days to the new expiration</label><div class="input-wrap no-prefix"><input class="input" id="rl-dte" name="dte" type="number" step="1" min="1" value="35" inputmode="numeric"></div></div>
+    <div class="field"><label for="rl-n">Contracts</label><div class="input-wrap no-prefix"><input class="input" id="rl-n" name="contracts" type="number" step="1" min="1" value="1" inputmode="numeric"></div><span class="hint">One per 100 shares</span></div>
+    <div class="field"><label for="rl-fee">Commission per contract</label><div class="input-wrap"><span>$</span><input class="input" id="rl-fee" name="fee" type="number" step="0.01" min="0" value="0.65" inputmode="decimal"></div><span class="hint">Charged on both legs</span></div>
+  </form>
+  <div class="calc-results" id="roll-results" aria-live="polite">
+    <h2>Results</h2>
+    <div class="result-grid">
+      <div class="result result-hero"><span>Net credit for the roll</span><strong data-out="credit">–</strong></div>
+      <div class="result"><span>Return if the stock stays put</span><strong data-out="flat">–</strong></div>
+      <div class="result"><span>Annualized if it stays put</span><strong data-out="flatAnnual">–</strong></div>
+      <div class="result"><span>Return if called at the new strike</span><strong data-out="called">–</strong></div>
+      <div class="result"><span>Annualized if called</span><strong data-out="calledAnnual">–</strong></div>
+      <div class="result"><span>Extra vs letting it go now</span><strong data-out="extra">–</strong></div>
+      <div class="result"><span>Breakeven after the roll</span><strong data-out="breakeven">–</strong></div>
+      <div class="result"><span>Vs cost basis if you let it go</span><strong data-out="vsOld">–</strong></div>
+      <div class="result"><span>Vs cost basis if called at the new strike</span><strong data-out="vsNew">–</strong></div>
+    </div>
+    <p class="calc-note" data-note hidden></p>
+    <p class="calc-fine">Returns use what you'd have if you let the call go (the lower of today's price and the old strike) as the capital at work. Simple annualization. Arithmetic on your numbers, not a forecast or a recommendation.</p>
+    <p class="calc-cta">FortFolio's Roll Calculator prices the rolls available for your open calls from the live option chain. <a href="/#waitlist">Get your invite</a>.</p>
+  </div>
+</div>
+
+<div class="prose">
+<h2>How the roll math works</h2>
+<p>Rolling a covered call is two trades at once: you buy back the call you sold and sell a new one, usually further out in time and often at a higher strike. The question is whether the new position is worth more to you than simply letting the shares go at the old strike.</p>
+<code class="formula">Net credit = (new premium − buyback cost) × 100 × contracts − commissions on both legs</code>
+<code class="formula">Capital at work = the lower of today's price and the old strike, × 100 × contracts</code>
+<code class="formula">Extra if called = (new strike − capital per share) × 100 × contracts + net credit</code>
+<code class="formula">Breakeven after the roll = cost basis − original premium − net credit per share</code>
+<p>Why the lower of today's price and the old strike? If the call is in the money, letting it go gets you the strike, not today's price. If it's out of the money, you'd keep shares worth today's price. Either way, that's the money the roll keeps tied up.</p>
+
+<h2>A worked example</h2>
+<p>You bought 100 shares at $48 and sold a $55 call for $0.80. The stock is now $57, so the call is in the money. Buying it back costs $2.30. A $57.50 call 35 days out pays $2.60, and commissions are $0.65 a contract.</p>
+<ul>
+<li>The roll brings in a net credit of $28.70 after commissions on both legs.</li>
+<li>If the shares are called at $57.50, you end up $278.70 better off than letting them go at $55 today: about 5.1% on $5,500 over 35 days.</li>
+<li>Your breakeven drops to about $46.91, counting both premiums.</li>
+<li>Against your $48 cost basis, letting the shares go now means $780 of profit; being called at $57.50 later means about $1,059.</li>
+</ul>
+<p>The catch: for those 35 days, the shares are still yours, with all their downside. The extra $278.70 is pay for taking that risk again.</p>
+
+<h2>When rolling doesn't make sense</h2>
+<p>A debit roll (paying to roll) asks the stock to keep rising past the higher strike before it pays off. Rolling to a strike below your cost basis can lock in a loss on the shares. And rolling into an expiration that includes an earnings report or an ex-dividend date adds risk the premium may not cover. If you'd be happy to sell the shares at the old strike, letting them go and starting fresh is often the simpler trade.</p>
+
+<h2>Next steps</h2>
+<p>Read <a href="/blog/strategies/rolling-covered-calls/">how to roll a covered call</a> for the up, out and up-and-out choices. Use the <a href="/tools/covered-call-calculator/">covered call calculator</a> for a new call, or the <a href="/tools/wheel-strategy-calculator/">wheel strategy calculator</a> for a whole cycle.</p>
+<h2>Frequently asked questions</h2>
+</div>
+{% include faq.html %}

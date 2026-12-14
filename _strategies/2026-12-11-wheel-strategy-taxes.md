@@ -43,7 +43,7 @@ If you sell shares at a loss and buy substantially identical shares within 30 da
 
 ## Retirement accounts
 
-In an IRA or other tax-advantaged account, trades aren't taxed as they happen. Many brokers allow covered calls and cash-secured puts in IRAs, which avoids most of these rules (but not the account's own rules).
+In an IRA or other tax-advantaged account, trades aren't taxed as they happen. Many brokers allow covered calls and cash-secured puts in IRAs, which avoids most of these rules (but not the account's own rules). One rule still reaches across accounts: buying the same stock in an IRA within 30 days of selling it at a loss in a taxable account forfeits that loss, and an assigned put counts as buying. See [the wheel strategy in a Roth IRA](/blog/strategies/wheel-strategy-roth-ira/).
 
 ## Keep records that make tax time easy
 

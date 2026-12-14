@@ -86,6 +86,32 @@
       set(out, "cycleAnnual", pct(annualize(rCycle, days)), rCycle < 0 ? "bad" : null);
       set(out, "days", isFinite(days) ? days + " days" : "–");
       note(out, cs < basis ? "Your call strike is below your cost basis after the put premium. If it's assigned, the cycle loses money on the shares." : (isFinite(stock) && ps > stock ? "The put strike is above today's price, so assignment is likely." : ""));
+    },
+    roll: function (f, out) {
+      var stock = num(f, "stock"), basis = num(f, "basis"), orig = num(f, "orig"), oldK = num(f, "oldStrike"),
+          buy = num(f, "buyback"), newK = num(f, "newStrike"), newP = num(f, "newPremium"), dte = num(f, "dte"),
+          n = num(f, "contracts") || 1, fee = num(f, "fee") || 0;
+      var credit = (newP - buy) * 100 * n - 2 * fee * n, cps = credit / (100 * n);
+      var now = Math.min(stock, oldK), capital = now * 100 * n;          // what you'd have if you let it go
+      var extra = (newK - now) * 100 * n + credit, flat = credit / capital, called = extra / capital;
+      set(out, "credit", usd(credit), credit < 0 ? "bad" : "good");
+      set(out, "flat", pct(flat), flat < 0 ? "bad" : null);
+      set(out, "flatAnnual", pct(annualize(flat, dte)), flat < 0 ? "bad" : null);
+      set(out, "called", pct(called), called < 0 ? "bad" : null);
+      set(out, "calledAnnual", pct(annualize(called, dte)), called < 0 ? "bad" : null);
+      set(out, "extra", usd(extra), extra < 0 ? "bad" : null);
+      if (isFinite(basis)) {
+        var o = isFinite(orig) ? orig : 0;
+        set(out, "breakeven", usd(basis - o - cps));
+        set(out, "vsOld", usd((oldK + o - basis) * 100 * n), oldK + o < basis ? "bad" : "good");
+        var vsNew = (newK + o + cps - basis) * 100 * n;
+        set(out, "vsNew", usd(vsNew), vsNew < 0 ? "bad" : "good");
+      } else {
+        ["breakeven", "vsOld", "vsNew"].forEach(function (k) { set(out, k, "Enter your cost basis"); });
+      }
+      note(out, credit < 0 ? "This roll costs money (a debit). It only pays off if the shares are later called at the higher strike, and the stock can fall in the meantime."
+        : (isFinite(basis) && newK < basis ? "The new strike is below your cost basis: if it's assigned, you sell at a loss on the shares, even after the premiums."
+        : (stock > newK ? "The new call is in the money too, so assignment is still likely, and more so just before an ex-dividend date." : "")));
     }
   };
 

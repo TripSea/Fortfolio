@@ -83,6 +83,7 @@
             <h2>Free tools</h2>
             <a href="/tools/cash-secured-put-calculator/">Cash-secured put calculator</a>
             <a href="/tools/covered-call-calculator/">Covered call calculator</a>
+            <a href="/tools/covered-call-roll-calculator/">Covered call roll calculator</a>
             <a href="/tools/wheel-strategy-calculator/">Wheel strategy calculator</a>
             <a href="/tools/wheel-strategy-tracker-spreadsheet/">Wheel tracker spreadsheet</a>
           </div>
@@ -100,7 +101,7 @@
     </footer>
 
     <div id="privacy-banner" class="privacy-banner" hidden>
-      <p>This site doesn't use tracking cookies or analytics. It only remembers that you've seen this notice. <a href="/privacy/">Privacy policy</a></p>
+      <p>{% if site.cloudflare_analytics_token and site.cloudflare_analytics_token != "" %}This site doesn't use tracking cookies. It counts page views with Cloudflare Web Analytics, which is cookie-free, and only remembers that you've seen this notice.{% else %}This site doesn't use tracking cookies or analytics. It only remembers that you've seen this notice.{% endif %} <a href="/privacy/">Privacy policy</a></p>
       <button type="button" class="btn btn-small btn-primary" id="privacy-ok">OK</button>
     </div>
 
