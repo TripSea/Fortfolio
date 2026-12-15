@@ -120,6 +120,22 @@
             banner.hidden = true;
           });
         } catch (e) {}
+        // A tagged link (?ref=reddit or ?utm_source=reddit, e.g. from an ad) passes its tag on to every link to this
+        // site and the app, so an invite request made a page or two later still records where the visitor came from.
+        // Nothing is stored: the tag only travels in the links.
+        try {
+          var m = /[?&](?:ref|utm_source)=([^&#]*)/.exec(location.search);
+          var tag = m ? decodeURIComponent(m[1]).toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 24) : '';
+          if (tag) Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
+            try {
+              var u = new URL(a.href);
+              if (!/(^|\.)getfortfolio\.com$/.test(u.hostname) || u.searchParams.has('ref')) return;
+              if (u.hostname === location.hostname && u.pathname === location.pathname && u.hash) return;
+              u.searchParams.set('ref', tag);
+              a.href = u.toString();
+            } catch (e) {}
+          });
+        } catch (e) {}
       })();
     </script>
     {%- if page.calculator %}<script src="/assets/js/calculators.js" defer></script>{% endif %}
