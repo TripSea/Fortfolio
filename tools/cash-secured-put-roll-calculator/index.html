@@ -1,0 +1,83 @@
+---
+layout: page
+title: Cash-Secured Put Roll Calculator
+heading: Cash-secured put roll calculator
+subtitle: "Should you roll your put or take the shares? See the net credit, the return on the cash you'd keep secured, how much cash a lower strike frees, and the price you'd pay if the new put is assigned. Free, no sign-up."
+description: "Free cash-secured put roll calculator: net credit, return on cash secured, cash freed by rolling down, and your buy price if assigned vs taking the shares now."
+eyebrow: Free tool
+width: medium
+calculator: true
+faq:
+  - q: "When should you roll a cash-secured put?"
+    a: "Roll when you'd still be glad to own the stock at the new strike, nothing about the company has changed, and the roll pays you a net credit for the extra time. If the only way to keep the trade open is to pay a debit, taking assignment or closing the put is usually the cleaner choice. See [rolling cash-secured puts](/blog/strategies/rolling-cash-secured-puts/)."
+  - q: "Is it better to roll a put or take assignment?"
+    a: "Neither is better in general. Taking assignment buys the shares at the old strike minus the premium you kept, and you can start selling covered calls on them: the next step of the wheel. Rolling keeps your cash, adds time and, if you roll down, lowers the price you'd pay. The calculator shows both prices side by side."
+  - q: "Should you roll down or roll out at the same strike?"
+    a: "Rolling out at the same strike usually pays a bigger credit, but your price if assigned only drops by that credit. Rolling down and out lowers the strike as well and frees some of the cash you had secured, usually for a smaller credit. Try both in the calculator and compare your price if assigned."
+  - q: "What is a debit roll on a put?"
+    a: "A roll where buying back the old put costs more than the new put pays, so you pay to roll. You're spending money to keep a losing position open, and you only get it back if the new put later expires or is bought back cheaply. Commissions count on both legs."
+  - q: "How is the price if assigned worked out?"
+    a: "The new strike, minus the premium you received for the original put, minus the roll's net credit per share (or plus its net debit). It's also your breakeven: if the stock is below that price at the new expiration, the trade as a whole is losing money."
+---
+<div class="calc">
+  <form class="calc-form" data-calc="putroll" data-results="putroll-results" novalidate>
+    <h2>The stock</h2>
+    <div class="field"><label for="pr-stock">Stock price now</label><div class="input-wrap"><span>$</span><input class="input" id="pr-stock" name="stock" type="number" step="0.01" min="0" value="48" inputmode="decimal"></div></div>
+    <h2>The put you sold</h2>
+    <div class="field"><label for="pr-oldk">Strike</label><div class="input-wrap"><span>$</span><input class="input" id="pr-oldk" name="oldStrike" type="number" step="0.5" min="0" value="50" inputmode="decimal"></div></div>
+    <div class="field"><label for="pr-orig">Premium you received for it</label><div class="input-wrap"><span>$</span><input class="input" id="pr-orig" name="orig" type="number" step="0.01" min="0" value="1.20" inputmode="decimal"></div><span class="hint">Optional, per share</span></div>
+    <div class="field"><label for="pr-buy">Cost to buy it back now</label><div class="input-wrap"><span>$</span><input class="input" id="pr-buy" name="buyback" type="number" step="0.01" min="0" value="2.20" inputmode="decimal"></div><span class="hint">The ask, per share</span></div>
+    <h2>The put you'd roll to</h2>
+    <div class="field"><label for="pr-newk">New strike</label><div class="input-wrap"><span>$</span><input class="input" id="pr-newk" name="newStrike" type="number" step="0.5" min="0" value="48" inputmode="decimal"></div></div>
+    <div class="field"><label for="pr-newp">New premium</label><div class="input-wrap"><span>$</span><input class="input" id="pr-newp" name="newPremium" type="number" step="0.01" min="0" value="2.45" inputmode="decimal"></div><span class="hint">The bid, per share</span></div>
+    <div class="field"><label for="pr-dte">Days to the new expiration</label><div class="input-wrap no-prefix"><input class="input" id="pr-dte" name="dte" type="number" step="1" min="1" value="35" inputmode="numeric"></div></div>
+    <div class="field"><label for="pr-n">Contracts</label><div class="input-wrap no-prefix"><input class="input" id="pr-n" name="contracts" type="number" step="1" min="1" value="1" inputmode="numeric"></div><span class="hint">One per 100 shares</span></div>
+    <div class="field"><label for="pr-fee">Commission per contract</label><div class="input-wrap"><span>$</span><input class="input" id="pr-fee" name="fee" type="number" step="0.01" min="0" value="0.65" inputmode="decimal"></div><span class="hint">Charged on both legs</span></div>
+  </form>
+  <div class="calc-results" id="putroll-results" aria-live="polite">
+    <h2>Results</h2>
+    <div class="result-grid">
+      <div class="result result-hero"><span>Net credit for the roll</span><strong data-out="credit">–</strong></div>
+      <div class="result"><span>Return on cash secured if it expires</span><strong data-out="ret">–</strong></div>
+      <div class="result"><span>Annualized</span><strong data-out="annual">–</strong></div>
+      <div class="result"><span>Credit per day, per contract</span><strong data-out="perDay">–</strong></div>
+      <div class="result"><span>Cash secured after the roll</span><strong data-out="cash">–</strong></div>
+      <div class="result"><span>Cash freed by the roll</span><strong data-out="freed">–</strong></div>
+      <div class="result"><span>Your price if assigned now</span><strong data-out="oldPrice">–</strong></div>
+      <div class="result"><span>Your price if assigned at the new strike (breakeven)</span><strong data-out="newPrice">–</strong></div>
+      <div class="result"><span>Room to breakeven from today's price</span><strong data-out="room">–</strong></div>
+    </div>
+    <p class="calc-note" data-note hidden></p>
+    <p class="calc-fine">Returns use the cash secured for the new put as the capital at work and count only the roll's net credit. Simple annualization. Prices if assigned count the original premium if you enter it. Arithmetic on your numbers, not a forecast or a recommendation.</p>
+    <p class="calc-cta">FortFolio's Roll Calculator prices the rolls available for your open puts from the live option chain. <a href="/#waitlist">Get your invite</a>.</p>
+  </div>
+</div>
+
+<div class="prose">
+<h2>How the roll math works</h2>
+<p>Rolling a cash-secured put is two trades at once: you buy back the put you sold and sell a new one, usually further out in time and often at a lower strike. The question is whether the new put is worth more to you than taking the shares at the old strike today.</p>
+<code class="formula">Net credit = (new premium − buyback cost) × 100 × contracts − commissions on both legs</code>
+<code class="formula">Cash secured = new strike × 100 × contracts</code>
+<code class="formula">Return if the new put expires = net credit ÷ cash secured</code>
+<code class="formula">Price if assigned (breakeven) = new strike − original premium − net credit per share</code>
+<p>The return counts only what the roll adds. The premium from the original put is already yours, and the loss on buying it back is already inside the net credit, so the two prices if assigned are the fairest way to compare rolling with taking the shares now.</p>
+
+<h2>A worked example</h2>
+<p>You sold a $50 put for $1.20. With a few days left, the stock is at $48 and buying the put back costs $2.20. A $48 put 35 days out pays $2.45, and commissions are $0.65 a contract.</p>
+<ul>
+<li>Rolling down and out brings in a net credit of $23.70 after commissions on both legs, about $0.68 a day.</li>
+<li>The cash you keep secured drops from $5,000 to $4,800, freeing $200.</li>
+<li>If the new put expires, the $23.70 is about 0.5% on the $4,800 over 35 days.</li>
+<li>If it's assigned, you'd buy the shares at an effective $46.56, against $48.80 if you take assignment now.</li>
+<li>The stock can fall about 3% from $48 before the trade as a whole loses money.</li>
+</ul>
+<p>The catch: for another 35 days, your $4,800 stays tied up and the stock can keep falling. The $23.70 is pay for that time and risk, and taking the shares at $48.80 to start selling covered calls is just as reasonable a choice.</p>
+
+<h2>When rolling doesn't make sense</h2>
+<p>A debit roll (paying to roll) spends money to keep a losing position open. If the stock fell on bad news, an earnings miss or a guidance cut, rolling doesn't fix a stock you no longer want to own. Rolling the same put again and again on a falling stock ties up cash for months and can turn a small loss into a large one. And a new expiration that spans an earnings report adds risk the credit may not cover. If you'd be happy to own the shares at your price, taking assignment and selling calls is often the simpler trade.</p>
+
+<h2>Next steps</h2>
+<p>Read <a href="/blog/strategies/rolling-cash-secured-puts/">rolling cash-secured puts</a> for the roll-down, roll-out and take-assignment choices. Use the <a href="/tools/cash-secured-put-calculator/">cash-secured put calculator</a> for a new put, the <a href="/tools/wheel-strategy-calculator/">wheel strategy calculator</a> for a whole cycle, or the <a href="/tools/covered-call-roll-calculator/">covered call roll calculator</a> when it's a call that's in the money.</p>
+<h2>Frequently asked questions</h2>
+</div>
+{% include faq.html %}

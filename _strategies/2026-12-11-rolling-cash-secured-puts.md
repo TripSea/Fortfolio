@@ -34,7 +34,7 @@ You sold a $50 put for $1.20 with 30 days to go. With 3 days left, the stock is 
 
 Is that a good roll? You've lowered your potential purchase price from $50 to $48, collected $25 more, and kept $4,800 tied up for another 35 days. The credit per added day is about $0.71 a contract, and the new breakeven is $46.55: the $48 strike minus the $1.45 of net premium you have kept across both trades.
 
-Now compare the alternative: take assignment at $50, own the shares at an effective $48.80 ($50 minus $1.20), and start selling covered calls. Neither is obviously better. It depends on whether you still want the stock and how much premium the calls would pay.
+Now compare the alternative: take assignment at $50, own the shares at an effective $48.80 ($50 minus $1.20), and start selling covered calls. Neither is obviously better. It depends on whether you still want the stock and how much premium the calls would pay. To run the same comparison on your own put, use the free [cash-secured put roll calculator](/tools/cash-secured-put-roll-calculator/).
 
 ## When rolling makes sense
 

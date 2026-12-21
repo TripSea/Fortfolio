@@ -112,6 +112,33 @@
       note(out, credit < 0 ? "This roll costs money (a debit). It only pays off if the shares are later called at the higher strike, and the stock can fall in the meantime."
         : (isFinite(basis) && newK < basis ? "The new strike is below your cost basis: if it's assigned, you sell at a loss on the shares, even after the premiums."
         : (stock > newK ? "The new call is in the money too, so assignment is still likely, and more so just before an ex-dividend date." : "")));
+    },
+    putroll: function (f, out) {
+      var stock = num(f, "stock"), orig = num(f, "orig"), oldK = num(f, "oldStrike"), buy = num(f, "buyback"),
+          newK = num(f, "newStrike"), newP = num(f, "newPremium"), dte = num(f, "dte"),
+          n = num(f, "contracts") || 1, fee = num(f, "fee") || 0, o = isFinite(orig) ? orig : 0;
+      var credit = (newP - buy) * 100 * n - 2 * fee * n, cps = credit / (100 * n);
+      var cashNow = newK * 100 * n, freed = (oldK - newK) * 100 * n, r = credit / cashNow;
+      var oldPrice = oldK - o, newPrice = newK - o - cps;              // effective buy price = breakeven
+      set(out, "credit", usd(credit), credit < 0 ? "bad" : "good");
+      set(out, "ret", pct(r), r < 0 ? "bad" : null);
+      set(out, "annual", pct(annualize(r, dte)), r < 0 ? "bad" : null);
+      set(out, "perDay", dte > 0 ? usd(credit / n / dte) : "–", credit < 0 ? "bad" : null);
+      set(out, "cash", usd(cashNow, 0));
+      set(out, "freed", usd(freed, 0), freed < 0 ? "bad" : null);
+      set(out, "oldPrice", usd(oldPrice));
+      set(out, "newPrice", usd(newPrice), newPrice < oldPrice ? "good" : (newPrice > oldPrice ? "bad" : null));
+      set(out, "room", stock > 0 ? pct((stock - newPrice) / stock) : "–", stock < newPrice ? "bad" : null);
+      var msgs = [];
+      if (credit < 0) msgs.push("This roll costs money (a debit): you'd pay to keep a losing position open. Taking assignment or closing the put is often the cleaner choice.");
+      if (newK === oldK) msgs.push("Rolling out at the same strike buys time, but your price if assigned only drops by the roll's credit, and the same cash stays tied up.");
+      else if (newK < oldK) msgs.push(newPrice >= oldPrice
+        ? "Rolling down frees " + usd(freed, 0) + " of cash, but the debit leaves your price if assigned at " + usd(newPrice) + ", no better than " + usd(oldPrice) + " now."
+        : "Rolling down lowers your price if assigned from " + usd(oldPrice) + " to " + usd(newPrice) + " and frees " + usd(freed, 0) + " of cash." +
+          (credit >= 0 ? " Rolling out at the same strike would usually pay a bigger credit but keep the higher strike." : ""));
+      else if (newK > oldK) msgs.push("Rolling up needs " + usd(-freed, 0) + " more cash secured, and you'd buy at the higher strike if assigned.");
+      if (stock <= newK) msgs.push("The new put is at or in the money, so assignment is still likely.");
+      note(out, msgs.join(" "));
     }
   };
 
