@@ -232,6 +232,7 @@ p { margin: 0 0 1em; }
 .chart .grid { stroke: rgba(232, 236, 243, 0.09); stroke-width: 1; }
 .chart .zero { stroke: rgba(232, 236, 243, 0.35); stroke-width: 1; }
 .chart .pay { fill: none; stroke: var(--copper-light); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chart .other { fill: none; stroke: var(--muted); stroke-width: 2; stroke-dasharray: 5 4; stroke-linecap: round; }
 .chart .win { fill: rgba(207, 165, 132, 0.18); }
 .chart .loss { fill: rgba(232, 236, 243, 0.07); }
 .chart .dot { fill: var(--copper-light); stroke: var(--bg); stroke-width: 2; }

@@ -1,354 +1,94 @@
 ---
-title: "Understanding the Stock Market"
-subtitle: "Everything you need to know to start your investing journey"
+title: "How the Stock Market Works: A Beginner's Guide"
+subtitle: "What a share is, why prices move, the numbers people quote, and how to start without taking risks you don't understand."
 date: 2025-11-01
+last_modified_at: 2026-12-29
 author: FortFolio Team
 tags: [education, stocks, beginner, market-basics]
-description: "A plain-English introduction to how the stock market works: shares, exchanges, indexes and what moves prices."
+description: "How the stock market works, in plain English: shares, exchanges, indexes, what moves prices, order types, risk, costs and how beginners can get started."
+sources:
+  - title: "Types of orders"
+    publisher: "SEC, Investor.gov"
+    url: "https://www.investor.gov/introduction-markets/how-markets-work/types-orders"
+  - title: "Stop, stop-limit and trailing stop orders"
+    publisher: "SEC, Investor.gov"
+    url: "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-stop-stop-limit-trailing-stop"
+  - title: "Saving and investing roadmap"
+    publisher: "SEC, Investor.gov"
+    url: "https://www.investor.gov/roadmap"
 ---
 
-Starting your journey in the stock market can feel overwhelming, but understanding the fundamentals is the first step to becoming a confident investor. This comprehensive guide breaks down everything you need to know.
+A share of stock is a small piece of a company. The stock market is where people buy and sell those pieces from each other. If the company grows, your piece may become worth more. If it struggles, your piece can lose value, and sometimes all of it.
 
-## What is the Stock Market?
+## Where trading happens
 
-The stock market is a marketplace where investors buy and sell shares of publicly traded companies. When you buy a stock, you're purchasing a small piece of ownership in that company.
+In the US, most shares are listed on the **New York Stock Exchange** or the **Nasdaq**. You don't deal with them directly. You place an order with a **broker**, and the broker finds the other side of the trade.
 
-### Key Market Concepts
+Regular hours are 9:30 am to 4:00 pm Eastern, Monday to Friday, except market holidays. Many brokers also allow trading before and after that, when there are fewer buyers and sellers and prices can jump around more.
 
-**Stock Exchanges**: The primary venues where stocks are traded include:
-- **NYSE (New York Stock Exchange)**: The world's largest stock exchange
-- **NASDAQ**: Known for technology stocks
-- **Other Global Exchanges**: LSE, TSE, and regional markets
+## Why prices move
 
-**Market Participants**:
-- Individual investors (retail traders)
-- Institutional investors (hedge funds, mutual funds)
-- Market makers who provide liquidity
-- Broker-dealers who facilitate trades
+A price is simply what a buyer and a seller last agreed on. It rises when buyers are more eager and falls when sellers are. What changes their minds:
 
-## How the Stock Market Works
+- **Company news:** profits, sales, new products, lawsuits, a new boss.
+- **Interest rates:** higher rates make savings and bonds more attractive, and borrowing more expensive.
+- **The economy:** jobs, inflation and spending.
+- **Expectations:** a company can report record profits and still fall if people expected even more.
 
-### Supply and Demand
+## Two ways to earn from a stock
 
-Stock prices are determined by supply and demand. When more people want to buy a stock than sell it, the price goes up. When more people want to sell than buy, the price goes down.
+- **The price rises,** and you sell for more than you paid.
+- **Dividends,** cash some companies pay to shareholders, usually every three months. A company can cut or stop its dividend at any time.
 
-### Market Orders vs. Limit Orders
+Neither is promised.
 
-**Market Order**: Buys or sells immediately at the current market price
-- Guarantees execution
-- Price may vary slightly from what you see
+## Indexes: how "the market" is measured
 
-**Limit Order**: Buys or sells only at your specified price or better
-- Guarantees price
-- May not execute if price isn't reached
+When people say the market was up today, they usually mean one of these:
 
-### Trading Hours
+- **S&P 500:** about 500 large US companies. Bigger companies count for more. It covers most of the value of the US stock market.
+- **Nasdaq Composite:** nearly all the stocks listed on the Nasdaq, with a heavy tilt toward technology.
+- **Dow Jones Industrial Average:** 30 large companies. Stocks with higher share prices count for more, whatever the company's size.
 
-Regular trading hours: 9:30 AM - 4:00 PM EST
-- Pre-market: 4:00 AM - 9:30 AM EST
-- After-hours: 4:00 PM - 8:00 PM EST
+You can't buy an index itself, but an **index fund** or **ETF** holds the same stocks, so one purchase spreads your money across all of them.
 
-## Types of Stocks
+## Numbers you'll see quoted
 
-### Common Stock vs. Preferred Stock
+- **Market cap:** the share price times the number of shares. It's what the whole company is valued at.
+- **P/E ratio:** the share price divided by a year's profit per share. A P/E of 15 means you pay $15 for each $1 of yearly profit. A high P/E usually means people expect growth. A low one can mean a bargain or a company in trouble.
+- **Dividend yield:** a year's dividends divided by the share price. A very high yield is often a warning that the price has dropped and a cut may be coming.
+- **Beta:** how much a stock has tended to move compared with the market. Above 1 means bigger swings.
 
-**Common Stock**:
-- Voting rights in company decisions
-- Potential for dividends
-- Capital appreciation opportunity
-- Higher risk, higher potential reward
+## Placing an order
 
-**Preferred Stock**:
-- Fixed dividend payments
-- Priority over common stock in bankruptcy
-- Limited voting rights
-- Less price volatility
+- **Market order:** buys or sells right away at the best price available. You're nearly certain to trade, but not certain of the price.
+- **Limit order:** trades only at your price or better. You control the price, but the order may never fill.
+- **Stop order:** turns into a market order once the stock hits a price you set. It can limit a loss, but it doesn't lock in that price. After a sudden gap, you may sell for much less.
 
-### Growth Stocks vs. Value Stocks
+## The risks
 
-**Growth Stocks**: Companies expected to grow faster than the market average
-- High P/E ratios
-- Reinvest profits rather than pay dividends
-- Examples: Technology companies, emerging sectors
+- **The whole market can fall.** A drop of 20% or more from a recent high is called a **bear market**. Recovery can take years.
+- **One company can fail.** Its shares can go to zero, even if the market does well.
+- **You may need the money at a bad time.** Then you'd have to sell at a loss.
+- **You can be your own worst enemy.** Many people buy after big gains, when they feel confident, and sell after big drops, when they're scared.
 
-**Value Stocks**: Undervalued companies trading below their intrinsic value
-- Lower P/E ratios
-- Often pay dividends
-- Examples: Established companies in mature industries
+**Diversification**, or spreading money across many companies and industries, reduces the damage any one company can do. It doesn't protect you when everything falls together.
 
-## Key Stock Market Metrics
+## Why time and costs matter
 
-### Price-to-Earnings Ratio (P/E)
+Growth builds on earlier growth. As a made-up example, $10,000 growing at a steady 6% a year would become about $17,900 after 10 years, $32,100 after 20 and $57,400 after 30.
 
-Formula: Stock Price ÷ Earnings Per Share
+Costs work the same way in reverse. If fees took 1% a year, so the money grew at 5%, you'd have about $43,200 after 30 years: roughly $14,000 less. Real markets don't grow steadily, and some years are losses.
 
-A P/E ratio of 15 means investors are willing to pay $15 for every $1 of earnings.
-- High P/E: Growth expectations or overvaluation
-- Low P/E: Value opportunity or struggling company
+## Getting started
 
-### Market Capitalization
+1. **Build a cushion first.** Many people keep three to six months of expenses in savings and pay off high-interest debt before they invest.
+2. **Know when you'll need the money.** Money you need within a few years usually doesn't belong in stocks.
+3. **Look at tax-advantaged accounts.** In the US, that means a workplace plan such as a 401(k), especially if your employer adds to it, or an IRA. Limits change each year, so check the IRS website.
+4. **Choose a broker.** Compare fees, account minimums, the tools you'd use and customer service.
+5. **Start small and simple.** Many beginners start with a broad index fund instead of picking single stocks.
+6. **Write down why you bought,** and what would make you sell. Read it before you act on a scary headline.
 
-Total value of all company shares: Share Price × Total Shares Outstanding
+## Where to go next
 
-**Categories**:
-- **Large-cap**: $10 billion+ (stable, established)
-- **Mid-cap**: $2-10 billion (growth potential, moderate risk)
-- **Small-cap**: $300 million-$2 billion (high growth, higher risk)
-
-### Dividend Yield
-
-Annual dividend per share ÷ Stock price
-
-A 3% dividend yield means you earn $3 annually for every $100 invested.
-
-### Beta
-
-Measures volatility compared to the overall market:
-- Beta = 1: Moves with the market
-- Beta > 1: More volatile than market
-- Beta < 1: Less volatile than market
-
-## Understanding Market Indices
-
-### Major U.S. Indices
-
-**S&P 500**: 500 largest U.S. companies, weighted by market cap
-- Represents about 80% of total U.S. market value
-- Considered the best gauge of large-cap U.S. stocks
-
-**Dow Jones Industrial Average**: 30 large, blue-chip companies
-- Price-weighted index
-- Oldest U.S. market index
-
-**NASDAQ Composite**: All NASDAQ-listed stocks
-- Heavy technology focus
-- Over 3,000 companies
-
-### Why Indices Matter
-
-- Benchmark for portfolio performance
-- Gauge overall market health
-- Foundation for index funds and ETFs
-
-## Investment Strategies for Beginners
-
-### Buy and Hold
-
-Long-term strategy focusing on quality companies:
-- Minimize transaction costs
-- Benefit from compound growth
-- Reduce tax implications
-- Weather market volatility
-
-### Dollar-Cost Averaging
-
-Invest fixed amounts at regular intervals:
-- Reduces impact of market timing
-- Averages out purchase price
-- Builds discipline
-- Ideal for 401(k) contributions
-
-### Diversification
-
-Spread investments across:
-- Different sectors (tech, healthcare, finance)
-- Asset classes (stocks, bonds, real estate)
-- Geographic regions (domestic, international)
-- Market capitalizations (large, mid, small-cap)
-
-**Rule of Thumb**: Don't put more than 5-10% in any single stock.
-
-## Risk Management
-
-### Understand Your Risk Tolerance
-
-Consider:
-- Investment timeline (years until you need the money)
-- Financial situation (emergency fund, debt levels)
-- Emotional capacity (can you sleep during downturns?)
-- Age and life stage
-
-### Common Risks
-
-**Market Risk**: Overall market declines affecting all stocks
-**Company Risk**: Specific issues with individual companies
-**Liquidity Risk**: Difficulty selling when you want to
-**Inflation Risk**: Purchasing power erosion over time
-
-### Stop-Loss Orders
-
-Automatic sell order triggered when stock hits certain price:
-- Limits potential losses
-- Removes emotion from selling decisions
-- Example: Buy at $100, set stop-loss at $90 (10% protection)
-
-## Getting Started: Step-by-Step
-
-### 1. Build Your Foundation
-
-- Establish emergency fund (3-6 months expenses)
-- Pay off high-interest debt
-- Understand your goals and timeline
-- Educate yourself on basics
-
-### 2. Choose a Brokerage Account
-
-Consider:
-- Commission fees (many now offer $0 trades)
-- Account minimums
-- Research tools and education
-- User interface and mobile app
-- Customer service
-
-**Popular Options**: Fidelity, Charles Schwab, TD Ameritrade, E*TRADE, Robinhood
-
-### 3. Start Small
-
-- Begin with amount you can afford to lose
-- Consider index funds for diversification
-- Practice with virtual trading if nervous
-- Gradually increase as you learn
-
-### 4. Research Before Buying
-
-**Fundamental Analysis**:
-- Review company financials
-- Read annual reports (10-K)
-- Understand the business model
-- Assess competitive advantages
-
-**Technical Analysis**:
-- Study price charts and patterns
-- Identify support and resistance levels
-- Use indicators (moving averages, RSI)
-- Determine entry and exit points
-
-### 5. Monitor and Adjust
-
-- Review portfolio quarterly
-- Rebalance to maintain target allocation
-- Stay informed on holdings
-- Don't panic during volatility
-
-## Common Beginner Mistakes to Avoid
-
-### 1. Emotional Trading
-
-**The Mistake**: Buying on excitement, selling on fear
-**The Fix**: Create and stick to an investment plan
-
-### 2. Chasing Performance
-
-**The Mistake**: Buying last year's hot stocks
-**The Fix**: Focus on fundamentals, not past performance
-
-### 3. Lack of Diversification
-
-**The Mistake**: Putting all money in one or two stocks
-**The Fix**: Spread across at least 10-15 positions
-
-### 4. Ignoring Fees
-
-**The Mistake**: Not considering trading costs and expense ratios
-**The Fix**: Calculate total costs before investing
-
-### 5. Trying to Time the Market
-
-**The Mistake**: Waiting for "perfect" entry point
-**The Fix**: Use dollar-cost averaging, focus on time in market
-
-### 6. Not Having an Exit Strategy
-
-**The Mistake**: No plan for when to sell
-**The Fix**: Set profit targets and stop-losses before buying
-
-## Building Long-Term Wealth
-
-### The Power of Compound Returns
-
-$10,000 invested with 8% annual return:
-- After 10 years: $21,589
-- After 20 years: $46,610
-- After 30 years: $100,627
-
-**Key Takeaway**: Start early, reinvest dividends, stay consistent.
-
-### Tax-Advantaged Accounts
-
-**401(k)**: Employer retirement plan
-- Pre-tax contributions
-- Employer match (free money!)
-- Tax-deferred growth
-
-**IRA**: Individual Retirement Account
-- Traditional: Tax-deductible, taxed on withdrawal
-- Roth: After-tax, tax-free withdrawals in retirement
-- 2025 contribution limit: $7,000 ($8,000 if 50+)
-
-### Continuous Learning
-
-- Read financial news daily (WSJ, Bloomberg, CNBC)
-- Follow market commentary
-- Join investment communities
-- Take courses on investing
-- Learn from both wins and losses
-
-## Market Psychology
-
-### Bull vs. Bear Markets
-
-**Bull Market**: Extended period of rising prices
-- Investor optimism
-- Strong economy
-- Increased buying
-
-**Bear Market**: 20%+ decline from recent highs
-- Pessimism and fear
-- Economic slowdown
-- Selling pressure
-
-### Behavioral Finance Concepts
-
-**Loss Aversion**: Fear of losses outweighs joy of gains
-**Confirmation Bias**: Seeking information that confirms beliefs
-**Herd Mentality**: Following the crowd without independent analysis
-**Recency Bias**: Overweighting recent events in decisions
-
-## Resources for Continued Learning
-
-### Recommended Reading
-- "The Intelligent Investor" by Benjamin Graham
-- "A Random Walk Down Wall Street" by Burton Malkiel
-- "Common Stocks and Uncommon Profits" by Philip Fisher
-- "One Up on Wall Street" by Peter Lynch
-
-### Financial Websites
-- Yahoo Finance (free quotes and news)
-- Seeking Alpha (analysis and opinions)
-- Morningstar (fund research)
-- FINRA (broker background checks)
-
-### Educational Platforms
-- Investopedia (definitions and tutorials)
-- Khan Academy (free investing courses)
-- SEC.gov (company filings and investor education)
-
-## Final Thoughts
-
-The stock market offers tremendous opportunities for building wealth, but success requires:
-- **Education**: Continuous learning and improvement
-- **Patience**: Long-term perspective beats short-term speculation
-- **Discipline**: Stick to your strategy through ups and downs
-- **Risk Management**: Protect your capital first
-
-Remember, every successful investor started as a beginner. The key is to start small, stay consistent, and never stop learning.
-
-## Next Steps
-
-1. Open a brokerage account
-2. Fund it with money you can afford to invest
-3. Research 3-5 companies you understand
-4. Make your first small investment
-5. Track and learn from the experience
-
-The journey of a thousand miles begins with a single step. Welcome to the world of investing!
+Options are contracts built on top of stocks, so get comfortable with shares first. When you're ready, [Options 101](/blog/education/options-101/) explains calls and puts in plain English.
