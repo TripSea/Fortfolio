@@ -1,158 +1,135 @@
 ---
-title: "The Iron Condor: A Step-by-Step Guide"
-subtitle: "Master this popular options strategy with our step-by-step walkthrough"
+title: "Iron Condor Strategy: How It Works, With a Worked Example"
+subtitle: "Four options, one range, and a loss that's capped but usually several times bigger than the gain. Here's the math before you try one."
 date: 2025-12-10
-read_time: "15 min read"
+last_modified_at: 2026-12-29
 author: FortFolio Team
-tags: [options, strategy, iron-condor, intermediate]
-description: "How an iron condor works: the four legs, max profit and loss, breakevens, choosing strikes, and managing the trade."
+tags: [iron-condor, credit-spreads, options, risk, strategy]
+description: "How an iron condor works: the four legs, max profit, max loss, breakevens, wing width, exits and assignment, with a worked example and payoff diagram."
+sources:
+  - title: "The iron condor options strategy"
+    publisher: "Fidelity"
+    url: "https://www.fidelity.com/viewpoints/active-investor/iron-condor-strategy"
+  - title: "Iron Condors: What They Are and How to Use Them"
+    publisher: "Charles Schwab"
+    url: "https://www.schwab.com/learn/story/iron-condors-what-they-are-and-how-to-use-them"
+  - title: "Benefits of index options: European style"
+    publisher: "Cboe"
+    url: "https://www.cboe.com/tradable_products/index-options-benefits-european-style"
+  - title: "Benefits of index options: tax treatment"
+    publisher: "Cboe"
+    url: "https://www.cboe.com/tradable_products/index-options-benefits-tax-treatment/"
 ---
 
-The iron condor is one of the most popular options strategies for generating income in range-bound markets. When executed properly, it offers defined risk, high probability setups, and consistent returns. Let's break down everything you need to know.
+An iron condor pays you if a stock or index stays inside a range until expiration. You collect a credit on day one. If the price stays between your two short strikes, you keep all of it. If it moves too far either way, you lose, but never more than an amount you know before you start.
 
-## What Is an Iron Condor?
+That capped loss is the appeal. The catch is that it's usually several times larger than the most you can make.
 
-An iron condor combines four options contracts:
-- **Sell** an out-of-the-money (OTM) put
-- **Buy** a further OTM put (lower strike)
-- **Sell** an OTM call
-- **Buy** a further OTM call (higher strike)
+## The four legs
 
-All contracts share the same expiration date, creating a position that profits when the underlying stays within a defined range.
+An iron condor is two credit spreads with the same expiration, one on each side of the price:
 
-## The Mechanics
+- **Put credit spread, below the price:** sell a put, and buy a cheaper put with a lower strike.
+- **Call credit spread, above the price:** sell a call, and buy a cheaper call with a higher strike.
 
-### Position Structure
+The two options you sell bring in the money. The two you buy, called the **wings**, cost some of it back and cap your loss. If put credit spreads are new to you, start with [cash-secured puts vs put credit spreads](/blog/strategies/cash-secured-put-vs-put-credit-spread/).
 
-Let's use a practical example with SPY trading at $450:
+## A worked example
 
-**Put Spread (Short Side):**
-- Sell $440 put
-- Buy $435 put
+An index ETF trades at $500. With 45 days to expiration you place this trade:
 
-**Call Spread (Short Side):**
-- Sell $460 call
-- Buy $465 call
+| Leg | Strike | Price |
+| --- | --- | --- |
+| Buy put | $460 | −$2.00 |
+| Sell put | $470 | +$3.10 |
+| Sell call | $530 | +$1.80 |
+| Buy call | $540 | −$0.70 |
+| **Net credit** | | **$2.20 ($220 a contract)** |
 
-**Credit Received:** $200 (for the set)
+Everything else follows from those numbers:
 
-**Maximum Risk:** $500 - $200 = $300
+- **Most you can make** = the credit: **$220**, if the ETF ends between $470 and $530.
+- **Most you can lose** = the wing width minus the credit: $10.00 − $2.20 = $7.80, or **$780**. That happens at or below $460, or at or above $540.
+- **Breakevens** = the short strikes, moved out by the credit: $470 − $2.20 = **$467.80** and $530 + $2.20 = **$532.20**.
 
-**Break-Even Points:** $438 and $462
+{% include charts/iron-condor-payoff.html %}
 
-## When to Use Iron Condors
+Only one side can lose, because the price can't end below $470 and above $530 at the same time. That's why brokers typically ask for margin on just one of the two spreads.
 
-Iron condors work best in these market conditions:
+## Why a high win rate isn't enough
 
-1. **Low to Moderate Volatility**
-   - IV rank below 50%
-   - Stable price action expected
+Here you risk $780 to make $220. If every trade ended in a full win or a full loss, you'd need to win **78% of the time** just to break even ($780 ÷ $1,000).
 
-2. **Range-Bound Markets**
-   - Clear support and resistance
-   - Consolidation patterns
+So what are the real odds? In a standard pricing model, using the volatility behind these example prices, they come out at roughly:
 
-3. **Post-Earnings Calm**
-   - After volatility crush
-   - Sideways drift expected
+- **68%** that the ETF ends between the short strikes and you keep the full $220
+- **18%** that it ends beyond a long strike and you lose the full $780
+- **14%** that it lands in between, for a smaller gain or loss
 
-## Strike Selection Strategy
+Add those up and the average trade loses a little: about $25, before commissions. That isn't a quirk of the example. Option prices already include the odds, so the credit is roughly fair pay for the risk, not a bonus. An iron condor comes out ahead over time only if the market moves less than option prices expected, and nobody knows that in advance.
 
-### The 1 Standard Deviation Approach
+It also explains why results can mislead. A run of small wins is normal, and one full loss here wipes out about three and a half of them.
 
-Sell strikes at approximately 1 standard deviation from current price. This gives roughly 68% probability of success.
+## Choosing the strikes
 
-### Wing Width Considerations
+**Short strikes.** Many traders pick them by delta, which doubles as a rough estimate of the chance an option ends in the money. The short options above have deltas of about 0.15. Closer strikes pay more and get tested more often. The trade-off works the same way as it does for a single option, covered in [what delta to sell](/blog/strategies/what-delta-to-sell-covered-calls-puts/).
 
-- **Narrow wings (5 points):** Higher credit, higher risk
-- **Wide wings (10 points):** Lower credit, lower risk  
-- **Sweet spot (5-7 points):** Balanced risk/reward
+**Wing width.** Wider wings bring in more credit and add more risk, and the risk grows faster. With the same short strikes:
 
-## Risk Management Rules
+| Wing width | Credit | Most you can lose | Win rate needed to break even* |
+| --- | --- | --- | --- |
+| $5 | $125 | $375 | 75% |
+| $10 | $220 | $780 | 78% |
+| $20 | $340 | $1,660 | 83% |
 
-### Position Sizing
-Never risk more than 2-5% of your account on a single iron condor.
+<small>*If every trade were a full win or a full loss. Example prices for one contract.</small>
 
-### Exit Strategies
+Narrow wings aren't automatically better. You may need more contracts to collect the same credit, and four commissions and four bid-ask spreads take a bigger bite out of a small one.
 
-**Profit Target:** Close at 50% of max profit
-- Example: $200 credit → close at $100 debit
+**Expiration.** Around 30 to 45 days is common. The options lose time value at a useful pace, and there's room to react if the price moves toward a strike.
 
-**Stop Loss:** Close if position loses 2x initial credit
-- Example: $200 credit → stop at $400 loss
+## Managing the trade
 
-**Time-Based:** Close at 21 days to expiration (DTE) if opened at 45 DTE
+Decide your exits before you open it. Common rules include:
 
-### Adjustment Techniques
+- **Take profits early.** Many traders buy the condor back once they've made about half the credit. Here, that means paying about $1.10 to close a trade opened at $2.20.
+- **Set a loss limit.** Some traders close when the loss reaches one or two times the credit, here $220 to $440, instead of waiting for the full $780. A fast move or an overnight gap can still jump past the limit.
+- **Close before the last week or so.** Near expiration, a small move in the price can swing the condor from a win to a loss.
 
-When one side is challenged:
+**Adjusting.** If the price moves toward one side, some traders roll the other side closer to collect more credit. That lowers the most you can lose, but it also narrows your range, so a reversal can hurt you. Closing the trade is often the simpler answer.
 
-1. **Roll the untested side** closer to collect more credit
-2. **Convert to iron butterfly** by rolling tested side to ATM
-3. **Close the trade** if technical levels break
+## Assignment: stocks and ETFs vs indexes
 
-## Real-World Example
+- **Stock and ETF options** can be assigned any time before expiration. The risk is highest on an in-the-money short call just before an ex-dividend date. If the price ends between a short strike and its wing, you can also end up holding a stock position over the weekend that you didn't plan for.
+- **Broad index options**, such as those on the S&P 500 index, are generally European-style and settle in cash. They can't be assigned early, and no shares change hands. In the US they may also qualify for different tax treatment, so check with a tax professional.
 
-**Setup (December 1):**
-- SPY at $450
-- 45 days to expiration
-- IV rank: 35%
+## When it fits, and when it doesn't
 
-**Trade:**
-- Sell $440 put / Buy $435 put
-- Sell $460 call / Buy $465 call
-- Credit: $1.85 per share ($185 per contract)
+**An iron condor may suit you if** you expect a quiet market, you want a known maximum loss, and your account is approved for spreads (usually a margin account).
 
-**Management:**
-- Target profit: $92.50 (50% of max)
-- Stop loss: $370 (2x credit)
+**Think twice when:**
 
-**Outcome (December 22):**
-- SPY closes at $453
-- Bought back for $0.80 debit
-- Profit: $105 per contract
+- **Earnings or another big event** falls before expiration. A gap can jump straight over your short strike.
+- **The options are thinly traded.** You pay the bid-ask spread on four legs going in and four coming out.
+- **Volatility is very low.** The credits are small, and you're paid little for the same maximum loss.
+- **The full loss would hurt.** Size the trade by the most you can lose, not by the credit. Several condors on similar stocks can all lose on the same day.
 
-## Common Mistakes to Avoid
+## How it compares with selling covered calls and puts
 
-### 1. Trading High Volatility
-Selling iron condors into volatile markets exposes you to rapid moves beyond your strikes.
+| | Iron condor | Cash-secured put | Covered call |
+| --- | --- | --- | --- |
+| What you need the price to do | Stay in a range | Stay flat or rise | Stay flat or rise a little |
+| Most you can lose | Wing width minus the credit | The strike minus the premium | The share price minus the premium |
+| If you're wrong | A fixed loss, then it's over | You buy the shares | You keep falling shares, or miss a rally |
+| Can it become the wheel? | No | Yes | Yes |
 
-### 2. Holding to Expiration
-Gamma risk explodes near expiration. Close profitable trades early.
+A cash-secured put or covered call that goes wrong leaves you with shares, which can fall much further or recover. A condor that goes wrong is simply a loss. Neither is better for everyone.
 
-### 3. Ignoring Technical Levels
-Always check support/resistance before placing strikes.
+## Before you place one
 
-### 4. Over-Leveraging
-Multiple iron condors can seem "safe" but losses compound quickly.
+1. Work out the most you can make, the most you can lose and both breakevens.
+2. Check for earnings, dividends and major economic news before expiration.
+3. Write down your profit target and your loss limit.
+4. Try it on paper first, and track every trade, including the full losses.
 
-## Advanced Tips
-
-### Earnings Strategy
-Place iron condors AFTER earnings when IV collapses but before the stock finds direction.
-
-### Index vs. Single Stock
-SPX/SPY iron condors offer:
-- Better liquidity
-- More predictable movement
-- European-style settlement (SPX)
-
-Single stocks offer:
-- Higher premiums
-- More setups available
-- Greater risk of big moves
-
-## Conclusion
-
-The iron condor is an excellent strategy for consistent income when markets lack clear direction. Success requires:
-
-- Proper market selection
-- Strategic strike placement  
-- Disciplined risk management
-- Patient trade execution
-
-Start small, track your results, and refine your approach over time.
-
----
-
-*Ready to screen for iron condor setups? Use our [Options Screener](/market-tools/) to find high-probability candidates.*
+Selling the simpler, single-option version? The free [cash-secured put calculator](/tools/cash-secured-put-calculator/) shows the return, breakeven and cash needed for any put.
