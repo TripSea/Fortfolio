@@ -67,13 +67,16 @@ fortfolio/
    title: "My Post Title"
    subtitle: "Optional subtitle"
    date: 2025-12-20
-   read_time: "10 min read"
    author: FortFolio Team
    tags: [tag1, tag2, tag3]
    ---
    ```
 
-3. **Write content** in Markdown below the front matter
+3. **Write content** in Markdown below the front matter. Read time is worked out from the word count. After a big
+   rewrite, add `last_modified_at: YYYY-MM-DD` to show "Updated".
+
+   For a new guide, also add its slug to a topic and a "next" entry in `_data/blog.yml` (blog page grouping, the free
+   tool and the "Read next" links).
 
 4. **Build and preview**:
    ```powershell
@@ -155,7 +158,6 @@ bundle update
 title: "Your Title"
 subtitle: "Subtitle here"
 date: 2025-12-15
-read_time: "12 min read"
 tags: [technical-analysis, sp500, trading]
 ---
 ```
@@ -166,7 +168,6 @@ tags: [technical-analysis, sp500, trading]
 title: "Strategy Name: Full Guide"
 subtitle: "Step-by-step walkthrough"
 date: 2025-12-10
-read_time: "15 min read"
 tags: [options, strategy, intermediate]
 ---
 ```
@@ -177,7 +178,6 @@ tags: [options, strategy, intermediate]
 title: "Topic 101: Basics"
 subtitle: "Beginner's guide"
 date: 2025-12-05
-read_time: "10 min read"
 tags: [education, beginner, fundamentals]
 ---
 ```

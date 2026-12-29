@@ -1,8 +1,7 @@
 ---
 title: "Cash-Secured Puts Explained: How to Sell Puts for Income"
-subtitle: "Get paid to buy stocks at your desired price while generating consistent premiums"
+subtitle: "Get paid for agreeing to buy a stock at a price you choose. How the trade works, what can go wrong, and how to pick a strike."
 date: 2025-11-03
-read_time: "14 min read"
 author: FortFolio Team
 tags: [strategy, options, cash-secured-puts, passive-income, intermediate]
 description: "How cash-secured puts work: getting paid to buy a stock at a lower price, choosing a strike, the outcomes at expiration, risks, and the wheel strategy."

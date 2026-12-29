@@ -2,7 +2,6 @@
 title: "Understanding the Stock Market"
 subtitle: "Everything you need to know to start your investing journey"
 date: 2025-11-01
-read_time: "12 min read"
 author: FortFolio Team
 tags: [education, stocks, beginner, market-basics]
 description: "A plain-English introduction to how the stock market works: shares, exchanges, indexes and what moves prices."

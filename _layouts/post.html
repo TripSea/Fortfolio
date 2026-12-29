@@ -13,7 +13,8 @@ layout: default
     {%- if read_minutes < 1 %}{% assign read_minutes = 1 %}{% endif %}
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
-      <span>{% if page.read_time %}{{ page.read_time }}{% else %}{{ read_minutes }} min read{% endif %}</span>
+      {%- if page.last_modified_at %}<span>Updated {{ page.last_modified_at | date: "%B %-d, %Y" }}</span>{% endif %}
+      <span>{{ read_minutes }} min read</span>
       {%- if page.brief %}<span>Published before the US market open</span>{% endif %}
     </p>
   </div>
@@ -31,6 +32,7 @@ layout: default
       </ul>
       {%- endif %}
     </article>
+    {% include read-next.html %}
     {%- if page.tags.size > 0 %}
     <p class="tag-row">{% for tag in page.tags %}<a class="tag" href="/blog/tags/#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}</p>
     {%- endif %}

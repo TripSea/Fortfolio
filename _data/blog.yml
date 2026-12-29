@@ -1,0 +1,56 @@
+# How guides are grouped on /blog/, and what each one links to under "Read next".
+# "slug" is the file name without the date. New guide? Add its slug to a topic below and give it an entry in "next".
+# A guide that isn't listed still shows on /blog/ (under "More guides") and uses the default links.
+
+topics:
+  - title: Covered calls
+    text: Get paid for agreeing to sell shares you own at a set price.
+    guides: [covered-calls, what-delta-to-sell-covered-calls-puts, rolling-covered-calls, covered-calls-below-cost-basis, covered-calls-ex-dividend-early-assignment, covered-call-etf-vs-selling-covered-calls]
+  - title: Cash-secured puts and spreads
+    text: Get paid for agreeing to buy shares at a set price, and ways to cap the risk.
+    guides: [cash-secured-puts, covered-call-vs-cash-secured-put, rolling-cash-secured-puts, cash-secured-put-vs-put-credit-spread, annualized-return-options-premium, iron-condor-guide]
+  - title: The wheel strategy
+    text: Sell puts until you own the shares, then sell calls until they're sold.
+    guides: [wheel-strategy-vs-buy-and-hold, how-much-money-for-the-wheel-strategy, how-to-choose-wheel-strategy-stocks, wheel-strategy-roth-ira, wheel-strategy-taxes, how-to-backtest-the-wheel-strategy]
+  - title: New to options?
+    text: Start with the basics.
+    guides: [options-101, understanding-stock-market]
+
+tools:
+  put: {title: Cash-secured put calculator, url: /tools/cash-secured-put-calculator/, text: "See the return, breakeven and cash needed for any put you're thinking of selling."}
+  call: {title: Covered call calculator, url: /tools/covered-call-calculator/, text: "See what a covered call pays if the stock stays put, and if your shares are called away."}
+  callroll: {title: Covered call roll calculator, url: /tools/covered-call-roll-calculator/, text: "Compare rolling a covered call with letting the shares go."}
+  putroll: {title: Cash-secured put roll calculator, url: /tools/cash-secured-put-roll-calculator/, text: "Compare rolling a put with taking the shares."}
+  wheel: {title: Wheel strategy calculator, url: /tools/wheel-strategy-calculator/, text: "Follow one full turn of the wheel, with your cost basis at every step."}
+  tracker: {title: Wheel tracker spreadsheet, url: /tools/wheel-strategy-tracker-spreadsheet/, text: "Track puts, calls, assignments and dividends in Excel or Google Sheets."}
+
+next:
+  covered-calls: {tool: call, guides: [what-delta-to-sell-covered-calls-puts, rolling-covered-calls, covered-calls-ex-dividend-early-assignment]}
+  what-delta-to-sell-covered-calls-puts: {tool: put, guides: [annualized-return-options-premium, rolling-cash-secured-puts, how-to-choose-wheel-strategy-stocks]}
+  rolling-covered-calls: {tool: callroll, guides: [covered-calls-below-cost-basis, covered-calls-ex-dividend-early-assignment, what-delta-to-sell-covered-calls-puts]}
+  covered-calls-below-cost-basis: {tool: call, guides: [rolling-covered-calls, what-delta-to-sell-covered-calls-puts, wheel-strategy-vs-buy-and-hold]}
+  covered-calls-ex-dividend-early-assignment: {tool: callroll, guides: [rolling-covered-calls, covered-call-etf-vs-selling-covered-calls, wheel-strategy-taxes]}
+  covered-call-etf-vs-selling-covered-calls: {tool: call, guides: [covered-calls-below-cost-basis, wheel-strategy-roth-ira, what-delta-to-sell-covered-calls-puts]}
+  cash-secured-puts: {tool: put, guides: [what-delta-to-sell-covered-calls-puts, rolling-cash-secured-puts, how-much-money-for-the-wheel-strategy]}
+  covered-call-vs-cash-secured-put: {tool: put, guides: [what-delta-to-sell-covered-calls-puts, how-much-money-for-the-wheel-strategy, cash-secured-put-vs-put-credit-spread]}
+  rolling-cash-secured-puts: {tool: putroll, guides: [what-delta-to-sell-covered-calls-puts, how-to-choose-wheel-strategy-stocks, covered-calls-below-cost-basis]}
+  cash-secured-put-vs-put-credit-spread: {tool: put, guides: [iron-condor-guide, how-much-money-for-the-wheel-strategy, rolling-cash-secured-puts]}
+  annualized-return-options-premium: {tool: put, guides: [what-delta-to-sell-covered-calls-puts, how-to-backtest-the-wheel-strategy, wheel-strategy-vs-buy-and-hold]}
+  iron-condor-guide: {tool: put, guides: [cash-secured-put-vs-put-credit-spread, what-delta-to-sell-covered-calls-puts, covered-call-vs-cash-secured-put]}
+  wheel-strategy-vs-buy-and-hold: {tool: wheel, guides: [how-to-choose-wheel-strategy-stocks, how-to-backtest-the-wheel-strategy, how-much-money-for-the-wheel-strategy]}
+  how-much-money-for-the-wheel-strategy: {tool: wheel, guides: [how-to-choose-wheel-strategy-stocks, cash-secured-put-vs-put-credit-spread, wheel-strategy-vs-buy-and-hold]}
+  how-to-choose-wheel-strategy-stocks: {tool: wheel, guides: [what-delta-to-sell-covered-calls-puts, how-much-money-for-the-wheel-strategy, rolling-cash-secured-puts]}
+  wheel-strategy-roth-ira: {tool: wheel, guides: [wheel-strategy-taxes, how-much-money-for-the-wheel-strategy, covered-call-etf-vs-selling-covered-calls]}
+  wheel-strategy-taxes: {tool: tracker, guides: [wheel-strategy-roth-ira, covered-calls-ex-dividend-early-assignment, annualized-return-options-premium]}
+  how-to-backtest-the-wheel-strategy: {tool: wheel, guides: [wheel-strategy-vs-buy-and-hold, annualized-return-options-premium, how-to-choose-wheel-strategy-stocks]}
+  options-101: {tool: put, guides: [covered-call-vs-cash-secured-put, what-delta-to-sell-covered-calls-puts, how-much-money-for-the-wheel-strategy]}
+  understanding-stock-market: {tool: wheel, guides: [options-101, covered-call-vs-cash-secured-put, wheel-strategy-vs-buy-and-hold]}
+  default: {tool: put, guides: [what-delta-to-sell-covered-calls-puts, covered-call-vs-cash-secured-put, wheel-strategy-vs-buy-and-hold]}
+
+# Daily briefs take turns with these sets, by date.
+brief_next:
+  - {tool: put, guides: [what-delta-to-sell-covered-calls-puts, rolling-cash-secured-puts, how-to-choose-wheel-strategy-stocks]}
+  - {tool: callroll, guides: [rolling-covered-calls, covered-calls-ex-dividend-early-assignment, covered-calls-below-cost-basis]}
+  - {tool: wheel, guides: [wheel-strategy-vs-buy-and-hold, how-much-money-for-the-wheel-strategy, wheel-strategy-roth-ira]}
+  - {tool: call, guides: [covered-call-vs-cash-secured-put, annualized-return-options-premium, covered-call-etf-vs-selling-covered-calls]}
+  - {tool: putroll, guides: [cash-secured-put-vs-put-credit-spread, iron-condor-guide, wheel-strategy-taxes]}

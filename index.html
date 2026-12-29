@@ -224,8 +224,10 @@ description: "FortFolio screens covered calls and cash-secured puts with your ow
       <a href="/blog/">All posts →</a>
     </div>
     <div class="card-grid card-grid-3">
-      {%- assign all_posts = site.market_analysis | concat: site.strategies | concat: site.education | sort: 'date' | reverse -%}
-      {%- for post in all_posts limit: 3 %}
+      {%- assign brief = site.market_analysis | sort: 'date' | last -%}
+      {%- assign newest = site.strategies | concat: site.education | sort: 'date' | reverse -%}
+      {% include post-card.html post=brief %}
+      {%- for post in newest limit: 2 %}
         {% include post-card.html post=post %}
       {%- endfor %}
     </div>

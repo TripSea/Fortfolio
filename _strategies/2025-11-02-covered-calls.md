@@ -1,8 +1,7 @@
 ---
 title: "Covered Calls Explained: How to Sell Covered Calls for Income"
-subtitle: "Generate consistent income from your stock portfolio while maintaining ownership"
+subtitle: "Get paid for agreeing to sell shares you own at a set price. How the trade works, what it costs you, and how to manage it."
 date: 2025-11-02
-read_time: "15 min read"
 author: FortFolio Team
 tags: [education, options, covered-calls, passive-income, strategy]
 description: "How covered calls work, with a worked example: picking a strike and expiration, the three possible outcomes, the risks, and how to manage the trade."

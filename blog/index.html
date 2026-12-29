@@ -2,21 +2,48 @@
 layout: page
 title: Blog
 heading: The FortFolio blog
-subtitle: "Strategy guides, options education and market notes for people who sell options for income."
+subtitle: "Plain-English guides to covered calls, cash-secured puts and the wheel, plus a short market brief before every open."
 eyebrow: Blog
 width: wide
-description: "Options income blog: covered call and cash-secured put guides, the wheel strategy, options education and market notes."
+description: "Guides to covered calls, cash-secured puts and the wheel strategy, grouped by topic, plus a daily options market brief before the open."
 ---
-{%- assign all_posts = site.market_analysis | concat: site.strategies | concat: site.education | sort: 'date' | reverse -%}
 <nav class="chip-row" aria-label="Blog sections">
-  <a class="chip active" href="/blog/">All posts</a>
+  <a class="chip active" href="/blog/">Overview</a>
   <a class="chip" href="/blog/strategies/">Strategy guides</a>
   <a class="chip" href="/blog/education/">Education</a>
   <a class="chip" href="/blog/market-analysis/">Market analysis</a>
   <a class="chip" href="/blog/tags/">Browse by tag</a>
 </nav>
-<div class="card-grid card-grid-3">
-  {%- for post in all_posts %}
+{%- assign guides = site.strategies | concat: site.education -%}
+{%- assign listed = "" | split: "" -%}
+{%- for topic in site.data.blog.topics %}
+<section class="topic">
+  <h2>{{ topic.title }}</h2>
+  <p class="topic-text">{{ topic.text }}</p>
+  <div class="card-grid card-grid-3">
+  {%- for slug in topic.guides %}
+    {%- assign listed = listed | push: slug -%}
+    {%- assign g = guides | where: "slug", slug | first -%}
+    {%- if g %}{% include post-card.html post=g plain=true %}{% endif %}
+  {%- endfor %}
+  </div>
+</section>
+{%- endfor %}
+{%- capture more %}{% assign newest = guides | sort: 'date' | reverse %}{% for g in newest %}{% unless listed contains g.slug %}{% include post-card.html post=g plain=true %}{% endunless %}{% endfor %}{% endcapture %}
+{%- assign more = more | strip -%}
+{%- if more != "" %}
+<section class="topic">
+  <h2>More guides</h2>
+  <div class="card-grid card-grid-3">{{ more }}</div>
+</section>
+{%- endif %}
+<section class="topic" id="market-brief">
+  <h2>Daily options market brief</h2>
+  <p class="topic-text">The news that matters to option sellers, before the open on market days. <a href="/blog/market-analysis/">All briefs →</a></p>
+  <div class="card-grid card-grid-3">
+  {%- assign briefs = site.market_analysis | sort: 'date' | reverse -%}
+  {%- for post in briefs limit: 3 %}
     {% include post-card.html post=post %}
   {%- endfor %}
-</div>
+  </div>
+</section>

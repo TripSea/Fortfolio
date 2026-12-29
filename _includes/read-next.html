@@ -1,0 +1,26 @@
+{%- comment -%} A matching free tool and three related guides at the end of a post. Edit the links in _data/blog.yml. {%- endcomment -%}
+{%- if page.collection == "market_analysis" -%}
+  {%- assign pick = page.date | date: "%j" | plus: 0 | modulo: site.data.blog.brief_next.size -%}
+  {%- assign next = site.data.blog.brief_next[pick] -%}
+{%- else -%}
+  {%- assign next = site.data.blog.next[page.slug] | default: site.data.blog.next.default -%}
+{%- endif -%}
+{%- assign tool = site.data.blog.tools[next.tool] -%}
+{%- assign all_guides = site.strategies | concat: site.education -%}
+<a class="tool-link" href="{{ tool.url }}">
+  <span class="tool-link-label">Free tool</span>
+  <span class="tool-link-title">{{ tool.title }} <span aria-hidden="true">→</span></span>
+  <span class="tool-link-text">{{ tool.text }}</span>
+</a>
+<nav class="read-next" aria-labelledby="read-next">
+  <h2 id="read-next">Read next</h2>
+  {%- for slug in next.guides %}
+    {%- assign g = all_guides | where: "slug", slug | first -%}
+    {%- if g and g.url != page.url %}
+  <a href="{{ g.url }}">
+    <span class="read-next-title">{{ g.title }}</span>
+    <span class="read-next-text">{{ g.subtitle | default: g.description | strip_html | truncatewords: 26 }}</span>
+  </a>
+    {%- endif %}
+  {%- endfor %}
+</nav>
