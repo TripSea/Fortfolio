@@ -24,7 +24,7 @@ During the beta every feature is free. After the beta, **FortFolio Free** covers
 
 ### Terms & policies
 
-📄 **Terms & policies** (also linked from the sign-in page) holds the Terms of Service, Privacy Policy and Risk Disclosure. They are published by Fortfolio LLC and took effect on December 12, 2026.
+📄 **Terms & policies** (also linked from the sign-in page) holds the Terms of Service, Privacy Policy and Risk Disclosure. They are published by Fortfolio LLC. Each one shows its effective date at the top.
 
 ## Plan & billing
 
@@ -36,4 +36,4 @@ During the beta every feature is free. After the beta, **FortFolio Free** covers
 
 ## Terms & policies
 
-📄 **Terms & policies** (also linked from the sign-in page) holds the Terms of Service, Privacy Policy and Risk Disclosure. They are published by Fortfolio LLC and took effect on December 12, 2026.
+📄 **Terms & policies** (also linked from the sign-in page) holds the Terms of Service, Privacy Policy and Risk Disclosure. They are published by Fortfolio LLC. Each one shows its effective date at the top.
